@@ -1,0 +1,829 @@
+﻿anio,mes,consecutivo,delegacion,clave_presupuestal,unidade_medica,numero_recetas_surtidas,porcentaje_recetas_surtidas,numero_recetas_parciales,porcentaje_recetas_parciales,numero_recetas_negadas,porcentaje_recetas_negadas,total_recetas
+2026,Junio,1,Aguascalientes,120400,Aguascalientes,9771,97.82,198,1.98,20,0.2,9989
+2026,Junio,2,Aguascalientes,120500,Aguascalientes,11708,94.77,603,4.88,43,0.35,12354
+2026,Junio,3,Aguascalientes,120501,Calvillo,829,99.04,6,0.72,2,0.24,837
+2026,Junio,4,Aguascalientes,120509,Cosio,451,97.62,10,2.16,1,0.22,462
+2026,Junio,5,Aguascalientes,120600,Ojocaliente,10356,89.41,522,4.51,705,6.09,11583
+2026,Junio,6,Aguascalientes,120503,Pabellón de Arteaga,2891,90.85,123,3.87,168,5.28,3182
+2026,Junio,7,Aguascalientes,120510,Palo Alto,1196,99.58,1,0.08,4,0.33,1201
+2026,Junio,8,Aguascalientes,120504,Rincón de Romos,1826,95.2,89,4.64,3,0.16,1918
+2026,Junio,9,Aguascalientes,120511,San Francisco de Los Romo,708,99.86,1,0.14,0,0.0,709
+2026,Junio,10,Aguascalientes,120508,San José de Gracia,607,94.84,16,2.5,17,2.66,640
+2026,Junio,11,Aguascalientes,120505,Villa Juárez,711,97.0,15,2.05,7,0.95,733
+2026,Junio,12,Baja California,220400,5 de Diciembre. Mexicali,19668,90.98,1120,5.18,829,3.83,21617
+2026,Junio,13,Baja California,220600,Ensenada,11740,91.55,626,4.88,457,3.56,12823
+2026,Junio,14,Baja California,220402,Estación Delta,2832,97.12,77,2.64,7,0.24,2916
+2026,Junio,15,Baja California,220900,Fray Junípero Serra. Tijuana,6838,97.76,152,2.17,5,0.07,6995
+2026,Junio,16,Baja California,220401,Los Algodones,488,96.44,2,0.4,16,3.16,506
+2026,Junio,17,Baja California,220800,Mesa de Otay,8971,92.47,367,3.78,364,3.75,9702
+2026,Junio,18,Baja California,220403,San Felipe,605,99.83,0,0.0,1,0.17,606
+2026,Junio,19,Baja California,220603,San Quintín,1645,88.11,94,5.03,128,6.86,1867
+2026,Junio,20,Baja California,220902,Tecate,1378,95.96,5,0.35,53,3.69,1436
+2026,Junio,21,Baja California Sur,321100,Cabo San Lucas,3330,92.84,183,5.1,74,2.06,3587
+2026,Junio,22,Baja California Sur,320500,Cd. Constitución,5758,97.61,117,1.98,24,0.41,5899
+2026,Junio,23,Baja California Sur,320603,Guerrero Negro,803,98.77,9,1.11,1,0.12,813
+2026,Junio,24,Baja California Sur,320700,La Paz,7858,97.41,206,2.55,3,0.04,8067
+2026,Junio,25,Baja California Sur,320900,La Paz,26420,97.45,646,2.38,45,0.17,27111
+2026,Junio,26,Baja California Sur,320501,Loreto,1535,84.81,50,2.76,225,12.43,1810
+2026,Junio,27,Baja California Sur,320503,Puerto San Carlos,162,92.05,3,1.7,11,6.25,176
+2026,Junio,28,Baja California Sur,320800,San José del Cabo,4744,96.09,122,2.47,71,1.44,4937
+2026,Junio,29,Baja California Sur,320600,Santa Rosalía,3372,99.65,4,0.12,8,0.24,3384
+2026,Junio,30,Baja California Sur,320607,Sebastián Vizcaino,986,99.9,1,0.1,0,0.0,987
+2026,Junio,31,Baja California Sur,320711,Todos Santos,408,94.88,10,2.33,12,2.79,430
+2026,Junio,32,Baja California Sur,320506,Villa Insurgentes,1080,100.0,0,0.0,0,0.0,1080
+2026,Junio,33,C.m.n. 20 de Noviembre,9620100,20 de Noviembre,45646,96.98,510,1.08,910,1.93,47066
+2026,Junio,34,Campeche,420401,Calkini,3046,98.74,38,1.23,1,0.03,3085
+2026,Junio,35,Campeche,420500,Cd. del Carmen,5241,93.57,188,3.36,172,3.07,5601
+2026,Junio,36,Campeche,420403,Champotón,766,99.35,5,0.65,0,0.0,771
+2026,Junio,37,Campeche,420400,Dr. Patricio Trueba Regil. Camp.,22518,97.44,545,2.36,47,0.2,23110
+2026,Junio,38,Campeche,420404,Escárcega,2384,97.58,54,2.21,5,0.2,2443
+2026,Junio,39,Campeche,420405,Hecelchakán,2570,99.88,3,0.12,0,0.0,2573
+2026,Junio,40,Campeche,420406,Hopelchén,690,96.77,9,1.26,14,1.96,713
+2026,Junio,41,Chiapas,720506,Acapetahua,520,92.69,27,4.81,14,2.5,561
+2026,Junio,42,Chiapas,720801,Arriaga,712,100.0,0,0.0,0,0.0,712
+2026,Junio,43,Chiapas,720802,Bochil,753,93.31,26,3.22,28,3.47,807
+2026,Junio,44,Chiapas,720501,Cacahoatán,354,99.44,2,0.56,0,0.0,356
+2026,Junio,45,Chiapas,720502,Cd. Hidalgo,273,97.15,0,0.0,8,2.85,281
+2026,Junio,46,Chiapas,720806,Chiapa de Corzo,1322,93.63,12,0.85,78,5.52,1412
+2026,Junio,47,Chiapas,720803,Cintalapa de Figueroa,1534,84.99,64,3.55,207,11.47,1805
+2026,Junio,48,Chiapas,720700,Comitán de Domínguez,7094,95.97,293,3.96,5,0.07,7392
+2026,Junio,49,Chiapas,720805,Copainalá,478,100.0,0,0.0,0,0.0,478
+2026,Junio,50,Chiapas,720400,Dr. Belisario Dominguez. Tuxtla Gutiérrez.,16086,92.09,1365,7.81,17,0.1,17468
+2026,Junio,51,Chiapas,720500,Dr. Roberto Nettel F.. Tapachula,11156,96.97,349,3.03,0,0.0,11505
+2026,Junio,52,Chiapas,720701,Frontera Comalapa,203,86.75,29,12.39,2,0.85,234
+2026,Junio,53,Chiapas,720503,Huixtla,865,99.31,5,0.57,1,0.11,871
+2026,Junio,54,Chiapas,720808,Jiquipilas,639,89.0,9,1.25,70,9.75,718
+2026,Junio,55,Chiapas,720702,Las Margaritas,230,72.56,84,26.5,3,0.95,317
+2026,Junio,56,Chiapas,720504,Mapastepec,468,99.79,1,0.21,0,0.0,469
+2026,Junio,57,Chiapas,720505,Motozintla de Mendoza,1388,99.93,1,0.07,0,0.0,1389
+2026,Junio,58,Chiapas,720601,Ocosingo,1574,96.68,48,2.95,6,0.37,1628
+2026,Junio,59,Chiapas,720809,Ocozocoautla de Espinosa,1304,98.86,13,0.99,2,0.15,1319
+2026,Junio,60,Chiapas,721100,Palenque,3466,90.31,351,9.15,21,0.55,3838
+2026,Junio,61,Chiapas,720811,Pichucalco,2127,95.25,42,1.88,64,2.87,2233
+2026,Junio,62,Chiapas,720604,Salto de Agua,403,94.6,10,2.35,13,3.05,426
+2026,Junio,63,Chiapas,720600,San Cristóbal de Las Casas,10270,96.02,359,3.36,67,0.63,10696
+2026,Junio,64,Chiapas,720816,Tapilula,689,100.0,0,0.0,0,0.0,689
+2026,Junio,65,Chiapas,720817,Tonalá,2762,97.15,66,2.32,15,0.53,2843
+2026,Junio,66,Chiapas,720800,Tuxtla Gutiérrez,17755,88.9,1220,6.11,997,4.99,19972
+2026,Junio,67,Chiapas,720820,Villa Flores,3374,99.44,17,0.5,2,0.06,3393
+2026,Junio,68,Chiapas,720603,Yajalón,1367,98.77,14,1.01,3,0.22,1384
+2026,Junio,69,Chihuahua,821010,Adolfo López Mateos (la Junta),123,87.23,16,11.35,2,1.42,141
+2026,Junio,70,Chihuahua,821101,Ascensión,23,100.0,0,0.0,0,0.0,23
+2026,Junio,71,Chihuahua,820701,Balleza,128,97.71,3,2.29,0,0.0,131
+2026,Junio,72,Chihuahua,821303,Cd. Camargo,2314,88.19,122,4.65,188,7.16,2624
+2026,Junio,73,Chihuahua,821000,Cd. Cuauhtémoc,8322,95.91,253,2.92,102,1.18,8677
+2026,Junio,74,Chihuahua,820600,Cd. Delicias,1979,91.16,106,4.88,86,3.96,2171
+2026,Junio,75,Chihuahua,821300,Cd. Delicias,8304,84.14,322,3.26,1243,12.59,9869
+2026,Junio,76,Chihuahua,821011,Cd. Guerrero,885,98.66,10,1.11,2,0.22,897
+2026,Junio,77,Chihuahua,820713,Cd. Jiménez,2329,93.99,109,4.4,40,1.61,2478
+2026,Junio,78,Chihuahua,820500,Cd. Juárez,12898,94.16,761,5.56,39,0.28,13698
+2026,Junio,79,Chihuahua,821100,Cd. Juárez,10618,94.96,550,4.92,13,0.12,11181
+2026,Junio,80,Chihuahua,821700,Chihuahua,27081,94.15,1633,5.68,49,0.17,28763
+2026,Junio,81,Chihuahua,821020,Creel,204,100.0,0,0.0,0,0.0,204
+2026,Junio,82,Chihuahua,821017,Gómez Farías,59,100.0,0,0.0,0,0.0,59
+2026,Junio,83,Chihuahua,820704,Guachochi,1611,99.08,12,0.74,3,0.18,1626
+2026,Junio,84,Chihuahua,820703,Guadalupe y Calvo,253,99.22,2,0.78,0,0.0,255
+2026,Junio,85,Chihuahua,820700,Hidalgo del Parral,11970,99.2,78,0.65,18,0.15,12066
+2026,Junio,86,Chihuahua,821109,Ignacio Zaragoza,19,100.0,0,0.0,0,0.0,19
+2026,Junio,87,Chihuahua,821013,Madera,513,100.0,0,0.0,0,0.0,513
+2026,Junio,88,Chihuahua,821009,Matachi,32,100.0,0,0.0,0,0.0,32
+2026,Junio,89,Chihuahua,821105,Nuevo Casas Grandes,2660,96.94,79,2.88,5,0.18,2744
+2026,Junio,90,Chihuahua,820408,Ojinaga,1514,91.37,107,6.46,36,2.17,1657
+2026,Junio,91,Chihuahua,820400,Presidente Gral. Lázaro Cárdenas. Chihuahua,12444,98.29,209,1.65,7,0.06,12660
+2026,Junio,92,Chihuahua,820705,San Francisco del Oro,155,97.48,2,1.26,2,1.26,159
+2026,Junio,93,Chihuahua,821006,San Juanito,75,97.4,2,2.6,0,0.0,77
+2026,Junio,94,Chihuahua,820706,Santa Bárbara,11,100.0,0,0.0,0,0.0,11
+2026,Junio,95,Chihuahua,821302,Saucillo,938,97.4,23,2.39,2,0.21,963
+2026,Junio,96,Chihuahua,821025,Temoris,69,100.0,0,0.0,0,0.0,69
+2026,Junio,97,Chihuahua,820707,Valle de Allende,172,100.0,0,0.0,0,0.0,172
+2026,Junio,98,Chihuahua,821108,Valle de San Buenaventura,43,100.0,0,0.0,0,0.0,43
+2026,Junio,99,Chihuahua,820708,Valle de Zaragoza,186,95.38,7,3.59,2,1.03,195
+2026,Junio,100,Chihuahua,820404,Villa Aldama,206,98.56,1,0.48,2,0.96,209
+2026,Junio,101,Coahuila,520601,Castaños,63,95.45,1,1.52,2,3.03,66
+2026,Junio,102,Coahuila,520800,Cd. Acuña,2852,92.36,168,5.44,68,2.2,3088
+2026,Junio,103,Coahuila,520701,Cd. Allende,62,100.0,0,0.0,0,0.0,62
+2026,Junio,104,Coahuila,520901,Cd. Melchor Muzquiz,465,92.26,32,6.35,7,1.39,504
+2026,Junio,105,Coahuila,521000,Cd. Sabinas,2185,95.5,102,4.46,1,0.04,2288
+2026,Junio,106,Coahuila,520602,Cuatro Cienegas de Carranza,317,99.37,2,0.63,0,0.0,319
+2026,Junio,107,Coahuila,521101,Francisco I. Madero,1333,97.3,33,2.41,4,0.29,1370
+2026,Junio,108,Coahuila,522001,General Cepeda,547,96.64,19,3.36,0,0.0,566
+2026,Junio,109,Coahuila,521601,Matamoros,2222,92.01,137,5.67,56,2.32,2415
+2026,Junio,110,Coahuila,520600,Monclova,7279,93.17,271,3.47,263,3.37,7813
+2026,Junio,111,Coahuila,520900,Nueva Rosita,2110,96.17,49,2.23,35,1.6,2194
+2026,Junio,112,Coahuila,520604,Ocampo,34,80.95,7,16.67,1,2.38,42
+2026,Junio,113,Coahuila,522007,Parras de la Fuente,2017,92.14,77,3.52,95,4.34,2189
+2026,Junio,114,Coahuila,520700,Piedras Negras,6065,98.7,72,1.17,8,0.13,6145
+2026,Junio,115,Coahuila,522006,Ramos Arizpe,986,98.11,19,1.89,0,0.0,1005
+2026,Junio,116,Coahuila,522000,Saltillo,15514,93.39,1009,6.07,89,0.54,16612
+2026,Junio,117,Coahuila,522100,Saltillo,18871,99.99,1,0.01,1,0.01,18873
+2026,Junio,118,Coahuila,520605,San Buenaventura,814,91.26,46,5.16,32,3.59,892
+2026,Junio,119,Coahuila,521100,San Pedro de Las Colonias,6890,94.41,286,3.92,122,1.67,7298
+2026,Junio,120,Coahuila,521600,Torreón,14533,96.25,439,2.91,127,0.84,15099
+2026,Junio,121,Coahuila,522002,U.h. Fovissste Chapultepec,2254,69.35,752,23.14,244,7.51,3250
+2026,Junio,122,Coahuila,522005,U.h.f. Lomas del Bosque,4510,99.78,10,0.22,0,0.0,4520
+2026,Junio,123,Coahuila,520703,Zaragoza,301,98.69,1,0.33,3,0.98,305
+2026,Junio,124,Colima,620400,Dr. Miguel Trejo Ochoa. Colima,18782,96.86,364,1.88,245,1.26,19391
+2026,Junio,125,Colima,620500,Manzanillo,5520,96.72,146,2.56,41,0.72,5707
+2026,Junio,126,Colima,620403,Tecoman,915,98.28,16,1.72,0,0.0,931
+2026,Junio,127,Durango,1020701,Canatlán de Las Manzanas,2310,99.44,10,0.43,3,0.13,2323
+2026,Junio,128,Durango,1020500,Cd. Lerdo,21307,93.62,464,2.04,987,4.34,22758
+2026,Junio,129,Durango,1020601,Cuencame,475,98.14,5,1.03,4,0.83,484
+2026,Junio,130,Durango,1020400,Dr. Santiago Ramon y Cajal. Dgo.,18118,97.53,437,2.35,22,0.12,18577
+2026,Junio,131,Durango,1020700,Durango,33668,97.45,518,1.5,362,1.05,34548
+2026,Junio,132,Durango,1020703,El Salto,653,96.45,19,2.81,5,0.74,677
+2026,Junio,133,Durango,1020600,Gómez Palacio,5072,99.96,1,0.02,1,0.02,5074
+2026,Junio,134,Durango,1020705,Guadalupe Victoria,1408,99.02,13,0.91,1,0.07,1422
+2026,Junio,135,Durango,1020707,José Guadalupe Aguilera,687,98.28,3,0.43,9,1.29,699
+2026,Junio,136,Durango,1020605,Las Nieves,447,99.55,0,0.0,2,0.45,449
+2026,Junio,137,Durango,1020606,Mapimí,94,100.0,0,0.0,0,0.0,94
+2026,Junio,138,Durango,1020708,Nombre de Dios,706,99.16,2,0.28,4,0.56,712
+2026,Junio,139,Durango,1020709,Nuevo Ideal,856,100.0,0,0.0,0,0.0,856
+2026,Junio,140,Durango,1020607,Paso Nacional,766,99.87,0,0.0,1,0.13,767
+2026,Junio,141,Durango,1020603,Rodeo,775,100.0,0,0.0,0,0.0,775
+2026,Junio,142,Durango,1020710,San Juan del Río,787,99.87,1,0.13,0,0.0,788
+2026,Junio,143,Durango,1020610,Santa María del Oro,695,97.2,18,2.52,2,0.28,715
+2026,Junio,144,Durango,1020712,Santiago Papasquíaro,1642,96.76,46,2.71,9,0.53,1697
+2026,Junio,145,Durango,1020716,Tepehuanes,364,97.07,3,0.8,8,2.13,375
+2026,Junio,146,Durango,1020611,Tlahualilo de Zaragoza,926,98.93,6,0.64,4,0.43,936
+2026,Junio,147,Durango,1020718,Vicente Guerrero,637,97.85,11,1.69,3,0.46,651
+2026,Junio,148,Durango,1020719,Villa Unión,682,89.97,17,2.24,59,7.78,758
+2026,Junio,149,Guanajuato,1120401,Abasolo,1619,96.31,50,2.97,12,0.71,1681
+2026,Junio,150,Guanajuato,1120701,Acámbaro,1953,81.96,92,3.86,338,14.18,2383
+2026,Junio,151,Guanajuato,1120702,Apaseo el Alto,1015,93.38,16,1.47,56,5.15,1087
+2026,Junio,152,Guanajuato,1120703,Apaseo el Grande,597,95.83,14,2.25,12,1.93,623
+2026,Junio,153,Guanajuato,1120700,Celaya,12792,77.12,2128,12.83,1668,10.06,16588
+2026,Junio,154,Guanajuato,1120705,Cortázar,2107,97.95,36,1.67,8,0.37,2151
+2026,Junio,155,Guanajuato,1120601,Dolores Hidalgo,1541,98.03,27,1.72,4,0.25,1572
+2026,Junio,156,Guanajuato,1120607,Dr. Mora,498,99.8,1,0.2,0,0.0,499
+2026,Junio,157,Guanajuato,1120600,Guanajuato. Gto.,12827,99.78,24,0.19,4,0.03,12855
+2026,Junio,158,Guanajuato,1120400,Irapuato,19867,91.4,1446,6.65,424,1.95,21737
+2026,Junio,159,Guanajuato,1120708,Juventino Rosas,1765,99.94,1,0.06,0,0.0,1766
+2026,Junio,160,Guanajuato,1120900,León,23955,99.3,130,0.54,39,0.16,24124
+2026,Junio,161,Guanajuato,1120403,Moroleón,1085,96.02,38,3.36,7,0.62,1130
+2026,Junio,162,Guanajuato,1120404,Pénjamo,1736,98.8,21,1.2,0,0.0,1757
+2026,Junio,163,Guanajuato,1120500,Salamanca,6168,97.81,135,2.14,3,0.05,6306
+2026,Junio,164,Guanajuato,1120710,Salvatierra,2532,98.79,26,1.01,5,0.2,2563
+2026,Junio,165,Guanajuato,1120610,San Felipe Torres Mochas,880,95.34,5,0.54,38,4.12,923
+2026,Junio,166,Guanajuato,1120410,San Francisco del Rincón,865,98.18,10,1.14,6,0.68,881
+2026,Junio,167,Guanajuato,1120604,San José Iturbide,1010,97.02,25,2.4,6,0.58,1041
+2026,Junio,168,Guanajuato,1120603,San Luís de la Paz,1432,99.1,9,0.62,4,0.28,1445
+2026,Junio,169,Guanajuato,1120711,San Miguel de Allende,3803,94.11,165,4.08,73,1.81,4041
+2026,Junio,170,Guanajuato,1120611,Silao,1908,94.83,88,4.37,16,0.8,2012
+2026,Junio,171,Guanajuato,1120405,Uriangato,982,98.3,9,0.9,8,0.8,999
+2026,Junio,172,Guanajuato,1120406,Valle de Santiago,1840,96.28,70,3.66,1,0.05,1911
+2026,Junio,173,Guanajuato,1120606,Villa Victoria,277,100.0,0,0.0,0,0.0,277
+2026,Junio,174,Guanajuato,1120715,Villagrán,2287,98.41,36,1.55,1,0.04,2324
+2026,Junio,175,Guanajuato,1120407,Yuriria,1402,93.47,52,3.47,46,3.07,1500
+2026,Junio,176,Guerrero,1220800,Acapulco,13141,86.7,1072,7.07,943,6.22,15156
+2026,Junio,177,Guerrero,1220601,Ajuchitlán del Progreso,433,99.54,2,0.46,0,0.0,435
+2026,Junio,178,Guerrero,1220603,Apaxtla de Castrejón,245,100.0,0,0.0,0,0.0,245
+2026,Junio,179,Guerrero,1220604,Arcelia,818,99.39,5,0.61,0,0.0,823
+2026,Junio,180,Guerrero,1220802,Atoyac de Álvarez,2224,100.0,0,0.0,0,0.0,2224
+2026,Junio,181,Guerrero,1220804,Ayutla de Los Libres,527,96.17,17,3.1,4,0.73,548
+2026,Junio,182,Guerrero,1220605,Buenavista de Cuéllar,230,100.0,0,0.0,0,0.0,230
+2026,Junio,183,Guerrero,1220900,Cd. Altamirano,2555,98.08,41,1.57,9,0.35,2605
+2026,Junio,184,Guerrero,1220803,Cd. Renacimiento,1699,96.48,62,3.52,0,0.0,1761
+2026,Junio,185,Guerrero,1220501,Chilapa de Álvarez,1865,100.0,0,0.0,0,0.0,1865
+2026,Junio,186,Guerrero,1220500,Chilpancingo de Los Bravo,22477,99.88,26,0.12,0,0.0,22503
+2026,Junio,187,Guerrero,1220805,Coyuca de Benítez,846,97.8,14,1.62,5,0.58,865
+2026,Junio,188,Guerrero,1220606,Coyuca de Catalán,858,93.57,56,6.11,3,0.33,917
+2026,Junio,189,Guerrero,1220807,Cuajinicuilapa,379,98.96,3,0.78,1,0.26,383
+2026,Junio,190,Guerrero,1220607,Cutzamala de Pinzón,325,99.09,2,0.61,1,0.3,328
+2026,Junio,191,Guerrero,1220503,El Ocotito,527,96.88,8,1.47,9,1.65,544
+2026,Junio,192,Guerrero,1220509,Huamuxtitlán,268,100.0,0,0.0,0,0.0,268
+2026,Junio,193,Guerrero,1220608,Huitzuco de Los Figueroa,746,100.0,0,0.0,0,0.0,746
+2026,Junio,194,Guerrero,1220600,Iguala de la Independencia,17080,99.98,3,0.02,0,0.0,17083
+2026,Junio,195,Guerrero,1220810,Las Vigas,358,99.72,1,0.28,0,0.0,359
+2026,Junio,196,Guerrero,1220801,Lic. Adolfo López Mateos,36,90.0,4,10.0,0,0.0,40
+2026,Junio,197,Guerrero,1220510,Malinaltepec,245,100.0,0,0.0,0,0.0,245
+2026,Junio,198,Guerrero,1220811,Marquelia,422,89.79,13,2.77,35,7.45,470
+2026,Junio,199,Guerrero,1220502,Mochitlán,866,99.88,1,0.12,0,0.0,867
+2026,Junio,200,Guerrero,1220504,Olinalá,303,90.72,30,8.98,1,0.3,334
+2026,Junio,201,Guerrero,1220700,Ometepec,3697,94.14,132,3.36,98,2.5,3927
+2026,Junio,202,Guerrero,1220812,Petatlán,239,94.47,11,4.35,3,1.19,253
+2026,Junio,203,Guerrero,1220813,San Jerónimo de Juárez,1286,97.65,31,2.35,0,0.0,1317
+2026,Junio,204,Guerrero,1220814,San Luis Acatlán,517,94.17,21,3.83,11,2.0,549
+2026,Junio,205,Guerrero,1220815,San Marcos,477,96.56,13,2.63,4,0.81,494
+2026,Junio,206,Guerrero,1220613,Taxco de Alarcón,2553,99.96,1,0.04,0,0.0,2554
+2026,Junio,207,Guerrero,1220816,Tecoanapa,397,100.0,0,0.0,0,0.0,397
+2026,Junio,208,Guerrero,1221000,Tecpan de Galeana,4239,97.76,88,2.03,9,0.21,4336
+2026,Junio,209,Guerrero,1220609,Teloloapan,2357,99.96,1,0.04,0,0.0,2358
+2026,Junio,210,Guerrero,1220505,Tierra Colorada,558,100.0,0,0.0,0,0.0,558
+2026,Junio,211,Guerrero,1220506,Tixtla de Guerrero,1681,100.0,0,0.0,0,0.0,1681
+2026,Junio,212,Guerrero,1221200,Tlapa de Comonfort,3539,94.88,187,5.01,4,0.11,3730
+2026,Junio,213,Guerrero,1220610,Tlapehuala,862,99.65,3,0.35,0,0.0,865
+2026,Junio,214,Guerrero,1220820,U.h.f. Acapulco,651,94.9,34,4.96,1,0.15,686
+2026,Junio,215,Guerrero,1220821,U.h.f. Vicente Guerrero 200,375,100.0,0,0.0,0,0.0,375
+2026,Junio,216,Guerrero,1220819,Zihuatanejo,2222,98.71,21,0.93,8,0.36,2251
+2026,Junio,217,H.r. 1 de Octubre,9020100,Primero de Octubre,28354,98.04,525,1.82,41,0.14,28920
+2026,Junio,218,H.r. Gral. Ignacio Zaragoza,9720100,Gral. Ignacio Zaragoza,24701,98.07,434,1.72,52,0.21,25187
+2026,Junio,219,H.r. Leon,3720300,León,16014,99.36,100,0.62,3,0.02,16117
+2026,Junio,220,H.r. Manuel Cardenas de la Vega,3320300,Dr. M.cardenas de la Vega.culiacán,34531,98.07,559,1.59,120,0.34,35210
+2026,Junio,221,H.r. Merida,3820300,Mérida,10998,99.72,28,0.25,3,0.03,11029
+2026,Junio,222,H.r. Monterrey,3520300,Monterrey,12736,96.7,302,2.29,133,1.01,13171
+2026,Junio,223,H.r. Presidente Adolfo Lopez Mateos,9820100,Lic. Adolfo López Mateos,30214,96.95,668,2.14,284,0.91,31166
+2026,Junio,224,H.r. Presidente Benito Juarez,3920300,Presidente Benito Juárez. Oax.,18305,98.5,241,1.3,38,0.2,18584
+2026,Junio,225,H.r. Puebla,3620300,Puebla. Pue.,27444,96.86,788,2.78,102,0.36,28334
+2026,Junio,226,Hae Acapulco,4620300,Hae Acapulco,12892,89.26,1481,10.25,71,0.49,14444
+2026,Junio,227,Hae Bicentenario de la Independencia,4220300,Bicentenario de la Independencia,19163,98.01,281,1.44,109,0.56,19553
+2026,Junio,228,Hae Centenario de la Revolución Mexicana,4320300,Centenario de la Revolución Mexicana,15369,97.84,327,2.08,13,0.08,15709
+2026,Junio,229,Hae Morelia,4420300,Morelia,15595,96.44,551,3.41,25,0.15,16171
+2026,Junio,230,Hae Tlajomulco de Zúñiga,4820300,Tlajomulco de Zúñiga,7534,92.92,518,6.39,56,0.69,8108
+2026,Junio,231,Hae Torreón,4720300,Torreón,10604,98.14,168,1.55,33,0.31,10805
+2026,Junio,232,Hae Veracruz.ver.,4520300,Veracruz. Ver.,19490,98.27,328,1.65,15,0.08,19833
+2026,Junio,233,Hidalgo,1321001,Actopan,2865,95.02,148,4.91,2,0.07,3015
+2026,Junio,234,Hidalgo,1321002,Apan,842,98.71,3,0.35,8,0.94,853
+2026,Junio,235,Hidalgo,1321003,Atotonilco el Grande,489,99.19,3,0.61,1,0.2,493
+2026,Junio,236,Hidalgo,1320705,Calnalí,454,100.0,0,0.0,0,0.0,454
+2026,Junio,237,Hidalgo,1320712,Chapulhuacán,13,92.86,1,7.14,0,0.0,14
+2026,Junio,238,Hidalgo,1320400,Dra. Columba Rivera Osorio. Pachuca,11037,95.77,451,3.91,37,0.32,11525
+2026,Junio,239,Hidalgo,1320701,Huautla,945,91.93,46,4.47,37,3.6,1028
+2026,Junio,240,Hidalgo,1320700,Huejutla de Reyes,8402,89.18,531,5.64,488,5.18,9421
+2026,Junio,241,Hidalgo,1320503,Huichapan,725,99.86,1,0.14,0,0.0,726
+2026,Junio,242,Hidalgo,1320500,Ixmiquilpan,6073,96.57,210,3.34,6,0.1,6289
+2026,Junio,243,Hidalgo,1320504,Jacala,341,98.84,0,0.0,4,1.16,345
+2026,Junio,244,Hidalgo,1321004,Metztitlán,398,100.0,0,0.0,0,0.0,398
+2026,Junio,245,Hidalgo,1321005,Mineral del Monte,629,98.9,7,1.1,0,0.0,636
+2026,Junio,246,Hidalgo,1320800,Mixquiahuala,4314,92.46,351,7.52,1,0.02,4666
+2026,Junio,247,Hidalgo,1320706,Molango,781,92.98,56,6.67,3,0.36,840
+2026,Junio,248,Hidalgo,1320506,Nopala,167,99.4,0,0.0,1,0.6,168
+2026,Junio,249,Hidalgo,1321000,Pachuca,25215,94.48,1457,5.46,16,0.06,26688
+2026,Junio,250,Hidalgo,1320702,San Felipe Orizatlán,456,99.13,3,0.65,1,0.22,460
+2026,Junio,251,Hidalgo,1321010,Servicio Geologico Mexicano Cmct Los Arcos,119,100.0,0,0.0,0,0.0,119
+2026,Junio,252,Hidalgo,1320508,Tasquillo,670,99.26,5,0.74,0,0.0,675
+2026,Junio,253,Hidalgo,1320509,Tecozautla,253,100.0,0,0.0,0,0.0,253
+2026,Junio,254,Hidalgo,1320602,Tenango de Doria,293,91.56,17,5.31,10,3.12,320
+2026,Junio,255,Hidalgo,1320801,Tepatepec,2122,96.45,77,3.5,1,0.05,2200
+2026,Junio,256,Hidalgo,1321006,Tepeapulco,696,96.53,17,2.36,8,1.11,721
+2026,Junio,257,Hidalgo,1320802,Tepeji del Río,690,100.0,0,0.0,0,0.0,690
+2026,Junio,258,Hidalgo,1320803,Tezontepec de Aldama,1150,99.65,3,0.26,1,0.09,1154
+2026,Junio,259,Hidalgo,1321007,Tizayuca,1798,95.33,88,4.67,0,0.0,1886
+2026,Junio,260,Hidalgo,1320703,Tlanchinol,295,97.68,3,0.99,4,1.32,302
+2026,Junio,261,Hidalgo,1320804,Tlaxcoapan,1052,99.25,2,0.19,6,0.57,1060
+2026,Junio,262,Hidalgo,1320805,Tula de Allende,1141,100.0,0,0.0,0,0.0,1141
+2026,Junio,263,Hidalgo,1320600,Tulancingo,7122,92.42,235,3.05,349,4.53,7706
+2026,Junio,264,Hidalgo,1320709,Xochicoatlán,18,100.0,0,0.0,0,0.0,18
+2026,Junio,265,Hidalgo,1321008,Zacualtipán,788,99.87,1,0.13,0,0.0,789
+2026,Junio,266,Hidalgo,1321009,Zapotlan de Juárez,430,99.77,1,0.23,0,0.0,431
+2026,Junio,267,Hidalgo,1320510,Zimapan,701,87.95,60,7.53,36,4.52,797
+2026,Junio,268,Jalisco,1420515,Acatlán de Juárez,124,96.88,4,3.12,0,0.0,128
+2026,Junio,269,Jalisco,1420401,Ahualulco de Mercado,850,95.94,33,3.72,3,0.34,886
+2026,Junio,270,Jalisco,1420402,Ameca,1808,93.78,114,5.91,6,0.31,1928
+2026,Junio,271,Jalisco,1420613,Arandas,225,100.0,0,0.0,0,0.0,225
+2026,Junio,272,Jalisco,1420601,Atequiza,549,94.98,24,4.15,5,0.87,578
+2026,Junio,273,Jalisco,1420607,Atotonilco el Alto,110,100.0,0,0.0,0,0.0,110
+2026,Junio,274,Jalisco,1420900,Autlan de Navarro,3007,96.97,89,2.87,5,0.16,3101
+2026,Junio,275,Jalisco,1420614,Ayotlán,134,99.26,1,0.74,0,0.0,135
+2026,Junio,276,Jalisco,1420901,Ayutla,87,100.0,0,0.0,0,0.0,87
+2026,Junio,277,Jalisco,1420415,Bolaños,1,100.0,0,0.0,0,0.0,1
+2026,Junio,278,Jalisco,1420914,Casimiro Castillo,184,99.46,1,0.54,0,0.0,185
+2026,Junio,279,Jalisco,1420800,Cd. Guzmán,10918,98.06,215,1.93,1,0.01,11134
+2026,Junio,280,Jalisco,1420602,Chapala,311,100.0,0,0.0,0,0.0,311
+2026,Junio,281,Jalisco,1420907,Cihuatlán,75,100.0,0,0.0,0,0.0,75
+2026,Junio,282,Jalisco,1420504,Cocula,177,98.88,2,1.12,0,0.0,179
+2026,Junio,283,Jalisco,1420403,Colotlán,423,99.76,1,0.24,0,0.0,424
+2026,Junio,284,Jalisco,1420915,Cuautitlán,165,100.0,0,0.0,0,0.0,165
+2026,Junio,285,Jalisco,1420417,Cuquio,85,100.0,0,0.0,0,0.0,85
+2026,Junio,286,Jalisco,1420400,Dr. Arturo Glez.. Guadalajara 1,10478,88.22,696,5.86,703,5.92,11877
+2026,Junio,287,Jalisco,1420414,El Arenal,103,100.0,0,0.0,0,0.0,103
+2026,Junio,288,Jalisco,1420902,El Grullo,391,86.5,37,8.19,24,5.31,452
+2026,Junio,289,Jalisco,1420609,El Salto,553,100.0,0,0.0,0,0.0,553
+2026,Junio,290,Jalisco,1421004,El Tuito,171,85.5,23,11.5,6,3.0,200
+2026,Junio,291,Jalisco,1420701,Encarnación de Díaz,163,100.0,0,0.0,0,0.0,163
+2026,Junio,292,Jalisco,1420522,Guachinango,14,93.33,1,6.67,0,0.0,15
+2026,Junio,293,Jalisco,1421300,Guadalajara,4316,98.31,71,1.62,3,0.07,4390
+2026,Junio,294,Jalisco,1420500,Guadalajara # 2,6931,70.5,442,4.5,2458,25.0,9831
+2026,Junio,295,Jalisco,1420600,Guadalajara # 3,9523,95.21,404,4.04,75,0.75,10002
+2026,Junio,296,Jalisco,1420408,Huejúcar,29,100.0,0,0.0,0,0.0,29
+2026,Junio,297,Jalisco,1420702,Jalostotitlán,277,100.0,0,0.0,0,0.0,277
+2026,Junio,298,Jalisco,1420618,Jesus María,16,100.0,0,0.0,0,0.0,16
+2026,Junio,299,Jalisco,1420603,Jocotepec,519,100.0,0,0.0,0,0.0,519
+2026,Junio,300,Jalisco,1420604,La Barca,904,93.0,42,4.32,26,2.67,972
+2026,Junio,301,Jalisco,1420903,La Huerta,276,86.25,12,3.75,32,10.0,320
+2026,Junio,302,Jalisco,1420700,Lagos de Moreno,2151,95.69,57,2.54,40,1.78,2248
+2026,Junio,303,Jalisco,1420405,Magdalena,275,100.0,0,0.0,0,0.0,275
+2026,Junio,304,Jalisco,1421006,Mascota,186,93.94,10,5.05,2,1.01,198
+2026,Junio,305,Jalisco,1420605,Ocotlan,851,91.02,81,8.66,3,0.32,935
+2026,Junio,306,Jalisco,1420703,Ojuelos de Jalisco,197,99.49,0,0.0,1,0.51,198
+2026,Junio,307,Jalisco,1420617,Poncitlán,62,96.88,1,1.56,1,1.56,64
+2026,Junio,308,Jalisco,1421000,Puerto Vallarta,6058,92.52,483,7.38,7,0.11,6548
+2026,Junio,309,Jalisco,1420704,San Juan de Los Lagos,275,100.0,0,0.0,0,0.0,275
+2026,Junio,310,Jalisco,1420707,San Julián,127,99.22,1,0.78,0,0.0,128
+2026,Junio,311,Jalisco,1420611,San Martín de Las Flores,424,94.43,22,4.9,3,0.67,449
+2026,Junio,312,Jalisco,1420705,San Miguel el Alto,163,98.79,2,1.21,0,0.0,165
+2026,Junio,313,Jalisco,1420913,San Patricio Melaque,156,100.0,0,0.0,0,0.0,156
+2026,Junio,314,Jalisco,1420808,Sayula,728,100.0,0,0.0,0,0.0,728
+2026,Junio,315,Jalisco,1420406,Tala,419,100.0,0,0.0,0,0.0,419
+2026,Junio,316,Jalisco,1421005,Talpa de Allende,80,100.0,0,0.0,0,0.0,80
+2026,Junio,317,Jalisco,1420502,Tecolotlán,212,90.21,9,3.83,14,5.96,235
+2026,Junio,318,Jalisco,1420706,Teocaltiche,205,95.79,5,2.34,4,1.87,214
+2026,Junio,319,Jalisco,1420608,Tepatitlán de Morelos,678,93.0,46,6.31,5,0.69,729
+2026,Junio,320,Jalisco,1420409,Tequila,124,100.0,0,0.0,0,0.0,124
+2026,Junio,321,Jalisco,1420612,Tizapán el Alto,487,99.8,1,0.2,0,0.0,488
+2026,Junio,322,Jalisco,1421001,Tomatlán,943,94.11,54,5.39,5,0.5,1002
+2026,Junio,323,Jalisco,1420801,Tuxpan,912,100.0,0,0.0,0,0.0,912
+2026,Junio,324,Jalisco,1420510,U.h. Fovissste Miravalle,2109,99.01,13,0.61,8,0.38,2130
+2026,Junio,325,Jalisco,1420509,U.h.f. Estatuto Jurídico Tuzania,1841,66.8,171,6.2,744,27.0,2756
+2026,Junio,326,Jalisco,1420627,U.h.f. Unidad Modelo,490,68.25,17,2.37,211,29.39,718
+2026,Junio,327,Jalisco,1420904,Unión de Tula,406,95.53,19,4.47,0,0.0,425
+2026,Junio,328,Jalisco,1420912,Villa Purificación,75,100.0,0,0.0,0,0.0,75
+2026,Junio,329,Jalisco,1420619,Yahualica de González Gallo,566,78.83,33,4.6,119,16.57,718
+2026,Junio,330,Jalisco,1420519,Zacoalco de Torres,64,95.52,3,4.48,0,0.0,67
+2026,Junio,331,Jalisco,1421900,Zapopan,16572,99.93,9,0.05,3,0.02,16584
+2026,Junio,332,Jalisco,1420606,Zapotlanejo,203,99.02,2,0.98,0,0.0,205
+2026,Junio,333,México,1521001,Amecameca de Juárez,1320,99.32,8,0.6,1,0.08,1329
+2026,Junio,334,México,1521302,Atlacomulco de Fabela,2215,95.56,61,2.63,42,1.81,2318
+2026,Junio,335,México,1521319,Capulhúac de Mirafuentes,485,97.78,7,1.41,4,0.81,496
+2026,Junio,336,México,1521002,Chalco de Díaz Covarrubias,7866,96.3,240,2.94,62,0.76,8168
+2026,Junio,337,México,1521600,Cuautitlán Izcalli,9222,99.45,44,0.47,7,0.08,9273
+2026,Junio,338,México,1520500,Ecatepec de Morelos,11601,89.47,609,4.7,756,5.83,12966
+2026,Junio,339,México,1521900,Héroes de Tecámac,2807,87.2,159,4.94,253,7.86,3219
+2026,Junio,340,México,1521303,Ixtapan de la Sal,623,95.99,19,2.93,7,1.08,649
+2026,Junio,341,México,1521304,Ixtlahuaca de Rayón,1887,96.52,63,3.22,5,0.26,1955
+2026,Junio,342,México,1521305,Jilotepec de Abasolo,1029,93.63,20,1.82,50,4.55,1099
+2026,Junio,343,México,1522000,Juana Belén Gutiérrez Chávez,2796,90.43,179,5.79,117,3.78,3092
+2026,Junio,344,México,1521316,Lerma de Villada (villa Carmela),1442,95.81,62,4.12,1,0.07,1505
+2026,Junio,345,México,1521300,Nueva Oxtotitlán,16189,94.93,769,4.51,95,0.56,17053
+2026,Junio,346,México,1521400,Pantitlan,16550,97.1,461,2.7,34,0.2,17045
+2026,Junio,347,México,1521308,Polotitlán de Ilustración,131,97.04,4,2.96,0,0.0,135
+2026,Junio,348,México,1521309,San Felipe del Progreso,408,99.27,2,0.49,1,0.24,411
+2026,Junio,349,México,1521318,San Jerónimo Acazulco,469,95.91,1,0.2,19,3.89,489
+2026,Junio,350,México,1520501,San Juan Teotihuacán,610,95.91,16,2.52,10,1.57,636
+2026,Junio,351,México,1521311,San Pedro Limón,189,100.0,0,0.0,0,0.0,189
+2026,Junio,352,México,1521310,Santiago Tianguistengo,1629,95.99,24,1.41,44,2.59,1697
+2026,Junio,353,México,1520700,Satélite Naucalpan,6836,99.99,1,0.01,0,0.0,6837
+2026,Junio,354,México,1521312,Tejupilco de Hidalgo,2059,97.12,54,2.55,7,0.33,2120
+2026,Junio,355,México,1521306,Tenancingo de Degollado,1358,86.11,35,2.22,184,11.67,1577
+2026,Junio,356,México,1520503,Tepexpan,1581,99.31,6,0.38,5,0.31,1592
+2026,Junio,357,México,1521313,Texcaltitlán,612,99.84,1,0.16,0,0.0,613
+2026,Junio,358,México,1521000,Texcoco de Mora,13442,97.41,352,2.55,6,0.04,13800
+2026,Junio,359,México,1520800,Tlalnepantla,10562,95.92,432,3.92,17,0.15,11011
+2026,Junio,360,México,1520400,Toluca,10898,100.0,0,0.0,0,0.0,10898
+2026,Junio,361,México,1520600,Valle de Aragón,17140,94.74,407,2.25,544,3.01,18091
+2026,Junio,362,México,1521314,Valle de Bravo,490,100.0,0,0.0,0,0.0,490
+2026,Junio,363,México,1521317,Villa Cuauhtémoc,2281,100.0,0,0.0,0,0.0,2281
+2026,Junio,364,México,1521100,Xalostoc,14637,97.39,362,2.41,30,0.2,15029
+2026,Junio,365,México,1521320,Zinacantepec S.a.g.a.r.p.a.,70,100.0,0,0.0,0,0.0,70
+2026,Junio,366,México,1520502,Zumpango de Ocampo,1305,95.6,36,2.64,24,1.76,1365
+2026,Junio,367,Michoacán,1620600,Apatzingán de la Constitución,7624,99.99,0,0.0,1,0.01,7625
+2026,Junio,368,Michoacán,1621007,Ario de Rosales,631,91.18,13,1.88,48,6.94,692
+2026,Junio,369,Michoacán,1621201,Arteaga,675,72.27,71,7.6,188,20.13,934
+2026,Junio,370,Michoacán,1620809,Cd. Hidalgo,3125,90.4,297,8.59,35,1.01,3457
+2026,Junio,371,Michoacán,1621204,El Ranchito,334,99.11,2,0.59,1,0.3,337
+2026,Junio,372,Michoacán,1620810,Huetamo de Nuñez,2456,94.43,77,2.96,68,2.61,2601
+2026,Junio,373,Michoacán,1621101,Jiquilpan de Juárez,1351,84.65,78,4.89,167,10.46,1596
+2026,Junio,374,Michoacán,1620607,La Huacana,551,99.82,0,0.0,1,0.18,552
+2026,Junio,375,Michoacán,1620700,La Piedad de Cabadas,5717,98.2,96,1.65,9,0.15,5822
+2026,Junio,376,Michoacán,1620904,Los Reyes de Salgado,845,92.15,37,4.03,35,3.82,917
+2026,Junio,377,Michoacán,1621402,Maravatío de Ocampo,1732,96.22,65,3.61,3,0.17,1800
+2026,Junio,378,Michoacán,1621400,Morelia,28478,97.09,822,2.8,32,0.11,29332
+2026,Junio,379,Michoacán,1620604,Nueva Italia de Ruiz,2256,100.0,0,0.0,0,0.0,2256
+2026,Junio,380,Michoacán,1620508,Paracho de Verduzco,451,77.09,49,8.38,85,14.53,585
+2026,Junio,381,Michoacán,1621000,Pátzcuaro,7652,95.46,282,3.52,82,1.02,8016
+2026,Junio,382,Michoacán,1621403,Puruándiro,496,98.61,6,1.19,1,0.2,503
+2026,Junio,383,Michoacán,1621200,R. Flores Magón. Lázaro Cárdenas,6224,98.53,51,0.81,42,0.66,6317
+2026,Junio,384,Michoacán,1621100,Sahuayo,5226,97.23,136,2.53,13,0.24,5375
+2026,Junio,385,Michoacán,1621006,Tacámbaro de Codallos,1493,87.57,62,3.64,150,8.8,1705
+2026,Junio,386,Michoacán,1620500,Uruapan del Progreso,9403,75.95,1008,8.14,1969,15.9,12380
+2026,Junio,387,Michoacán,1621300,Zacapu,4318,84.52,283,5.54,508,9.94,5109
+2026,Junio,388,Michoacán,1620900,Zamora,10162,96.97,305,2.91,13,0.12,10480
+2026,Junio,389,Michoacán,1620800,Zitácuaro,9346,96.9,243,2.52,56,0.58,9645
+2026,Junio,390,Morelos,1720801,Amacuzac,633,96.49,22,3.35,1,0.15,656
+2026,Junio,391,Morelos,1720511,Atlatlahucán,809,100.0,0,0.0,0,0.0,809
+2026,Junio,392,Morelos,1720509,Axochiapan,694,99.43,4,0.57,0,0.0,698
+2026,Junio,393,Morelos,1720504,Cd. Ayala,2037,96.91,47,2.24,18,0.86,2102
+2026,Junio,394,Morelos,1720600,Cuernavaca,1,100.0,0,0.0,0,0.0,2
+2026,Junio,395,Morelos,1720900,Dr Carlos Calero Elorduy,23607,99.21,140,0.59,49,0.21,23796
+2026,Junio,396,Morelos,1720500,Dr. Rafael Barba Ocampo. Cuautla,16173,99.22,122,0.75,5,0.03,16300
+2026,Junio,397,Morelos,1720602,Emiliano Zapata,1072,96.4,32,2.88,8,0.72,1112
+2026,Junio,398,Morelos,1720603,Jiutepec,3326,95.99,86,2.48,53,1.53,3465
+2026,Junio,399,Morelos,1720800,Jojutla de Juárez,6376,96.49,224,3.39,8,0.12,6608
+2026,Junio,400,Morelos,1720501,Jonacatepec,850,98.72,6,0.7,5,0.58,861
+2026,Junio,401,Morelos,1720512,Ocuituco,746,100.0,0,0.0,0,0.0,746
+2026,Junio,402,Morelos,1720606,Puente de Ixtla,670,97.24,19,2.76,0,0.0,689
+2026,Junio,403,Morelos,1720607,S.e.p.,262,99.62,0,0.0,1,0.38,263
+2026,Junio,404,Morelos,1720608,Temixco,1792,85.7,118,5.64,181,8.66,2091
+2026,Junio,405,Morelos,1720502,Tepalcingo,660,100.0,0,0.0,0,0.0,660
+2026,Junio,406,Morelos,1720609,Tepoztlán,1067,99.44,6,0.56,0,0.0,1073
+2026,Junio,407,Morelos,1720610,Tetecala,914,83.32,37,3.37,146,13.31,1097
+2026,Junio,408,Morelos,1720508,Tetela del Volcán,440,100.0,0,0.0,0,0.0,440
+2026,Junio,409,Morelos,1720803,Tlaltizapan,1115,99.2,9,0.8,0,0.0,1124
+2026,Junio,410,Morelos,1720802,Tlaquiltenango,791,92.3,58,6.77,8,0.93,857
+2026,Junio,411,Morelos,1720503,Tlayacapan,536,99.63,2,0.37,0,0.0,538
+2026,Junio,412,Morelos,1720613,Tres Marías,639,88.38,23,3.18,61,8.44,723
+2026,Junio,413,Morelos,1720614,Xochitepec,1773,93.96,71,3.76,43,2.28,1887
+2026,Junio,414,Morelos,1720804,Xoxocotla,925,100.0,0,0.0,0,0.0,925
+2026,Junio,415,Morelos,1720505,Yautepec,2177,92.25,82,3.47,101,4.28,2360
+2026,Junio,416,Morelos,1720506,Yecapixtla,813,99.88,1,0.12,0,0.0,814
+2026,Junio,417,Morelos,1720805,Zacatepec,2209,97.57,54,2.39,1,0.04,2264
+2026,Junio,418,Morelos,1720507,Zacualpan de Amilpas,730,100.0,0,0.0,0,0.0,730
+2026,Junio,419,Nayarit,1820500,Acaponeta,5283,94.76,286,5.13,6,0.11,5575
+2026,Junio,420,Nayarit,1820601,Ahuacatlán,571,99.13,4,0.69,1,0.17,576
+2026,Junio,421,Nayarit,1820602,Amatlán de Cañas,130,100.0,0,0.0,0,0.0,130
+2026,Junio,422,Nayarit,1820603,Compostela,1245,95.48,33,2.53,26,1.99,1304
+2026,Junio,423,Nayarit,1820600,Dr. Joaquín Cánovas Puchades.tepic,16401,95.59,736,4.29,20,0.12,17157
+2026,Junio,424,Nayarit,1820604,Ixtlan del Río,637,96.52,14,2.12,9,1.36,660
+2026,Junio,425,Nayarit,1820607,Jala,249,99.6,1,0.4,0,0.0,250
+2026,Junio,426,Nayarit,1820606,Las Varas,271,100.0,0,0.0,0,0.0,271
+2026,Junio,427,Nayarit,1820609,Peñita de Jaltemba,315,99.68,0,0.0,1,0.32,316
+2026,Junio,428,Nayarit,1820503,Rosamorada,493,94.99,15,2.89,11,2.12,519
+2026,Junio,429,Nayarit,1820504,Ruíz,449,100.0,0,0.0,0,0.0,449
+2026,Junio,430,Nayarit,1820608,San Blas,569,100.0,0,0.0,0,0.0,569
+2026,Junio,431,Nayarit,1820501,San Felipe Aztatán,579,95.07,22,3.61,8,1.31,609
+2026,Junio,432,Nayarit,1820610,San Juan de Abajo,334,99.11,2,0.59,1,0.3,337
+2026,Junio,433,Nayarit,1820616,San Pedro Lagunillas,102,100.0,0,0.0,0,0.0,102
+2026,Junio,434,Nayarit,1820611,Santa María del Oro,158,100.0,0,0.0,0,0.0,158
+2026,Junio,435,Nayarit,1820612,Santiago Ixcuintla,209,95.43,3,1.37,7,3.2,219
+2026,Junio,436,Nayarit,1820505,Tecuala,1334,89.35,68,4.55,91,6.1,1493
+2026,Junio,437,Nayarit,1820400,Tepic,18175,97.52,457,2.45,6,0.03,18638
+2026,Junio,438,Nayarit,1820506,Tuxpan,1256,87.28,76,5.28,107,7.44,1439
+2026,Junio,439,Nayarit,1820613,Villa Hidalgo,534,98.52,5,0.92,3,0.55,542
+2026,Junio,440,Nuevo León,1920401,Aramberri,536,100.0,0,0.0,0,0.0,536
+2026,Junio,441,Nuevo León,1920404,Cadereyta de Jiménez,1291,99.85,2,0.15,0,0.0,1293
+2026,Junio,442,Nuevo León,1920405,Cd. Anáhuac,452,99.34,3,0.66,0,0.0,455
+2026,Junio,443,Nuevo León,1920424,Cerralvo,148,96.1,6,3.9,0,0.0,154
+2026,Junio,444,Nuevo León,1920400,Constitución,16575,91.89,884,4.9,578,3.2,18037
+2026,Junio,445,Nuevo León,1920407,Dr. Arroyo,1038,99.52,5,0.48,0,0.0,1043
+2026,Junio,446,Nuevo León,1920427,El Potosí,248,84.64,20,6.83,25,8.53,293
+2026,Junio,447,Nuevo León,1920800,Escobedo,9103,95.42,411,4.31,26,0.27,9540
+2026,Junio,448,Nuevo León,1920408,Galeana,1925,97.32,50,2.53,3,0.15,1978
+2026,Junio,449,Nuevo León,1920410,Gral. Terán,72,97.3,2,2.7,0,0.0,74
+2026,Junio,450,Nuevo León,1920600,Guadalupe Col. de Maestros,9885,94.02,420,3.99,209,1.99,10514
+2026,Junio,451,Nuevo León,1920425,Hualahuises,125,100.0,0,0.0,0,0.0,125
+2026,Junio,452,Nuevo León,1920412,Iturbide,143,99.31,1,0.69,0,0.0,144
+2026,Junio,453,Nuevo León,1920500,Linares,2895,97.38,77,2.59,1,0.03,2973
+2026,Junio,454,Nuevo León,1920416,Montemorelos,1764,95.2,32,1.73,57,3.08,1853
+2026,Junio,455,Nuevo León,1920419,Sabinas Hidalgo,1980,93.97,112,5.32,15,0.71,2107
+2026,Junio,456,Nuevo León,1920431,San José de Raíces,163,97.6,4,2.4,0,0.0,167
+2026,Junio,457,Nuevo León,1920403,U.h.f. Col. Burócratas Federales,1502,99.4,8,0.53,1,0.07,1511
+2026,Junio,458,Nuevo León,1920423,Villa de Santiago,328,100.0,0,0.0,0,0.0,328
+2026,Junio,459,Nuevo León,1920429,Villa Dorada,2170,84.21,147,5.7,260,10.09,2577
+2026,Junio,460,Oaxaca,2020601,Acatlan de Pérez Figueroa,565,99.3,4,0.7,0,0.0,569
+2026,Junio,461,Oaxaca,2020914,Asuncion Nochixtlán,553,93.57,10,1.69,28,4.74,591
+2026,Junio,462,Oaxaca,2020901,Ayutla Mixe,162,94.74,8,4.68,1,0.58,171
+2026,Junio,463,Oaxaca,2020401,Cd. Ixtepec,1967,92.48,57,2.68,103,4.84,2127
+2026,Junio,464,Oaxaca,2020406,El Espinal,1061,99.81,2,0.19,0,0.0,1063
+2026,Junio,465,Oaxaca,2020904,Guelatao de Juárez,670,91.16,59,8.03,6,0.82,735
+2026,Junio,466,Oaxaca,2020700,Huajuapan de León,7112,95.82,157,2.12,153,2.06,7422
+2026,Junio,467,Oaxaca,2020905,Huautla de Jiménez,387,100.0,0,0.0,0,0.0,387
+2026,Junio,468,Oaxaca,2020402,Juchitán de Zaragoza,3499,97.6,75,2.09,11,0.31,3585
+2026,Junio,469,Oaxaca,2020702,Juxtlahuaca,134,100.0,0,0.0,0,0.0,134
+2026,Junio,470,Oaxaca,2020602,Loma Bonita,668,95.84,0,0.0,29,4.16,697
+2026,Junio,471,Oaxaca,2020501,Matías Romero,1008,94.74,51,4.79,5,0.47,1064
+2026,Junio,472,Oaxaca,2020906,Miahuatlán de Porfirio Díaz,601,97.41,4,0.65,12,1.94,617
+2026,Junio,473,Oaxaca,2020900,Oaxaca,14549,85.93,1373,8.11,1009,5.96,16931
+2026,Junio,474,Oaxaca,2021000,Pinotepa Nacional,2732,95.89,90,3.16,27,0.95,2849
+2026,Junio,475,Oaxaca,2020802,Pochutla,515,95.55,17,3.15,7,1.3,539
+2026,Junio,476,Oaxaca,2020800,Puerto Escondido,2337,96.37,52,2.14,36,1.48,2425
+2026,Junio,477,Oaxaca,2020708,Putla Villa de Guerrero,830,94.64,13,1.48,34,3.88,877
+2026,Junio,478,Oaxaca,2020803,Río Grande,353,94.64,20,5.36,0,0.0,373
+2026,Junio,479,Oaxaca,2020400,Salina Cruz,3512,92.18,83,2.18,215,5.64,3810
+2026,Junio,480,Oaxaca,2020504,San Francisco del Mar,64,96.97,1,1.52,1,1.52,66
+2026,Junio,481,Oaxaca,2020503,San Francisco Ixhuatán,61,98.39,1,1.61,0,0.0,62
+2026,Junio,482,Oaxaca,2020604,San Lucas Ojitlán,201,95.71,5,2.38,4,1.9,210
+2026,Junio,483,Oaxaca,2020908,San Pablo Huixtepec,560,93.49,28,4.67,11,1.84,599
+2026,Junio,484,Oaxaca,2020507,San Pedro Comitancillo,231,95.06,11,4.53,1,0.41,243
+2026,Junio,485,Oaxaca,2020502,San Pedro Tapanatepec,450,98.9,5,1.1,0,0.0,455
+2026,Junio,486,Oaxaca,2020804,Santa Rosa de Lima,200,93.9,7,3.29,6,2.82,213
+2026,Junio,487,Oaxaca,2020404,Santiago Laollaga,274,99.64,1,0.36,0,0.0,275
+2026,Junio,488,Oaxaca,2020705,Silacayoapam,179,99.44,0,0.0,1,0.56,180
+2026,Junio,489,Oaxaca,2020706,Tamazulapam,976,97.02,18,1.79,12,1.19,1006
+2026,Junio,490,Oaxaca,2020500,Tehuantepec,5985,96.18,176,2.83,62,1.0,6223
+2026,Junio,491,Oaxaca,2020911,Telixtlahuaca,723,93.65,0,0.0,49,6.35,772
+2026,Junio,492,Oaxaca,2020605,Temascal,991,99.9,1,0.1,0,0.0,992
+2026,Junio,493,Oaxaca,2020910,Teotitlán de Flores Magón,574,97.62,4,0.68,10,1.7,588
+2026,Junio,494,Oaxaca,2020912,Tlacolula de Matamoros,349,100.0,0,0.0,0,0.0,349
+2026,Junio,495,Oaxaca,2021100,Tlaxiaco,1760,93.62,47,2.5,73,3.88,1880
+2026,Junio,496,Oaxaca,2020600,Tuxtepec,6331,95.48,147,2.22,153,2.31,6631
+2026,Junio,497,Oaxaca,2020403,Unión Hidalgo,1234,96.78,36,2.82,5,0.39,1275
+2026,Junio,498,Oaxaca,2020606,Valle Nacional,388,96.04,14,3.47,2,0.5,404
+2026,Junio,499,Puebla,2120500,Acatlán de Osorio,2849,97.67,53,1.82,15,0.51,2917
+2026,Junio,500,Puebla,2121411,Acatzingo de Hidalgo,441,100.0,0,0.0,0,0.0,441
+2026,Junio,501,Puebla,2120600,Atlixco,1778,100.0,0,0.0,0,0.0,1778
+2026,Junio,502,Puebla,2120801,Cd. Serdán,638,98.76,7,1.08,1,0.15,646
+2026,Junio,503,Puebla,2120602,Chiautla de Tapia,565,98.95,5,0.88,1,0.18,571
+2026,Junio,504,Puebla,2120703,Chignahuapán,709,94.53,18,2.4,23,3.07,750
+2026,Junio,505,Puebla,2121412,Cholula,1398,99.43,4,0.28,4,0.28,1406
+2026,Junio,506,Puebla,2121413,Col. Magisterial Federal México 68,306,99.67,0,0.0,1,0.33,307
+2026,Junio,507,Puebla,2121416,Col. Reforma Sur,471,99.79,1,0.21,0,0.0,472
+2026,Junio,508,Puebla,2121001,Cuetzalán del Progreso,547,100.0,0,0.0,0,0.0,547
+2026,Junio,509,Puebla,2120802,Esperanza,394,100.0,0,0.0,0,0.0,394
+2026,Junio,510,Puebla,2120601,Estación Atencingo,280,100.0,0,0.0,0,0.0,280
+2026,Junio,511,Puebla,2120805,Guadalupe Victoria,120,100.0,0,0.0,0,0.0,120
+2026,Junio,512,Puebla,2120700,Huauchinango,4672,97.5,88,1.84,32,0.67,4792
+2026,Junio,513,Puebla,2121011,Huehuetla,47,100.0,0,0.0,0,0.0,47
+2026,Junio,514,Puebla,2120901,Huejotzingo,379,98.7,5,1.3,0,0.0,384
+2026,Junio,515,Puebla,2120603,Izúcar de Matamoros,1416,97.39,36,2.48,2,0.14,1454
+2026,Junio,516,Puebla,2121405,Libres,431,99.77,1,0.23,0,0.0,432
+2026,Junio,517,Puebla,2120701,Pahuatlán del Valle,229,99.57,0,0.0,1,0.43,230
+2026,Junio,518,Puebla,2121400,Puebla. Pue.,20510,99.49,106,0.51,0,0.0,20616
+2026,Junio,519,Puebla,2121406,San Juan Ixcaquixtla,594,98.02,6,0.99,6,0.99,606
+2026,Junio,520,Puebla,2120900,San Martín Texmelucan,2866,93.57,77,2.51,120,3.92,3063
+2026,Junio,521,Puebla,2121407,Tecamachalco,786,90.97,16,1.85,62,7.18,864
+2026,Junio,522,Puebla,2120800,Tehuacán,7024,96.48,162,2.23,94,1.29,7280
+2026,Junio,523,Puebla,2121408,Tepeaca,875,99.77,2,0.23,0,0.0,877
+2026,Junio,524,Puebla,2120704,Tetela de Ocampo,263,100.0,0,0.0,0,0.0,263
+2026,Junio,525,Puebla,2121000,Teziutlán,6854,98.0,89,1.27,51,0.73,6994
+2026,Junio,526,Puebla,2121004,Tlatlauquitepec,1492,97.39,36,2.35,4,0.26,1532
+2026,Junio,527,Puebla,2121414,U.h. Fovissste San Roque,793,99.62,2,0.25,1,0.13,796
+2026,Junio,528,Puebla,2121417,U.h. Fovissste Villa Verde,424,100.0,0,0.0,0,0.0,424
+2026,Junio,529,Puebla,2121404,Villa Rafael Lara Grajales,106,94.64,3,2.68,3,2.68,112
+2026,Junio,530,Puebla,2120702,Xicotepec de Juárez,1036,91.04,59,5.18,43,3.78,1138
+2026,Junio,531,Puebla,2121006,Zacapoaxtla,892,95.71,39,4.18,1,0.11,932
+2026,Junio,532,Puebla,2120705,Zacatlán,852,96.71,26,2.95,3,0.34,881
+2026,Junio,533,Puebla,2121007,Zaragoza,919,91.08,39,3.87,51,5.05,1009
+2026,Junio,534,Queretaro,2220503,Amealco,806,98.77,6,0.74,4,0.49,816
+2026,Junio,535,Queretaro,2220519,Azteca Iii,3107,93.08,183,5.48,48,1.44,3338
+2026,Junio,536,Queretaro,2220505,Cadereyta de Montes,731,98.92,6,0.81,2,0.27,739
+2026,Junio,537,Queretaro,2220518,Col. Satélite,2491,86.95,194,6.77,180,6.28,2865
+2026,Junio,538,Queretaro,2220507,Ezequiel Montes,475,100.0,0,0.0,0,0.0,475
+2026,Junio,539,Queretaro,2220508,Jalpan de Serra,1205,94.36,42,3.29,30,2.35,1277
+2026,Junio,540,Queretaro,2220516,Pedro Escobedo,670,100.0,0,0.0,0,0.0,670
+2026,Junio,541,Queretaro,2220500,Querétaro,17195,97.03,510,2.88,16,0.09,17721
+2026,Junio,542,Queretaro,2220600,Querétaro,13226,94.64,336,2.4,413,2.96,13975
+2026,Junio,543,Queretaro,2220515,San Juan del Río,6463,96.19,165,2.46,91,1.35,6719
+2026,Junio,544,Queretaro,2220513,Tequisquiapan,962,90.75,63,5.94,35,3.3,1060
+2026,Junio,545,Queretaro,2220514,Tolimán,307,100.0,0,0.0,0,0.0,307
+2026,Junio,546,Queretaro,2220506,Villa Colón,536,100.0,0,0.0,0,0.0,536
+2026,Junio,547,Quintana Roo,2320403,Bakalar,791,89.89,77,8.75,12,1.36,880
+2026,Junio,548,Quintana Roo,2320500,Cd. Cancún,9108,95.45,297,3.11,137,1.44,9542
+2026,Junio,549,Quintana Roo,2320400,Chetumal,3191,96.81,92,2.79,13,0.39,3296
+2026,Junio,550,Quintana Roo,2320700,Clidda,13274,96.22,403,2.92,119,0.86,13796
+2026,Junio,551,Quintana Roo,2320600,Cozumel,3010,87.91,220,6.43,194,5.67,3424
+2026,Junio,552,Quintana Roo,2320401,Felipe Carrillo Puerto,1253,99.05,6,0.47,6,0.47,1265
+2026,Junio,553,Quintana Roo,2320502,Isla Mujeres,343,97.72,2,0.57,6,1.71,351
+2026,Junio,554,Quintana Roo,2320402,José Ma. Morelos,450,98.47,7,1.53,0,0.0,457
+2026,Junio,555,Quintana Roo,2320501,Kantunilkin,379,100.0,0,0.0,0,0.0,379
+2026,Junio,556,Quintana Roo,2320505,Playa del Carmen,1002,79.9,104,8.29,148,11.8,1254
+2026,Junio,557,San Luis Potosi,2420801,Axtla de Terrazas,892,94.29,28,2.96,26,2.75,946
+2026,Junio,558,San Luis Potosi,2420901,Cárdenas,688,97.45,16,2.27,2,0.28,706
+2026,Junio,559,San Luis Potosi,2420604,Cd. Charcas,708,98.74,6,0.84,3,0.42,717
+2026,Junio,560,San Luis Potosi,2420902,Cd. del Maíz,767,98.21,10,1.28,4,0.51,781
+2026,Junio,561,San Luis Potosi,2420500,Cd. Valles,10620,96.32,369,3.35,37,0.34,11026
+2026,Junio,562,San Luis Potosi,2420603,Cerritos,677,99.12,6,0.88,0,0.0,683
+2026,Junio,563,San Luis Potosi,2420601,Col. Burócratas,5307,98.99,30,0.56,24,0.45,5361
+2026,Junio,564,San Luis Potosi,2420600,Dr. Pedro Bárcena Hiriart. S.l.p.,25688,95.47,761,2.83,458,1.7,26907
+2026,Junio,565,San Luis Potosi,2420502,Ébano,977,97.31,11,1.1,16,1.59,1004
+2026,Junio,566,San Luis Potosi,2420700,Matehuala,8293,98.5,125,1.48,1,0.01,8419
+2026,Junio,567,San Luis Potosi,2420900,Ríoverde,8385,95.97,276,3.16,76,0.87,8737
+2026,Junio,568,San Luis Potosi,2420605,Salinas de Hidalgo,762,98.32,10,1.29,3,0.39,775
+2026,Junio,569,San Luis Potosi,2420400,San Luis Potosí. S.l.p.,9107,99.14,79,0.86,0,0.0,9186
+2026,Junio,570,San Luis Potosi,2420609,Soledad de Graciano Sánchez,3435,92.91,113,3.06,149,4.03,3697
+2026,Junio,571,San Luis Potosi,2420800,Tamazunchale,4480,98.29,48,1.05,30,0.66,4558
+2026,Junio,572,San Luis Potosi,2420510,Tancanhuitz de Santos,1384,99.57,6,0.43,0,0.0,1390
+2026,Junio,573,San Luis Potosi,2420504,Tanquian de Escobedo,731,99.32,5,0.68,0,0.0,736
+2026,Junio,574,San Luis Potosi,2420607,Villa Hidalgo,115,100.0,0,0.0,0,0.0,115
+2026,Junio,575,San Luis Potosi,2420505,Xilitla,508,95.31,18,3.38,7,1.31,533
+2026,Junio,576,Sinaloa,2520501,Ahome,998,100.0,0,0.0,0,0.0,998
+2026,Junio,577,Sinaloa,2520601,Angostura,901,93.85,48,5.0,11,1.15,960
+2026,Junio,578,Sinaloa,2520602,Badiraguato,354,98.61,2,0.56,3,0.84,359
+2026,Junio,579,Sinaloa,2520504,Choix,640,99.07,3,0.46,3,0.46,646
+2026,Junio,580,Sinaloa,2520615,Col. S.t.a.s.e.,3308,96.39,121,3.53,3,0.09,3432
+2026,Junio,581,Sinaloa,2520401,Concordia,1293,95.78,25,1.85,32,2.37,1350
+2026,Junio,582,Sinaloa,2520603,Cosalá,636,99.38,3,0.47,1,0.16,640
+2026,Junio,583,Sinaloa,2520614,Costa Rica,1004,98.62,13,1.28,1,0.1,1018
+2026,Junio,584,Sinaloa,2520600,Culiacán,17826,91.13,876,4.48,859,4.39,19561
+2026,Junio,585,Sinaloa,2520505,El Carrizo,1712,99.94,1,0.06,0,0.0,1713
+2026,Junio,586,Sinaloa,2520604,El Dorado,843,99.88,0,0.0,1,0.12,844
+2026,Junio,587,Sinaloa,2520506,El Fuerte,2642,93.49,170,6.02,14,0.5,2826
+2026,Junio,588,Sinaloa,2520403,El Rosario,3856,85.73,115,2.56,527,11.72,4498
+2026,Junio,589,Sinaloa,2520404,Escuinapa,4246,95.78,176,3.97,11,0.25,4433
+2026,Junio,590,Sinaloa,2520503,Estación Bamoa,531,98.88,5,0.93,1,0.19,537
+2026,Junio,591,Sinaloa,2520606,Estación la Cruz,2568,93.04,89,3.22,103,3.73,2760
+2026,Junio,592,Sinaloa,2520507,Estación Naranjo,1046,91.43,83,7.26,15,1.31,1144
+2026,Junio,593,Sinaloa,2520613,Gato de Lara,361,99.45,2,0.55,0,0.0,363
+2026,Junio,594,Sinaloa,2520510,Gral. Juan José Rios,1638,80.93,77,3.8,309,15.27,2024
+2026,Junio,595,Sinaloa,2520605,Guamúchil,3595,94.09,117,3.06,109,2.85,3821
+2026,Junio,596,Sinaloa,2520508,Guasave,6720,93.89,391,5.46,46,0.64,7157
+2026,Junio,597,Sinaloa,2520509,Higuera de Zaragoza,1301,99.62,4,0.31,1,0.08,1306
+2026,Junio,598,Sinaloa,2520407,La Esperanza,3698,86.02,182,4.23,419,9.75,4299
+2026,Junio,599,Sinaloa,2520500,Los Mochis,17583,85.74,752,3.67,2173,10.6,20508
+2026,Junio,600,Sinaloa,2520400,Mazatlán,16844,87.36,1056,5.48,1382,7.17,19282
+2026,Junio,601,Sinaloa,2520607,Mocorito,1172,98.32,14,1.17,6,0.5,1192
+2026,Junio,602,Sinaloa,2520608,Navolato,1671,97.32,43,2.5,3,0.17,1717
+2026,Junio,603,Sinaloa,2520514,Ocoroni,552,98.75,7,1.25,0,0.0,559
+2026,Junio,604,Sinaloa,2520609,Pericos,742,100.0,0,0.0,0,0.0,742
+2026,Junio,605,Sinaloa,2520610,Quila,663,91.7,18,2.49,42,5.81,723
+2026,Junio,606,Sinaloa,2520512,San Blas,721,99.86,0,0.0,1,0.14,722
+2026,Junio,607,Sinaloa,2520405,San Ignacio,961,98.97,7,0.72,3,0.31,971
+2026,Junio,608,Sinaloa,2520513,Sinaloa de Leyva,1692,92.31,122,6.66,19,1.04,1833
+2026,Junio,609,Sinaloa,2520612,U.h. Fovissste Catra (casa del Trabajador),5496,90.71,373,6.16,190,3.14,6059
+2026,Junio,610,Sonora,2621201,Aconchi (baviacora),302,100.0,0,0.0,0,0.0,302
+2026,Junio,611,Sonora,2621506,Agua Prieta,1962,95.52,84,4.09,8,0.39,2054
+2026,Junio,612,Sonora,2620601,Alamos,298,98.68,2,0.66,2,0.66,302
+2026,Junio,613,Sonora,2620602,Bacobampo,1038,95.93,32,2.96,12,1.11,1082
+2026,Junio,614,Sonora,2621501,Caborca,1397,90.01,58,3.74,97,6.25,1552
+2026,Junio,615,Sonora,2621509,Cananea,1078,98.63,10,0.91,5,0.46,1093
+2026,Junio,616,Sonora,2621502,Cd. Magdalena de Kino,1063,99.91,1,0.09,0,0.0,1064
+2026,Junio,617,Sonora,2620500,Cd. Obregón,11895,92.84,858,6.7,59,0.46,12812
+2026,Junio,618,Sonora,2621203,Cumpas,68,100.0,0,0.0,0,0.0,68
+2026,Junio,619,Sonora,2620400,Dr. Fernando Ocaranza. Hermosillo,7953,98.61,105,1.3,7,0.09,8065
+2026,Junio,620,Sonora,2620801,Empalme,2247,92.28,111,4.56,77,3.16,2435
+2026,Junio,621,Sonora,2620501,Estación Esperanza,631,97.98,6,0.93,7,1.09,644
+2026,Junio,622,Sonora,2620502,Estación Vicam,422,84.23,59,11.78,20,3.99,501
+2026,Junio,623,Sonora,2620604,Etchojoa,889,98.23,15,1.66,1,0.11,905
+2026,Junio,624,Sonora,2620800,Guaymas,7300,97.19,209,2.78,2,0.03,7511
+2026,Junio,625,Sonora,2621200,Hermosillo,16821,96.86,493,2.84,52,0.3,17366
+2026,Junio,626,Sonora,2620603,Huatabampo,1122,99.03,11,0.97,0,0.0,1133
+2026,Junio,627,Sonora,2621211,Huépac,73,100.0,0,0.0,0,0.0,73
+2026,Junio,628,Sonora,2621504,Imuris,360,100.0,0,0.0,0,0.0,360
+2026,Junio,629,Sonora,2621210,Mazatán,179,100.0,0,0.0,0,0.0,179
+2026,Junio,630,Sonora,2621204,Moctezuma,471,99.79,1,0.21,0,0.0,472
+2026,Junio,631,Sonora,2620600,Navojoa,11026,97.21,312,2.75,5,0.04,11343
+2026,Junio,632,Sonora,2621500,Nogales,5113,95.46,209,3.9,34,0.63,5356
+2026,Junio,633,Sonora,2621207,Poblado Miguel Alemán,138,100.0,0,0.0,0,0.0,138
+2026,Junio,634,Sonora,2621101,Puerto Peñasco,1577,98.44,20,1.25,5,0.31,1602
+2026,Junio,635,Sonora,2621206,Sahuaripa,262,92.58,10,3.53,11,3.89,283
+2026,Junio,636,Sonora,2621100,San Luís Río Colorado,4757,99.77,6,0.13,5,0.1,4768
+2026,Junio,637,Sonora,2621503,Santa Ana,276,100.0,0,0.0,0,0.0,276
+2026,Junio,638,Sonora,2621102,Sonoyta,303,98.06,5,1.62,1,0.32,309
+2026,Junio,639,Sonora,2621208,U.h. Fovissste 1 Hermosillo,1705,94.72,82,4.56,13,0.72,1800
+2026,Junio,640,Sonora,2621205,Ures,549,95.81,1,0.17,23,4.01,573
+2026,Junio,641,Sonora,2620503,Villa Juárez,446,97.17,12,2.61,1,0.22,459
+2026,Junio,642,Tabasco,2720601,Balancán de Domínguez,1078,95.31,30,2.65,23,2.03,1131
+2026,Junio,643,Tabasco,2720500,Cárdenas,4549,89.27,235,4.61,312,6.12,5096
+2026,Junio,644,Tabasco,2720600,Casablanca. Villahermosa,18274,93.46,644,3.29,634,3.24,19552
+2026,Junio,645,Tabasco,2720602,Comalcalco,2416,87.89,138,5.02,195,7.09,2749
+2026,Junio,646,Tabasco,2720603,Cunduacán,1038,99.9,1,0.1,0,0.0,1039
+2026,Junio,647,Tabasco,2720618,El Triunfo,351,97.23,1,0.28,9,2.49,361
+2026,Junio,648,Tabasco,2720604,Emiliano Zapata,1089,96.54,4,0.35,35,3.1,1128
+2026,Junio,649,Tabasco,2720605,Frontera Centla,2158,93.58,69,2.99,79,3.43,2306
+2026,Junio,650,Tabasco,2720606,Huimanguillo,1455,90.54,148,9.21,4,0.25,1607
+2026,Junio,651,Tabasco,2720607,Jalpa de Méndez,2631,91.8,229,7.99,6,0.21,2866
+2026,Junio,652,Tabasco,2720608,Macuspana,1683,94.02,65,3.63,42,2.35,1790
+2026,Junio,653,Tabasco,2720613,Nacajuca,1241,95.83,54,4.17,0,0.0,1295
+2026,Junio,654,Tabasco,2720609,Paraíso,1394,97.35,31,2.16,7,0.49,1432
+2026,Junio,655,Tabasco,2720615,Tacotalpa,859,99.65,1,0.12,2,0.23,862
+2026,Junio,656,Tabasco,2720610,Teapa,978,93.5,47,4.49,21,2.01,1046
+2026,Junio,657,Tabasco,2720611,Tenosique de Pino Suárez,655,97.76,15,2.24,0,0.0,670
+2026,Junio,658,Tabasco,2720612,Villa Benito Juárez (cárdenas),377,98.18,5,1.3,2,0.52,384
+2026,Junio,659,Tabasco,2720400,Villahermosa,9239,93.04,511,5.15,180,1.81,9930
+2026,Junio,660,Tamaulipas,2820401,Abasolo,433,100.0,0,0.0,0,0.0,433
+2026,Junio,661,Tamaulipas,2820800,Agosto 12. Nuevo Laredo,7540,95.59,334,4.23,14,0.18,7888
+2026,Junio,662,Tamaulipas,2821103,Altamira,1317,92.88,37,2.61,64,4.51,1418
+2026,Junio,663,Tamaulipas,2820601,Cd. Camargo,314,99.05,1,0.32,2,0.63,317
+2026,Junio,664,Tamaulipas,2820602,Cd. Gustavo Díaz Ordaz,500,94.16,11,2.07,20,3.77,531
+2026,Junio,665,Tamaulipas,2821000,Cd. Mante,3926,86.94,239,5.29,351,7.77,4516
+2026,Junio,666,Tamaulipas,2820605,Cd. Mier,118,100.0,0,0.0,0,0.0,118
+2026,Junio,667,Tamaulipas,2820604,Cd. Miguel Alemán,582,98.98,4,0.68,2,0.34,588
+2026,Junio,668,Tamaulipas,2820400,Cd. Victoria,6401,99.94,1,0.02,3,0.05,6405
+2026,Junio,669,Tamaulipas,2821400,Cd. Victoria,13795,87.55,964,6.12,998,6.33,15757
+2026,Junio,670,Tamaulipas,2820701,Control,513,92.27,25,4.5,18,3.24,556
+2026,Junio,671,Tamaulipas,2820600,Dr. Baudelio Villanueva. Reynosa,12781,93.83,615,4.52,225,1.65,13621
+2026,Junio,672,Tamaulipas,2820700,Dr. Manuel F. Rodriguez. Matamoros,8448,96.8,261,2.99,18,0.21,8727
+2026,Junio,673,Tamaulipas,2820405,Hidalgo,254,100.0,0,0.0,0,0.0,254
+2026,Junio,674,Tamaulipas,2820403,Jaumave,445,100.0,0,0.0,0,0.0,445
+2026,Junio,675,Tamaulipas,2820406,Llera de Canales,402,99.75,1,0.25,0,0.0,403
+2026,Junio,676,Tamaulipas,2821001,Los Aztecas,171,100.0,0,0.0,0,0.0,171
+2026,Junio,677,Tamaulipas,2820801,Nueva Cd. Guerrero,103,98.1,2,1.9,0,0.0,105
+2026,Junio,678,Tamaulipas,2821002,Ocampo,314,98.43,5,1.57,0,0.0,319
+2026,Junio,679,Tamaulipas,2820408,Padilla,662,83.8,96,12.15,32,4.05,790
+2026,Junio,680,Tamaulipas,2820900,Río Bravo,4256,94.06,156,3.45,113,2.5,4525
+2026,Junio,681,Tamaulipas,2820703,San Fernando,906,89.79,28,2.78,75,7.43,1009
+2026,Junio,682,Tamaulipas,2820404,Santander Jiménez,241,100.0,0,0.0,0,0.0,241
+2026,Junio,683,Tamaulipas,2820412,Soto la Marina,334,98.53,5,1.47,0,0.0,339
+2026,Junio,684,Tamaulipas,2820500,Tampico,13171,94.99,625,4.51,70,0.5,13866
+2026,Junio,685,Tamaulipas,2821100,Tampico,9969,93.15,703,6.57,30,0.28,10702
+2026,Junio,686,Tamaulipas,2820409,Tula,410,99.76,1,0.24,0,0.0,411
+2026,Junio,687,Tamaulipas,2821102,U.h.f. Las Arboledas,802,99.63,0,0.0,3,0.37,805
+2026,Junio,688,Tamaulipas,2820702,Valle Hermoso,1057,87.94,24,2.0,121,10.07,1202
+2026,Junio,689,Tamaulipas,2821101,Villa Aldama,1491,100.0,0,0.0,0,0.0,1491
+2026,Junio,690,Tamaulipas,2821003,Villa González,782,92.76,12,1.42,49,5.81,843
+2026,Junio,691,Tamaulipas,2821004,Villa Xicoténcatl,1428,96.88,16,1.09,30,2.04,1474
+2026,Junio,692,Tamaulipas,2820410,Villagrán,116,100.0,0,0.0,0,0.0,116
+2026,Junio,693,Tlaxcala,2920401,Apizaco,4528,91.47,188,3.8,234,4.73,4950
+2026,Junio,694,Tlaxcala,2920402,Calpulalpan,1476,94.31,54,3.45,35,2.24,1565
+2026,Junio,695,Tlaxcala,2920403,Huamantla,2495,97.61,61,2.39,0,0.0,2556
+2026,Junio,696,Tlaxcala,2920500,Tlaxcala,13088,96.61,386,2.85,73,0.54,13547
+2026,Junio,697,Tlaxcala,2920400,Tlaxcala. Tlax.,12981,95.53,488,3.59,120,0.88,13589
+2026,Junio,698,Tlaxcala,2920404,Zacatelco,4024,95.95,164,3.91,6,0.14,4194
+2026,Junio,699,Veracruz,3022000,Acayucán,2884,90.58,131,4.11,169,5.31,3184
+2026,Junio,700,Veracruz,3022301,Alvarado,1028,77.35,35,2.63,266,20.02,1329
+2026,Junio,701,Veracruz,3020912,Cd. Miguel Alemán,1031,97.82,16,1.52,7,0.66,1054
+2026,Junio,702,Veracruz,3022306,Cd. José Cardel,626,99.37,4,0.63,0,0.0,630
+2026,Junio,703,Veracruz,3020808,Cerro Azul,1463,89.04,166,10.1,14,0.85,1643
+2026,Junio,704,Veracruz,3020805,Chicontepec de Tejeda,424,99.07,1,0.23,3,0.7,428
+2026,Junio,705,Veracruz,3020401,Coatepec,667,100.0,0,0.0,0,0.0,667
+2026,Junio,706,Veracruz,3021000,Coatzacoalcos,5874,98.84,58,0.98,11,0.19,5943
+2026,Junio,707,Veracruz,3020600,Córdoba,6366,91.24,244,3.5,367,5.26,6977
+2026,Junio,708,Veracruz,3020911,Cosamaloapan de Carpio,1487,97.25,28,1.83,14,0.92,1529
+2026,Junio,709,Veracruz,3020905,Gutiérrez Zamora,937,98.94,10,1.06,0,0.0,947
+2026,Junio,710,Veracruz,3022300,Heroica de Veracruz (cóyol),12199,92.37,743,5.63,265,2.01,13207
+2026,Junio,711,Veracruz,3020601,Huatusco de Chicuéllar,859,98.51,4,0.46,9,1.03,872
+2026,Junio,712,Veracruz,3020906,Huayacocotla,167,99.4,0,0.0,1,0.6,168
+2026,Junio,713,Veracruz,3021003,Las Choapas,1254,100.0,0,0.0,0,0.0,1254
+2026,Junio,714,Veracruz,3021304,Lerdo de Tejada,502,98.24,3,0.59,6,1.17,511
+2026,Junio,715,Veracruz,3021600,Martínez de la Torre,2944,97.1,86,2.84,2,0.07,3032
+2026,Junio,716,Veracruz,3021400,Minatitlán,6857,98.76,68,0.98,18,0.26,6943
+2026,Junio,717,Veracruz,3021603,Misantla,642,97.57,0,0.0,16,2.43,658
+2026,Junio,718,Veracruz,3020809,Naranjos,3271,97.96,68,2.04,0,0.0,3339
+2026,Junio,719,Veracruz,3020700,Orizaba,10309,96.45,372,3.48,7,0.07,10688
+2026,Junio,720,Veracruz,3020811,Pánuco,2812,96.14,98,3.35,15,0.51,2925
+2026,Junio,721,Veracruz,3020909,Papantla,1626,99.88,2,0.12,0,0.0,1628
+2026,Junio,722,Veracruz,3020402,Perote,1136,95.95,46,3.89,2,0.17,1184
+2026,Junio,723,Veracruz,3021305,Playa Vicente,420,100.0,0,0.0,0,0.0,420
+2026,Junio,724,Veracruz,3020900,Poza Rica de Hidalgo,8270,98.97,83,0.99,3,0.04,8356
+2026,Junio,725,Veracruz,3021300,San Andrés Tuxtla,2770,97.16,79,2.77,2,0.07,2851
+2026,Junio,726,Veracruz,3021306,Santiago Tuxtla,511,98.84,5,0.97,1,0.19,517
+2026,Junio,727,Veracruz,3020803,Tantoyuca,2437,96.48,86,3.4,3,0.12,2526
+2026,Junio,728,Veracruz,3020605,Tierra Blanca,1352,96.02,44,3.12,12,0.85,1408
+2026,Junio,729,Veracruz,3021605,Tlapacoyán,203,99.02,0,0.0,2,0.98,205
+2026,Junio,730,Veracruz,3020800,Tuxpan,8413,96.35,286,3.28,33,0.38,8732
+2026,Junio,731,Veracruz,3020400,Xalapa,25995,97.28,717,2.68,10,0.04,26722
+2026,Junio,732,Veracruz,3020702,Zongolica,650,95.87,13,1.92,15,2.21,678
+2026,Junio,733,Yucatán,3120103,Dzidzantún,1940,96.33,69,3.43,5,0.25,2014
+2026,Junio,734,Yucatán,3120105,Izamal,1144,92.11,29,2.33,69,5.56,1242
+2026,Junio,735,Yucatán,3120106,Maxcanú,1106,91.94,25,2.08,72,5.99,1203
+2026,Junio,736,Yucatán,3120400,Mérida,3441,99.71,10,0.29,0,0.0,3451
+2026,Junio,737,Yucatán,3120100,Mérida (col. Lindavista),32645,96.1,806,2.37,520,1.53,33971
+2026,Junio,738,Yucatán,3120107,Motul de Felipe Carrillo Puerto,1582,98.88,16,1.0,2,0.12,1600
+2026,Junio,739,Yucatán,3120108,Muna de Leopoldo Arana Cabrera,581,95.72,21,3.46,5,0.82,607
+2026,Junio,740,Yucatán,3120109,Oxkutzcab,1051,98.04,18,1.68,3,0.28,1072
+2026,Junio,741,Yucatán,3120110,Peto,1197,86.43,37,2.67,151,10.9,1385
+2026,Junio,742,Yucatán,3120102,Progreso,1853,91.91,84,4.17,79,3.92,2016
+2026,Junio,743,Yucatán,3120111,Tekax de Álvaro Obregón,3033,100.0,0,0.0,0,0.0,3033
+2026,Junio,744,Yucatán,3120112,Ticul,2850,99.96,0,0.0,1,0.04,2851
+2026,Junio,745,Yucatán,3120114,Tixkokob,1256,97.82,20,1.56,8,0.62,1284
+2026,Junio,746,Yucatán,3120113,Tizimín,2233,99.16,18,0.8,1,0.04,2252
+2026,Junio,747,Yucatán,3120101,U.h.f. San Carlos,1449,98.17,26,1.76,1,0.07,1476
+2026,Junio,748,Yucatán,3120115,Valladolid,3626,97.84,77,2.08,3,0.08,3706
+2026,Junio,749,Zacatecas,3220501,Cañitas de Felipe Pescador,105,100.0,0,0.0,0,0.0,105
+2026,Junio,750,Zacatecas,3220433,Cd. Cuauhtémoc,556,96.86,17,2.96,1,0.17,574
+2026,Junio,751,Zacatecas,3220506,Chalchihuites,243,94.55,12,4.67,2,0.78,257
+2026,Junio,752,Zacatecas,3220404,Concepción del Oro,154,99.35,1,0.65,0,0.0,155
+2026,Junio,753,Zacatecas,3220408,Estancia de Animas,1,100.0,0,0.0,0,0.0,1
+2026,Junio,754,Zacatecas,3220500,Fresnillo,9898,97.8,153,1.51,70,0.69,10121
+2026,Junio,755,Zacatecas,3220600,Guadalupe,10455,91.93,309,2.72,609,5.35,11373
+2026,Junio,756,Zacatecas,3220425,Hacienda Troncoso,648,96.86,14,2.09,7,1.05,669
+2026,Junio,757,Zacatecas,3220409,Jalpa,735,99.86,0,0.0,1,0.14,736
+2026,Junio,758,Zacatecas,3220410,Jérez,3019,89.93,114,3.4,224,6.67,3357
+2026,Junio,759,Zacatecas,3220511,Juan Aldama,883,97.14,4,0.44,22,2.42,909
+2026,Junio,760,Zacatecas,3220412,Juchipila,838,99.76,1,0.12,1,0.12,840
+2026,Junio,761,Zacatecas,3220413,Loreto,2079,96.07,83,3.84,2,0.09,2164
+2026,Junio,762,Zacatecas,3220414,Luis Moya,443,100.0,0,0.0,0,0.0,443
+2026,Junio,763,Zacatecas,3220415,Monte Escobedo,579,98.47,6,1.02,3,0.51,588
+2026,Junio,764,Zacatecas,3220516,Nieves,424,100.0,0,0.0,0,0.0,424
+2026,Junio,765,Zacatecas,3220434,Nochistlán,906,99.89,1,0.11,0,0.0,907
+2026,Junio,766,Zacatecas,3220417,Ojocaliente,1479,99.4,1,0.07,8,0.54,1488
+2026,Junio,767,Zacatecas,3220418,Pinos,726,99.86,0,0.0,1,0.14,727
+2026,Junio,768,Zacatecas,3220519,Río Grande,2846,96.87,89,3.03,3,0.1,2938
+2026,Junio,769,Zacatecas,3220520,Saín Alto,837,98.12,16,1.88,0,0.0,853
+2026,Junio,770,Zacatecas,3220521,Sombrerete,1334,88.29,95,6.29,82,5.43,1511
+2026,Junio,771,Zacatecas,3220422,Tabasco,615,100.0,0,0.0,0,0.0,615
+2026,Junio,772,Zacatecas,3220423,Teúl de González Ortega,88,98.88,1,1.12,0,0.0,89
+2026,Junio,773,Zacatecas,3220424,Tlaltenango de Sánchez Román,502,99.01,4,0.79,1,0.2,507
+2026,Junio,774,Zacatecas,3220526,Valparaiso,1341,91.79,34,2.33,86,5.89,1461
+2026,Junio,775,Zacatecas,3220402,Víctor Calera Rosales,845,97.46,17,1.96,5,0.58,867
+2026,Junio,776,Zacatecas,3220440,Villa García,641,100.0,0,0.0,0,0.0,641
+2026,Junio,777,Zacatecas,3220429,Villanueva,787,99.87,1,0.13,0,0.0,788
+2026,Junio,778,Zacatecas,3220700,Zacatecas,11346,96.32,387,3.29,46,0.39,11779
+2026,Junio,779,Zacatecas,3220400,Zacatecas. Zac.,11276,100.0,0,0.0,0,0.0,11276
+2026,Junio,780,Zona Norte,9120600,Aragón,11790,94.17,531,4.24,199,1.59,12520
+2026,Junio,781,Zona Norte,9121100,Cinco de Febrero,2890,99.04,3,0.1,25,0.86,2918
+2026,Junio,782,Zona Norte,9120800,Cto. de Cirugia Amb. 1º de Octubre,1088,98.28,19,1.72,0,0.0,1107
+2026,Junio,783,Zona Norte,9122000,Dr. Honorato Villa Esp. Dentales,182,100.0,0,0.0,0,0.0,182
+2026,Junio,784,Zona Norte,9121400,Dr. Javier Domínguez Estrada. Chapultepec,4033,99.95,1,0.02,1,0.02,4035
+2026,Junio,785,Zona Norte,9120700,Guadalupe,6066,85.9,524,7.42,472,6.68,7062
+2026,Junio,786,Zona Norte,9121700,Guerrero,5044,96.28,166,3.17,29,0.55,5239
+2026,Junio,787,Zona Norte,9120500,Gustavo A. Madero,8620,93.69,285,3.1,296,3.22,9201
+2026,Junio,788,Zona Norte,9121000,Indianilla,5205,97.53,124,2.32,8,0.15,5337
+2026,Junio,789,Zona Norte,9121200,Juárez,5649,95.63,256,4.33,2,0.03,5907
+2026,Junio,790,Zona Norte,9122100,Neuropsiquiatría,6183,100.0,0,0.0,0,0.0,6183
+2026,Junio,791,Zona Norte,9121600,Peralvillo,4320,96.02,178,3.96,1,0.02,4499
+2026,Junio,792,Zona Norte,9121900,Perú,3038,96.72,97,3.09,6,0.19,3141
+2026,Junio,793,Zona Norte,9121300,San Antonio Abad,5286,93.61,358,6.34,3,0.05,5647
+2026,Junio,794,Zona Norte,9121800,Santa María,6594,92.69,286,4.02,234,3.29,7114
+2026,Junio,795,Zona Oriente,9220400,Balbuena,14556,97.98,266,1.79,34,0.23,14856
+2026,Junio,796,Zona Oriente,9221200,Ermita Zaragoza,12675,98.44,198,1.54,3,0.02,12876
+2026,Junio,797,Zona Oriente,9221000,Gral. José Maria Morelos y Pavón,10139,99.48,49,0.48,4,0.04,10192
+2026,Junio,798,Zona Oriente,9220900,Iztapalapa I,13248,97.36,356,2.62,3,0.02,13607
+2026,Junio,799,Zona Oriente,9221100,Iztapalapa Ii,14166,97.81,314,2.17,3,0.02,14483
+2026,Junio,800,Zona Oriente,9221400,Leonardo y Nicolás Bravo,3586,97.58,89,2.42,0,0.0,3675
+2026,Junio,801,Zona Oriente,9220700,Moctezuma,12276,97.2,349,2.76,4,0.03,12629
+2026,Junio,802,Zona Oriente,9220500,Morelos,7541,95.03,390,4.91,4,0.05,7935
+2026,Junio,803,Zona Oriente,9220600,Oriente,16947,95.9,692,3.92,33,0.19,17672
+2026,Junio,804,Zona Poniente,9420700,Azcapotzalco,10423,95.51,488,4.47,2,0.02,10913
+2026,Junio,805,Zona Poniente,9421205,Cuajimalpa,4049,95.34,195,4.59,3,0.07,4247
+2026,Junio,806,Zona Poniente,9420400,Cuitláhuac,15944,95.24,782,4.67,14,0.08,16740
+2026,Junio,807,Zona Poniente,9421100,Dr. Alberto Pisanty Ovadia,6067,99.43,32,0.52,3,0.05,6102
+2026,Junio,808,Zona Poniente,9420500,Dr. Fernando Quiroz Gutiérrez,22708,98.65,303,1.32,8,0.03,23019
+2026,Junio,809,Zona Poniente,9420800,Legaria,7073,92.28,307,4.01,285,3.72,7665
+2026,Junio,810,Zona Poniente,9420600,Marina Nacional,6052,94.9,317,4.97,8,0.13,6377
+2026,Junio,811,Zona Poniente,9421200,Observatorio,6303,96.05,252,3.84,7,0.11,6562
+2026,Junio,812,Zona Poniente,9421400,Revolución,10855,98.39,49,0.44,129,1.17,11033
+2026,Junio,813,Zona Poniente,9420900,Tacuba,12415,97.67,230,1.81,66,0.52,12711
+2026,Junio,814,Zona Sur,9320700,Churubusco,9170,98.56,132,1.42,2,0.02,9304
+2026,Junio,815,Zona Sur,9321200,Coyoacán,10470,95.99,308,2.82,129,1.18,10907
+2026,Junio,816,Zona Sur,9320600,Del Valle,7543,96.62,264,3.38,0,0.0,7807
+2026,Junio,817,Zona Sur,9321000,División del Norte,10398,96.0,372,3.43,61,0.56,10831
+2026,Junio,818,Zona Sur,9321500,Dr. Darío Fernández Fierro,14024,99.65,41,0.29,8,0.06,14073
+2026,Junio,819,Zona Sur,9320800,Dr. Ignacio Chávez,13724,92.46,700,4.72,419,2.82,14843
+2026,Junio,820,Zona Sur,9322000,Dra. Matilde Petra Montoya Lafragua (app),12984,85.04,1680,11.0,604,3.96,15268
+2026,Junio,821,Zona Sur,9321100,Ermita,14599,95.69,543,3.56,114,0.75,15256
+2026,Junio,822,Zona Sur,9321700,Fuentes Brotantes,4554,98.44,67,1.45,5,0.11,4626
+2026,Junio,823,Zona Sur,9320400,Medicina Física y Rehabilitación,135,98.54,1,0.73,1,0.73,137
+2026,Junio,824,Zona Sur,9321400,Milpa Alta,10326,96.78,247,2.31,97,0.91,10670
+2026,Junio,825,Zona Sur,9320500,Narvarte,7967,96.91,231,2.81,23,0.28,8221
+2026,Junio,826,Zona Sur,9320900,Tlalpan,11453,94.21,677,5.57,27,0.22,12157
+2026,Junio,827,Zona Sur,9321900,Villa Álvaro Obregón,17659,95.79,665,3.61,111,0.6,18435
+2026,Junio,828,Zona Sur,9321300,Xochimilco,16615,92.75,860,4.8,439,2.45,17914

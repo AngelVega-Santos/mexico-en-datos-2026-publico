@@ -1,0 +1,3 @@
+# Preserve exact source bytes for SHA-256 validation.
+* text=auto
+**/data/raw/** -text

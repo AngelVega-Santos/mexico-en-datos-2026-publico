@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="518.4pt" viewBox="0 0 864 518.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-22T20:03:21.664873</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 518.4 
+L 864 518.4 
+L 864 0 
+L 0 0 
+z
+" style="fill: #f8fafb"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 138.24 430.272 
+L 786.24 430.272 
+L 786.24 119.232 
+L 138.24 119.232 
+z
+" style="fill: #f8fafb"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 169.097143 430.272 
+L 169.097143 119.232 
+" clip-path="url(#p06f1f48548)" style="fill: none; stroke: #dde5ea; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2"/>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #18384a" x="169.097143" y="441.370437" transform="rotate(-0 169.097143 441.370437)">−100</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 292.525714 430.272 
+L 292.525714 119.232 
+" clip-path="url(#p06f1f48548)" style="fill: none; stroke: #dde5ea; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4"/>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #18384a" x="292.525714" y="441.370437" transform="rotate(-0 292.525714 441.370437)">−80</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 415.954286 430.272 
+L 415.954286 119.232 
+" clip-path="url(#p06f1f48548)" style="fill: none; stroke: #dde5ea; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6"/>
+     <g id="text_3">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #18384a" x="415.954286" y="441.370437" transform="rotate(-0 415.954286 441.370437)">−60</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 539.382857 430.272 
+L 539.382857 119.232 
+" clip-path="url(#p06f1f48548)" style="fill: none; stroke: #dde5ea; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_4">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #18384a" x="539.382857" y="441.370437" transform="rotate(-0 539.382857 441.370437)">−40</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 662.811429 430.272 
+L 662.811429 119.232 
+" clip-path="url(#p06f1f48548)" style="fill: none; stroke: #dde5ea; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10"/>
+     <g id="text_5">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #18384a" x="662.811429" y="441.370437" transform="rotate(-0 662.811429 441.370437)">−20</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 786.24 430.272 
+L 786.24 119.232 
+" clip-path="url(#p06f1f48548)" style="fill: none; stroke: #dde5ea; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12"/>
+     <g id="text_6">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #18384a" x="786.24" y="441.370437" transform="rotate(-0 786.24 441.370437)">0</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_13"/>
+     <g id="text_7">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #18384a" x="134.74" y="187.337143" transform="rotate(-0 134.74 187.337143)">CDMX</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_14"/>
+     <g id="text_8">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #18384a" x="134.74" y="369.765295" transform="rotate(-0 134.74 369.765295)">ZMVM</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 786.24 133.370182 
+L 464.252422 133.370182 
+L 464.252422 233.705666 
+L 786.24 233.705666 
+z
+" clip-path="url(#p06f1f48548)" style="fill: #b34250"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 786.24 315.798334 
+L 278.004706 315.798334 
+L 278.004706 416.133818 
+L 786.24 416.133818 
+z
+" clip-path="url(#p06f1f48548)" style="fill: #b34250"/>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #18384a" x="451.909565" y="186.297299" transform="rotate(-0 451.909565 186.297299)">-52.2%</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #ffffff" x="767.725714" y="186.297299" transform="rotate(-0 767.725714 186.297299)">23 → 11 días</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #18384a" x="265.661849" y="368.725451" transform="rotate(-0 265.661849 368.725451)">-82.4%</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #ffffff" x="767.725714" y="368.725451" transform="rotate(-0 767.725714 368.725451)">17 → 3 días</text>
+   </g>
+  </g>
+  <g id="text_13">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #187c80" x="47.52" y="20.736" transform="rotate(-0 47.52 20.736)">MÉXICO EN DATOS 2026  |  05 CALIDAD DEL AIRE</text>
+  </g>
+  <g id="text_14">
+   <text style="font-weight: 700; font-size: 23px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18384a" x="47.52" y="51.84" transform="rotate(-0 47.52 51.84)">Retroceso en días de cumplimiento</text>
+  </g>
+  <g id="text_15">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18384a" x="47.52" y="80.352" transform="rotate(-0 47.52 80.352)">Cambio porcentual del número de días en 2026 frente a 2025 | Del 1 de enero al 15 de julio de cada año</text>
+  </g>
+  <g id="text_16">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18384a" x="47.52" y="489.888" transform="rotate(-0 47.52 489.888)">SEDEMA · Segundo Informe de Gobierno 2025–2026 · p. 88 · Denominador: días de cumplimiento en 2025.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p06f1f48548">
+   <rect x="138.24" y="119.232" width="648" height="311.04"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,53 @@
+{
+  "consulta": "2026-12-22",
+  "documento_original": {
+    "url": "https://www.proyectos.sedema.cdmx.gob.mx/datos/storage/app/media/docpub/sedema/SegundoInformedeGobierno_SEDEMA2026.pdf",
+    "sha256": "d0907cfc527f7ff73f3393dcd9065725548b6a9768a4b1851c1e47005fbf445c",
+    "bytes": 19654508,
+    "nota": "PDF completo descargado y cotejado, no se redistribuye; usar enlace institucional."
+  },
+  "archivos": [
+    {
+      "archivo": "concentraciones.csv",
+      "url": "https://www.proyectos.sedema.cdmx.gob.mx/datos/storage/app/media/docpub/sedema/SegundoInformedeGobierno_SEDEMA2026.pdf#page=87",
+      "metodo": "Transcripción cotejada con PDF original, p. 87; unidad SO2 conflictiva con RAMA.",
+      "sha256": "f9393fb46db43a3e3fec8ac631e535b740d8f96a4ea0ee0bf598bb9c2600e4bf"
+    },
+    {
+      "archivo": "cumplimiento.csv",
+      "url": "https://www.proyectos.sedema.cdmx.gob.mx/datos/storage/app/media/docpub/sedema/SegundoInformedeGobierno_SEDEMA2026.pdf#page=88",
+      "metodo": "Transcripción cotejada con PDF original, p. 88.",
+      "sha256": "b51cf2f7d5a320a066d1fa4be9bee3f8d83975674f6aacfb6954a5e59ebfa36b"
+    },
+    {
+      "archivo": "redes.csv",
+      "url": "https://www.proyectos.sedema.cdmx.gob.mx/datos/storage/app/media/docpub/sedema/SegundoInformedeGobierno_SEDEMA2026.pdf#page=85",
+      "metodo": "Tabla 18, transcripción cotejada con PDF original.",
+      "sha256": "f21e6e9caba71744adc98710c779071f67a23b317b5775531c9c7e81965abbe0"
+    },
+    {
+      "archivo": "largo_plazo.csv",
+      "url": "https://www.proyectos.sedema.cdmx.gob.mx/datos/storage/app/media/docpub/sedema/SegundoInformedeGobierno_SEDEMA2026.pdf#page=88",
+      "metodo": "Porcentajes publicados, p. 88; año final no explícito; PM2.5 base 2004. Base de ozono no explicitada inequívocamente.",
+      "sha256": "f1f8864bfa8f9e779b583b4d35670b701b3e9425c6e82229b8143620e5c1dbeb"
+    },
+    {
+      "archivo": "contexto.csv",
+      "url": "https://www.proyectos.sedema.cdmx.gob.mx/datos/storage/app/media/docpub/sedema/SegundoInformedeGobierno_SEDEMA2026.pdf#page=84",
+      "metodo": "Páginas 84-85; contexto reportado por SEDEMA.",
+      "sha256": "82ce13c8fc8207191f4dfeeeaf8f8ac664fccb7d9a629bb3f012fd38ec24b1d6"
+    },
+    {
+      "archivo": "episodios_diciembre.csv",
+      "url": "https://www.gob.mx/cms/uploads/attachment/file/1119194/261202-Se_activa_F1_de_Contingencia_por_Ozono__en_la_ZMVM-2Dic2026-v4Final.pdf; https://www.aire.cdmx.gob.mx/contingencias/notas/comunicado57_12072026.pdf",
+      "metodo": "Transcripción de comunicados CAMe 49/2026 y 57/2026; muestra ilustrativa no exhaustiva.",
+      "sha256": "5224a28c19ddc5fb9441dae2df776482a546bb62055fad40c701138418598916"
+    },
+    {
+      "archivo": "catalogo_ckan.json",
+      "url": "https://www.datos.cdmx.gob.mx/api/3/action/package_show?id=red-automatica-de-monitoreo-atmosferico",
+      "metodo": "Respuesta API descargada; CSV diario no accesible (403).",
+      "sha256": "aba16f1b36816f3ca0212cf7e36289547ba1d5d16619dbc4c35100e0dfbd66c5"
+    }
+  ]
+}

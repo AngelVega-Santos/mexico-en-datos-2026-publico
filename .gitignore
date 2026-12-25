@@ -1,0 +1,27 @@
+# Python y herramientas de desarrollo
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+# Credenciales y configuración local
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+# Archivos de macOS / editores
+.DS_Store
+.vscode/
+.idea/
+# Archivos de distribución
+*.zip
+
+# Optional external source PDFs: obtain locally, do not redistribute.
+/04-gasto-publico/data/raw/comunicado_octubre.pdf
+/04-gasto-publico/data/raw/comunicado_3t.pdf

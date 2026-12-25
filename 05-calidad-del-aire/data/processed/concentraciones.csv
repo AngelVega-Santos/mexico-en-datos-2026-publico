@@ -1,0 +1,7 @@
+contaminante,unidad_informe,unidad_rama,promedio_2025,promedio_2026,variacion_publicada_pct,variacion_calculada_pct,unidad_consistente
+O3,ppb,ppb,33.600000,34.100000,1,1.488095,True
+CO,ppm,ppm,0.480000,0.550000,15,14.583333,True
+SO2,ppm,ppb,2.500000,4.000000,60,60.000000,False
+NO2,ppb,ppb,22.500000,24.600000,9,9.333333,True
+PM10,µg/m³,µg/m³,48.100000,57.800000,20,20.166320,True
+PM2.5,µg/m³,µg/m³,21.800000,24.700000,13,13.302752,True

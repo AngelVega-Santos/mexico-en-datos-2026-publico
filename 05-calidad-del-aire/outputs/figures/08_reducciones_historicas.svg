@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="518.4pt" viewBox="0 0 864 518.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-22T20:03:22.206219</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 518.4 
+L 864 518.4 
+L 864 0 
+L 0 0 
+z
+" style="fill: #f8fafb"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 293.76 430.272 
+L 786.24 430.272 
+L 786.24 119.232 
+L 293.76 119.232 
+z
+" style="fill: #f8fafb"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 293.76 430.272 
+L 293.76 119.232 
+" clip-path="url(#p2a4d621bf0)" style="fill: none; stroke: #dde5ea; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2"/>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #18384a" x="293.76" y="441.370437" transform="rotate(-0 293.76 441.370437)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 377.8153 430.272 
+L 377.8153 119.232 
+" clip-path="url(#p2a4d621bf0)" style="fill: none; stroke: #dde5ea; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4"/>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #18384a" x="377.8153" y="441.370437" transform="rotate(-0 377.8153 441.370437)">20</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 461.870599 430.272 
+L 461.870599 119.232 
+" clip-path="url(#p2a4d621bf0)" style="fill: none; stroke: #dde5ea; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6"/>
+     <g id="text_3">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #18384a" x="461.870599" y="441.370437" transform="rotate(-0 461.870599 441.370437)">40</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 545.925899 430.272 
+L 545.925899 119.232 
+" clip-path="url(#p2a4d621bf0)" style="fill: none; stroke: #dde5ea; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_4">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #18384a" x="545.925899" y="441.370437" transform="rotate(-0 545.925899 441.370437)">60</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 629.981198 430.272 
+L 629.981198 119.232 
+" clip-path="url(#p2a4d621bf0)" style="fill: none; stroke: #dde5ea; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10"/>
+     <g id="text_5">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #18384a" x="629.981198" y="441.370437" transform="rotate(-0 629.981198 441.370437)">80</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 714.036498 430.272 
+L 714.036498 119.232 
+" clip-path="url(#p2a4d621bf0)" style="fill: none; stroke: #dde5ea; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12"/>
+     <g id="text_6">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #18384a" x="714.036498" y="441.370437" transform="rotate(-0 714.036498 441.370437)">100</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_13"/>
+     <g id="text_7">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #18384a" x="290.26" y="150.410598" transform="rotate(-0 290.26 150.410598)">Dióxido de azufre (SO₂) (1990)</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_14"/>
+     <g id="text_8">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #18384a" x="290.26" y="193.124138" transform="rotate(-0 290.26 193.124138)">Monóxido de carbono (CO) (1990)</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_15"/>
+     <g id="text_9">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #18384a" x="290.26" y="235.837679" transform="rotate(-0 290.26 235.837679)">Partículas PM₁₀ (1990)</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_16"/>
+     <g id="text_10">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #18384a" x="290.26" y="279.377781" transform="rotate(-0 290.26 279.377781)">Óxidos de nitrógeno (NOₓ) (1990)</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_17"/>
+     <g id="text_11">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #18384a" x="290.26" y="321.464759" transform="rotate(-0 290.26 321.464759)">Dióxido de nitrógeno (NO₂) (1990)</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_18"/>
+     <g id="text_12">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #18384a" x="290.26" y="364.178299" transform="rotate(-0 290.26 364.178299)">Ozono (O₃) (no explícita)</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_19"/>
+     <g id="text_13">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #18384a" x="290.26" y="406.691839" transform="rotate(-0 290.26 406.691839)">Partículas PM₂.₅ (2004)</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 293.76 133.370182 
+L 684.617143 133.370182 
+L 684.617143 159.852577 
+L 293.76 159.852577 
+z
+" clip-path="url(#p2a4d621bf0)" style="fill: #187c80"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 293.76 176.083722 
+L 672.008848 176.083722 
+L 672.008848 202.566117 
+L 293.76 202.566117 
+z
+" clip-path="url(#p2a4d621bf0)" style="fill: #187c80"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 293.76 218.797262 
+L 537.520369 218.797262 
+L 537.520369 245.279657 
+L 293.76 245.279657 
+z
+" clip-path="url(#p2a4d621bf0)" style="fill: #187c80"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 293.76 261.510803 
+L 508.101014 261.510803 
+L 508.101014 287.993197 
+L 293.76 287.993197 
+z
+" clip-path="url(#p2a4d621bf0)" style="fill: #187c80"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 293.76 304.224343 
+L 478.681659 304.224343 
+L 478.681659 330.706738 
+L 293.76 330.706738 
+z
+" clip-path="url(#p2a4d621bf0)" style="fill: #187c80"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 293.76 346.937883 
+L 390.423594 346.937883 
+L 390.423594 373.420278 
+L 293.76 373.420278 
+z
+" clip-path="url(#p2a4d621bf0)" style="fill: #187c80"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 293.76 389.651423 
+L 310.57106 389.651423 
+L 310.57106 416.133818 
+L 293.76 416.133818 
+z
+" clip-path="url(#p2a4d621bf0)" style="fill: #187c80"/>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18384a" x="693.216" y="149.646692" transform="rotate(-0 693.216 149.646692)">93%</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18384a" x="680.607705" y="192.360232" transform="rotate(-0 680.607705 192.360232)">90%</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18384a" x="546.119226" y="235.073772" transform="rotate(-0 546.119226 235.073772)">58%</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18384a" x="516.699871" y="277.787312" transform="rotate(-0 516.699871 277.787312)">51%</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18384a" x="487.280516" y="320.500853" transform="rotate(-0 487.280516 320.500853)">44%</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18384a" x="399.022452" y="363.214393" transform="rotate(-0 399.022452 363.214393)">23%</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18384a" x="319.169917" y="405.927933" transform="rotate(-0 319.169917 405.927933)">4%</text>
+   </g>
+  </g>
+  <g id="text_21">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #187c80" x="47.52" y="20.736" transform="rotate(-0 47.52 20.736)">MÉXICO EN DATOS 2026  |  05 CALIDAD DEL AIRE</text>
+  </g>
+  <g id="text_22">
+   <text style="font-weight: 700; font-size: 23px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18384a" x="47.52" y="51.84" transform="rotate(-0 47.52 51.84)">La perspectiva de largo plazo es distinta</text>
+  </g>
+  <g id="text_23">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18384a" x="47.52" y="80.352" transform="rotate(-0 47.52 80.352)">Reducciones históricas publicadas por SEDEMA | %</text>
+  </g>
+  <g id="text_24">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18384a" x="47.52" y="489.888" transform="rotate(-0 47.52 489.888)">SEDEMA · Segundo Informe de Gobierno 2025–2026 · p. 88 · Año final no explicitado; base del ozono no explícita.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p2a4d621bf0">
+   <rect x="293.76" y="119.232" width="492.48" height="311.04"/>
+  </clipPath>
+ </defs>
+</svg>

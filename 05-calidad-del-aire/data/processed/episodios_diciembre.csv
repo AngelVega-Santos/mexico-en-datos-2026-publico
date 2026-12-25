@@ -1,0 +1,5 @@
+fecha,hora,estacion,alcaldia,contaminante,concentracion_ppb,fuente
+2026-12-02,15:00,Centro de Ciencias de la Atmósfera (CCA),Coyoacán,O3,167,CAME49
+2026-12-02,15:00,Benito Juárez (BJU),Benito Juárez,O3,164,CAME49
+2026-12-02,15:00,Pedregal,Coyoacán,O3,157,CAME49
+2026-12-07,15:00,Benito Juárez (BJU),Benito Juárez,O3,161,CAME57

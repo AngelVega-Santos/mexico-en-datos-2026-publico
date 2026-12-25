@@ -1,0 +1,48 @@
+[
+  {
+    "archivo": "comunicado_octubre.pdf",
+    "url": "https://www.gob.mx/cms/uploads/attachment/file/1118702/Comunicado_No._97_Finanzas_p_blicas_y_deuda_p_blica_a_octubre_de_2026.pdf",
+    "metodo": "PDF oficial descargado",
+    "consulta": "2026-12-22",
+    "sha256": "985eca825fa6a58c49498f03c76d5d1b0bdc0491c56e19f57f64ff8429347ad9",
+    "distribucion": "referencia_externa",
+    "nota": "Original conservado en respaldo privado; consultar URL oficial. SHA-256 de la descarga histórica, verificable si se obtiene el PDF."
+  },
+  {
+    "archivo": "gasto_octubre.csv",
+    "url": "https://www.gob.mx/cms/uploads/attachment/file/1118702/Comunicado_No._97_Finanzas_p_blicas_y_deuda_p_blica_a_octubre_de_2026.pdf",
+    "metodo": "Extracción de tabla con src.extract_oct; anexo gasto total",
+    "consulta": "2026-12-22",
+    "sha256": "fb01878d1269da322eb8b84c1e35c1ff39aeaebc97efa38e768c71ac26179ca0"
+  },
+  {
+    "archivo": "funcional_comparacion_3t.csv",
+    "url": "https://www.finanzaspublicas.hacienda.gob.mx/work/models/Finanzas_Publicas/docs/congreso/infotrim/2026/iiit/02aefp/itapfpdc_202603.pdf#page=7",
+    "metodo": "Tabla I.6; transcripción de PDF oficial indexado; cifras publicadas",
+    "consulta": "2026-12-22",
+    "sha256": "239930c612b51df6c03b0a78b15085a6649393b97ecc6185884abc5758543fec"
+  },
+  {
+    "archivo": "funcional_avance_3t.csv",
+    "url": "https://www.finanzaspublicas.hacienda.gob.mx/work/models/Finanzas_Publicas/docs/congreso/infotrim/2026/iiit/02aefp/itapfp25_202603.pdf#page=1",
+    "metodo": "Tabla I.25; transcripción de PDF oficial indexado; cifras publicadas",
+    "consulta": "2026-12-22",
+    "sha256": "78fcc937330e034771184eb11299000991d58500bbacd62b25cf16498e89c8ea"
+  },
+  {
+    "archivo": "referencias_anuales.csv",
+    "url": "https://dof.gob.mx/2025/SHCP/PEF_2026.html; https://www.gob.mx/cms/uploads/attachment/file/1118702/Comunicado_No._97_Finanzas_p_blicas_y_deuda_p_blica_a_octubre_de_2026.pdf; https://www.finanzaspublicas.hacienda.gob.mx/work/models/Finanzas_Publicas/docs/congreso/infotrim/2026/iiit/02aefp/itapfp25_202603.pdf",
+    "metodo": "PEF 2026 art. 2 y cifras de SHCP; consultar fuentes en README",
+    "consulta": "2026-12-22",
+    "sha256": "24611d57b493c37289bbe072ec76f17054231b651a3ab14041c4646897489983"
+  },
+  {
+    "archivo": "comunicado_3t.pdf",
+    "url": "https://www.gob.mx/cms/uploads/attachment/file/1113540/Comunicado_No._90_Informes_sobre_la_Situaci_n_Econ_mica__las_Finanzas_P_blicas_y_la_Deuda_P_blica_al_tercer_trimestre_de_2026.pdf",
+    "metodo": "PDF oficial descargado; material de contexto, no fuente directa de tablas funcionales",
+    "consulta": "2026-12-22",
+    "sha256": "0fd6c1f87180fff52eba2521893b0a96b520f616fb688295b616e0b9c5df142b",
+    "distribucion": "referencia_externa",
+    "nota": "Original conservado en respaldo privado; consultar URL oficial. SHA-256 de la descarga histórica, verificable si se obtiene el PDF."
+  }
+]

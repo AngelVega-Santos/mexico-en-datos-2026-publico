@@ -1,0 +1,42 @@
+{
+  "access_date": "2026-12-17",
+  "edition": "2026-11",
+  "files": [
+    {
+      "file": "sector_entidad.psv",
+      "url": "https://www.inegi.org.mx/app/mapa/denue/default.aspx",
+      "method": "Transcripción de tabla HTML visible Cuantificar; todo México, todas actividades, todos tamaños; conserva márgenes.",
+      "bytes": 5695,
+      "sha256": "8076a10cbc744b1f30e19cef0d2a5bc132593f8ceeb36fe393af90dc54020a9e"
+    },
+    {
+      "file": "estrato_entidad.psv",
+      "url": "https://www.inegi.org.mx/app/mapa/denue/default.aspx",
+      "method": "Transcripción de fila TOTAL de siete consultas independientes Cuantificar, una por estrato; conserva márgenes.",
+      "bytes": 1986,
+      "sha256": "80cb937c46269b9d421085e6205ac83282024d31512d05f1ec6193bd97add587"
+    },
+    {
+      "file": "ediciones.csv",
+      "url": "https://inegi.org.mx/contenidos/saladeprensa/boletines/2026/denue/",
+      "method": "Transcripción de los totales de los dos comunicados oficiales.",
+      "bytes": 273,
+      "sha256": "19e649e3f252b2dfd4d7388861c84641220c6301084573dae45b6832f83f5d5c"
+    },
+    {
+      "file": "alojamiento_sureste.csv",
+      "url": "https://inegi.org.mx/contenidos/saladeprensa/boletines/2026/denue/DENUE2026_11.pdf#page=2",
+      "method": "Transcripción del cuadro 1 del comunicado 115/26; datos de julio 2010 y noviembre 2026.",
+      "bytes": 96,
+      "sha256": "172c2b8f13b6b60ad68d144eb5e693c17d08c59e3baebe5d1735158c1ce8ae07"
+    },
+    {
+      "file": "marco_geoestadistico.geojson.gz",
+      "url": "https://gaia.inegi.org.mx/wscatgeo/v2/geo/mgee/",
+      "method": "Descarga directa del servicio oficial; compresión gzip sin alteración de bytes; Marco Geoestadístico diciembre 2025.",
+      "bytes": 9263688,
+      "sha256": "e5eaba32c02783bb2d8e8bfb09185be19af8ca108b477c30a8bea8104a465102"
+    }
+  ],
+  "raw_geometry_sha256": "170c3ea5ff472f08ece97970dc90ad4ba8c6f503e33859655f315091c105cc91"
+}

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Si utilizas este código o sus análisis, cita el portafolio y la fuente oficial correspondiente."
+title: "México en datos 2026"
+type: software
+version: 1.0.0
+authors:
+  - given-names: "Angel"
+    family-names: "Vega-Santos"
+url: "https://github.com/AngelVega-Santos/mexico-en-datos-2026-publico"
+license: MIT
+keywords:
+  - México
+  - datos abiertos
+  - Python
+  - análisis estadístico
+  - políticas públicas

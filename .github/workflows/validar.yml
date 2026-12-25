@@ -1,0 +1,40 @@
+name: CI - México en datos 2026
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        proyecto:
+          - 01-vih-mexico
+          - 02-abasto-medicamentos
+          - 03-distribucion-negocios
+          - 04-gasto-publico
+          - 05-calidad-del-aire
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements-dev.txt
+      - run: python -m pip install -r requirements-dev.txt
+      - name: Formato, pruebas, resultados y notebook
+        run: python scripts/validar.py --proyecto "${{ matrix.proyecto }}" --notebooks
+      - name: Guardar gráficas regeneradas
+        uses: actions/upload-artifact@v6
+        with:
+          name: graficas-${{ matrix.proyecto }}
+          path: |
+            ${{ matrix.proyecto }}/figures/
+            ${{ matrix.proyecto }}/outputs/figures/
+          if-no-files-found: error

@@ -1,0 +1,3 @@
+anio,mes,consecutivo,delegacion,clave_presupuestal,unidad_medica,completas,pct_completas_fuente,parciales,pct_parciales_fuente,negadas,pct_negadas_fuente,total,mes_num,archivo,suma_categorias,diferencia_total,motivo
+2026,Enero,4,Aguascalientes,120509,Cosio,608,96.66,20,3.18,100,0.16,629,1,issste/01_enero_2026.csv,728,99,Suma de categorías distinta del total o total cero
+2026,Junio,394,Morelos,1720600,Cuernavaca,1,100.0,0,0.0,0,0.0,2,6,issste/06_junio_2026.csv,1,-1,Suma de categorías distinta del total o total cero

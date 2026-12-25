@@ -1,0 +1,15 @@
+{
+  "edicion": "2026-11",
+  "total_establecimientos": 6148247,
+  "entidades": 32,
+  "sectores_scian": 20,
+  "estratos": 7,
+  "top_5_entidades_pct": 39.96937663695034,
+  "estrato_0_5_pct": 87.6101106543052,
+  "comercio_minorista_pct": 41.76897902768057,
+  "ihh_territorial": 528.0555702206364,
+  "ihh_sectorial_nacional": 2310.2752828584767,
+  "variacion_ediciones_pct": 0.16571970854053486,
+  "diferencia_ediciones": 10172,
+  "validacion_margenes": "coincidentes"
+}

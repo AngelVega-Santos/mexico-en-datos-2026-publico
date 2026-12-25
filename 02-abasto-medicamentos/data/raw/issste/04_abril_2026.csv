@@ -1,0 +1,826 @@
+﻿anio,mes,consecutivo,delegacion,clave_presupuestal,unidade_medica,numero_recetas_surtidas,porcentaje_recetas_surtidas,numero_recetas_parciales,porcentaje_recetas_parciales,numero_recetas_negadas,porcentaje_recetas_negadas,total_recetas
+2026,Abril,1,Aguascalientes,120400,Aguascalientes,8863,97.52,214,2.35,11,0.12,9088
+2026,Abril,2,Aguascalientes,120500,Aguascalientes,9443,94.36,519,5.19,45,0.45,10007
+2026,Abril,3,Aguascalientes,120501,Calvillo,645,99.23,4,0.62,1,0.15,650
+2026,Abril,4,Aguascalientes,120509,Cosio,297,93.99,18,5.7,1,0.32,316
+2026,Abril,5,Aguascalientes,120600,Ojocaliente,8659,77.35,322,2.88,2214,19.78,11195
+2026,Abril,6,Aguascalientes,120503,Pabellón de Arteaga,2790,82.89,225,6.68,351,10.43,3366
+2026,Abril,7,Aguascalientes,120510,Palo Alto,1144,99.13,6,0.52,4,0.35,1154
+2026,Abril,8,Aguascalientes,120504,Rincón de Romos,1622,95.24,79,4.64,2,0.12,1703
+2026,Abril,9,Aguascalientes,120511,San Francisco de Los Romo,665,100.0,0,0.0,0,0.0,665
+2026,Abril,10,Aguascalientes,120508,San José de Gracia,768,96.12,31,3.88,0,0.0,799
+2026,Abril,11,Aguascalientes,120505,Villa Juárez,835,96.64,19,2.2,10,1.16,864
+2026,Abril,12,Baja California,220400,5 de Diciembre Mexicali,18026,86.13,1622,7.75,1281,6.12,20929
+2026,Abril,13,Baja California,220600,Ensenada,10299,87.54,505,4.29,961,8.17,11765
+2026,Abril,14,Baja California,220402,Estación Delta,2557,91.13,215,7.66,34,1.21,2806
+2026,Abril,15,Baja California,220900,Fray Junípero Serra Tijuana,6197,97.96,126,1.99,3,0.05,6326
+2026,Abril,16,Baja California,220401,Los Algodones,499,97.84,1,0.2,10,1.96,510
+2026,Abril,17,Baja California,220800,Mesa de Otay,7790,78.11,667,6.69,1516,15.2,9973
+2026,Abril,18,Baja California,220403,San Felipe,723,99.59,1,0.14,2,0.28,726
+2026,Abril,19,Baja California,220603,San Quintín,1639,84.75,101,5.22,194,10.03,1934
+2026,Abril,20,Baja California,220902,Tecate,1194,87.73,12,0.88,155,11.39,1361
+2026,Abril,21,Baja California Sur,321100,Cabo San Lucas,3169,96.15,100,3.03,27,0.82,3296
+2026,Abril,22,Baja California Sur,320500,Cd. Constitución,5771,98.48,80,1.37,9,0.15,5860
+2026,Abril,23,Baja California Sur,320603,Guerrero Negro,691,98.01,13,1.84,1,0.14,705
+2026,Abril,24,Baja California Sur,320700,La Paz,6943,95.77,307,4.23,0,0.0,7250
+2026,Abril,25,Baja California Sur,320900,La Paz,23042,91.05,2204,8.71,61,0.24,25307
+2026,Abril,26,Baja California Sur,320501,Loreto,1326,84.67,44,2.81,196,12.52,1566
+2026,Abril,27,Baja California Sur,320503,Puerto San Carlos,184,99.46,0,0.0,1,0.54,185
+2026,Abril,28,Baja California Sur,320800,San José del Cabo,5750,96.85,115,1.94,72,1.21,5937
+2026,Abril,29,Baja California Sur,320600,Santa Rosalía,3676,99.97,1,0.03,0,0.0,3677
+2026,Abril,30,Baja California Sur,320607,Sebastián Vizcaino,825,99.88,1,0.12,0,0.0,826
+2026,Abril,31,Baja California Sur,320711,Todos Santos,413,95.6,16,3.7,3,0.69,432
+2026,Abril,32,Baja California Sur,320506,Villa Insurgentes,1132,99.47,0,0.0,6,0.53,1138
+2026,Abril,33,C.m.n. 20 de Noviembre,9620100,20 de Noviembre,45006,96.86,505,1.09,956,2.06,46467
+2026,Abril,34,Campeche,420401,Calkini,2663,98.67,36,1.33,0,0.0,2699
+2026,Abril,35,Campeche,420500,Cd. del Carmen,5470,92.93,201,3.41,215,3.65,5886
+2026,Abril,36,Campeche,420403,Champotón,898,100.0,0,0.0,0,0.0,898
+2026,Abril,37,Campeche,420400,Dr. Patricio Trueba Regil Camp.,20288,88.67,2345,10.25,248,1.08,22881
+2026,Abril,38,Campeche,420404,Escárcega,2308,97.34,60,2.53,3,0.13,2371
+2026,Abril,39,Campeche,420405,Hecelchakán,2123,99.86,3,0.14,0,0.0,2126
+2026,Abril,40,Campeche,420406,Hopelchén,672,85.17,10,1.27,107,13.56,789
+2026,Abril,41,Chiapas,720506,Acapetahua,353,95.66,9,2.44,7,1.9,369
+2026,Abril,42,Chiapas,720801,Arriaga,540,100.0,0,0.0,0,0.0,540
+2026,Abril,43,Chiapas,720802,Bochil,771,91.03,23,2.72,53,6.26,847
+2026,Abril,44,Chiapas,720501,Cacahoatán,306,99.03,0,0.0,3,0.97,309
+2026,Abril,45,Chiapas,720502,Cd. Hidalgo,196,94.69,1,0.48,10,4.83,207
+2026,Abril,46,Chiapas,720806,Chiapa de Corzo,1149,90.19,3,0.24,122,9.58,1274
+2026,Abril,47,Chiapas,720803,Cintalapa de Figueroa,1250,86.51,42,2.91,153,10.59,1445
+2026,Abril,48,Chiapas,720700,Comitán de Domínguez,7678,97.12,228,2.88,0,0.0,7906
+2026,Abril,49,Chiapas,720805,Copainalá,476,100.0,0,0.0,0,0.0,476
+2026,Abril,50,Chiapas,720400,Dr. Belisario Dominguez Tuxtla Gutiérrez.,15220,91.84,1331,8.03,22,0.13,16573
+2026,Abril,51,Chiapas,720500,Dr. Roberto Nettel F. Tapachula,9766,91.16,930,8.68,17,0.16,10713
+2026,Abril,52,Chiapas,720701,Frontera Comalapa,153,95.03,7,4.35,1,0.62,161
+2026,Abril,53,Chiapas,720503,Huixtla,740,99.33,5,0.67,0,0.0,745
+2026,Abril,54,Chiapas,720808,Jiquipilas,652,97.6,11,1.65,5,0.75,668
+2026,Abril,55,Chiapas,720702,Las Margaritas,202,64.54,108,34.5,3,0.96,313
+2026,Abril,56,Chiapas,720504,Mapastepec,383,98.71,5,1.29,0,0.0,388
+2026,Abril,57,Chiapas,720505,Motozintla de Mendoza,1326,100.0,0,0.0,0,0.0,1326
+2026,Abril,58,Chiapas,720601,Ocosingo,1508,97.16,36,2.32,8,0.52,1552
+2026,Abril,59,Chiapas,720809,Ocozocoautla de Espinosa,1087,98.46,13,1.18,4,0.36,1104
+2026,Abril,60,Chiapas,721100,Palenque,3411,88.8,399,10.39,31,0.81,3841
+2026,Abril,61,Chiapas,720811,Pichucalco,1956,90.77,55,2.55,144,6.68,2155
+2026,Abril,62,Chiapas,720604,Salto de Agua,336,93.33,5,1.39,19,5.28,360
+2026,Abril,63,Chiapas,720600,San Cristóbal de Las Casas,12119,89.32,1267,9.34,182,1.34,13568
+2026,Abril,64,Chiapas,720816,Tapilula,569,100.0,0,0.0,0,0.0,569
+2026,Abril,65,Chiapas,720817,Tonalá,2314,89.93,237,9.21,22,0.86,2573
+2026,Abril,66,Chiapas,720800,Tuxtla Gutiérrez,16298,85.54,898,4.71,1858,9.75,19054
+2026,Abril,67,Chiapas,720820,Villa Flores,3292,99.64,12,0.36,0,0.0,3304
+2026,Abril,68,Chiapas,720603,Yajalón,1297,99.77,2,0.15,1,0.08,1300
+2026,Abril,69,Chihuahua,821010,Adolfo López Mateos (la Junta),111,85.38,17,13.08,2,1.54,130
+2026,Abril,70,Chihuahua,821101,Ascensión,32,94.12,2,5.88,0,0.0,34
+2026,Abril,71,Chihuahua,820701,Balleza,243,100.0,0,0.0,0,0.0,243
+2026,Abril,72,Chihuahua,821303,Cd. Camargo,2363,90.26,85,3.25,170,6.49,2618
+2026,Abril,73,Chihuahua,821000,Cd. Cuauhtémoc,7375,95.57,306,3.97,36,0.47,7717
+2026,Abril,74,Chihuahua,820600,Cd. Delicias,1734,87.93,140,7.1,98,4.97,1972
+2026,Abril,75,Chihuahua,821300,Cd. Delicias,6600,74.67,257,2.91,1982,22.42,8839
+2026,Abril,76,Chihuahua,821011,Cd. Guerrero,767,98.46,8,1.03,4,0.51,779
+2026,Abril,77,Chihuahua,820713,Cd. Jiménez,2663,95.04,135,4.82,4,0.14,2802
+2026,Abril,78,Chihuahua,820500,Cd. Juárez,12423,91.45,1141,8.4,21,0.15,13585
+2026,Abril,79,Chihuahua,821100,Cd. Juárez,10151,96.81,331,3.16,3,0.03,10485
+2026,Abril,80,Chihuahua,821700,Chihuahua,23980,93.79,1554,6.08,35,0.14,25569
+2026,Abril,81,Chihuahua,821004,Chinipas,60,100.0,0,0.0,0,0.0,60
+2026,Abril,82,Chihuahua,821020,Creel,665,100.0,0,0.0,0,0.0,665
+2026,Abril,83,Chihuahua,821017,Gómez Farías,90,100.0,0,0.0,0,0.0,90
+2026,Abril,84,Chihuahua,820704,Guachochi,1429,99.17,12,0.83,0,0.0,1441
+2026,Abril,85,Chihuahua,820703,Guadalupe y Calvo,586,97.99,11,1.84,1,0.17,598
+2026,Abril,86,Chihuahua,820700,Hidalgo del Parral,11999,99.39,62,0.51,12,0.1,12073
+2026,Abril,87,Chihuahua,821013,Madera,493,100.0,0,0.0,0,0.0,493
+2026,Abril,88,Chihuahua,821009,Matachi,148,100.0,0,0.0,0,0.0,148
+2026,Abril,89,Chihuahua,821105,Nuevo Casas Grandes,2546,97.55,61,2.34,3,0.11,2610
+2026,Abril,90,Chihuahua,820408,Ojinaga,1573,86.19,85,4.66,167,9.15,1825
+2026,Abril,91,Chihuahua,820400,Presidente Gral. Lázaro Cárdenas Chihuahua,11914,96.16,471,3.8,5,0.04,12390
+2026,Abril,92,Chihuahua,820705,San Francisco del Oro,185,99.46,1,0.54,0,0.0,186
+2026,Abril,93,Chihuahua,820706,Santa Bárbara,29,100.0,0,0.0,0,0.0,29
+2026,Abril,94,Chihuahua,821302,Saucillo,917,96.93,25,2.64,4,0.42,946
+2026,Abril,95,Chihuahua,821025,Temoris,221,100.0,0,0.0,0,0.0,221
+2026,Abril,96,Chihuahua,820707,Valle de Allende,133,99.25,1,0.75,0,0.0,134
+2026,Abril,97,Chihuahua,820708,Valle de Zaragoza,203,100.0,0,0.0,0,0.0,203
+2026,Abril,98,Chihuahua,820404,Villa Aldama,29,96.67,1,3.33,0,0.0,30
+2026,Abril,99,Coahuila,520601,Castaños,53,94.64,3,5.36,0,0.0,56
+2026,Abril,100,Coahuila,520800,Cd. Acuña,2021,91.28,109,4.92,84,3.79,2214
+2026,Abril,101,Coahuila,520701,Cd. Allende,173,99.43,1,0.57,0,0.0,174
+2026,Abril,102,Coahuila,520901,Cd. Melchor Muzquiz,420,96.11,16,3.66,1,0.23,437
+2026,Abril,103,Coahuila,521000,Cd. Sabinas,2135,96.39,71,3.21,9,0.41,2215
+2026,Abril,104,Coahuila,520602,Cuatro Cienegas de Carranza,374,100.0,0,0.0,0,0.0,374
+2026,Abril,105,Coahuila,521101,Francisco I. Madero,1066,96.56,31,2.81,7,0.63,1104
+2026,Abril,106,Coahuila,522001,General Cepeda,448,87.16,64,12.45,2,0.39,514
+2026,Abril,107,Coahuila,521601,Matamoros,2016,93.77,103,4.79,31,1.44,2150
+2026,Abril,108,Coahuila,520600,Monclova,6948,86.5,308,3.83,776,9.66,8032
+2026,Abril,109,Coahuila,520900,Nueva Rosita,1748,93.73,81,4.34,36,1.93,1865
+2026,Abril,110,Coahuila,520604,Ocampo,52,100.0,0,0.0,0,0.0,52
+2026,Abril,111,Coahuila,522007,Parras de la Fuente,2292,95.22,81,3.37,34,1.41,2407
+2026,Abril,112,Coahuila,520700,Piedras Negras,5768,95.77,207,3.44,48,0.8,6023
+2026,Abril,113,Coahuila,522006,Ramos Arizpe,802,85.78,113,12.09,20,2.14,935
+2026,Abril,114,Coahuila,522000,Saltillo,13318,91.28,1214,8.32,58,0.4,14590
+2026,Abril,115,Coahuila,522100,Saltillo,17078,99.97,5,0.03,0,0.0,17083
+2026,Abril,116,Coahuila,520605,San Buenaventura,186,93.47,10,5.03,3,1.51,199
+2026,Abril,117,Coahuila,521100,San Pedro de Las Colonias,6493,94.57,301,4.38,72,1.05,6866
+2026,Abril,118,Coahuila,521600,Torreón,14420,97.25,344,2.32,64,0.43,14828
+2026,Abril,119,Coahuila,522002,U.h. Fovissste Chapultepec,2287,67.96,1066,31.68,12,0.36,3365
+2026,Abril,120,Coahuila,522005,U.h.f. Lomas del Bosque,4272,99.95,1,0.02,1,0.02,4274
+2026,Abril,121,Coahuila,520703,Zaragoza,248,96.88,6,2.34,2,0.78,256
+2026,Abril,122,Colima,620400,Dr. Miguel Trejo Ochoa Colima,17141,90.57,1119,5.91,665,3.51,18925
+2026,Abril,123,Colima,620500,Manzanillo,4968,92.1,364,6.75,62,1.15,5394
+2026,Abril,124,Colima,620403,Tecoman,762,98.7,10,1.3,0,0.0,772
+2026,Abril,125,Durango,1020701,Canatlán de Las Manzanas,2692,98.39,30,1.1,14,0.51,2736
+2026,Abril,126,Durango,1020500,Cd. Lerdo,19407,81.63,353,1.48,4014,16.88,23774
+2026,Abril,127,Durango,1020601,Cuencame,400,97.8,8,1.96,1,0.24,409
+2026,Abril,128,Durango,1020400,Dr. Santiago Ramon y Cajal Dgo.,16958,96.93,496,2.83,42,0.24,17496
+2026,Abril,129,Durango,1020700,Durango,33471,91.88,474,1.3,2486,6.82,36431
+2026,Abril,130,Durango,1020703,El Salto,467,96.69,7,1.45,9,1.86,483
+2026,Abril,131,Durango,1020600,Gómez Palacio,4908,99.98,1,0.02,0,0.0,4909
+2026,Abril,132,Durango,1020705,Guadalupe Victoria,1148,98.88,10,0.86,3,0.26,1161
+2026,Abril,133,Durango,1020707,José Guadalupe Aguilera,611,97.92,2,0.32,11,1.76,624
+2026,Abril,134,Durango,1020605,Las Nieves,504,98.44,3,0.59,5,0.98,512
+2026,Abril,135,Durango,1020606,Mapimí,82,100.0,0,0.0,0,0.0,82
+2026,Abril,136,Durango,1020708,Nombre de Dios,708,98.74,8,1.12,1,0.14,717
+2026,Abril,137,Durango,1020709,Nuevo Ideal,661,100.0,0,0.0,0,0.0,661
+2026,Abril,138,Durango,1020607,Paso Nacional,620,100.0,0,0.0,0,0.0,620
+2026,Abril,139,Durango,1020603,Rodeo,777,99.87,0,0.0,1,0.13,778
+2026,Abril,140,Durango,1020710,San Juan del Río,676,99.71,1,0.15,1,0.15,678
+2026,Abril,141,Durango,1020610,Santa María del Oro,749,98.04,15,1.96,0,0.0,764
+2026,Abril,142,Durango,1020712,Santiago Papasquíaro,1879,96.46,66,3.39,3,0.15,1948
+2026,Abril,143,Durango,1020716,Tepehuanes,357,97.28,4,1.09,6,1.63,367
+2026,Abril,144,Durango,1020611,Tlahualilo de Zaragoza,713,99.03,6,0.83,1,0.14,720
+2026,Abril,145,Durango,1020718,Vicente Guerrero,713,95.19,22,2.94,14,1.87,749
+2026,Abril,146,Durango,1020719,Villa Unión,791,80.3,21,2.13,173,17.56,985
+2026,Abril,147,Guanajuato,1120401,Abasolo,1353,86.23,134,8.54,82,5.23,1569
+2026,Abril,148,Guanajuato,1120701,Acámbaro,1932,81.69,84,3.55,349,14.76,2365
+2026,Abril,149,Guanajuato,1120702,Apaseo el Alto,904,97.31,7,0.75,18,1.94,929
+2026,Abril,150,Guanajuato,1120703,Apaseo el Grande,558,96.21,8,1.38,14,2.41,580
+2026,Abril,151,Guanajuato,1120700,Celaya,11868,78.22,2148,14.16,1156,7.62,15172
+2026,Abril,152,Guanajuato,1120705,Cortázar,2092,97.62,38,1.77,13,0.61,2143
+2026,Abril,153,Guanajuato,1120601,Dolores Hidalgo,1259,96.92,34,2.62,6,0.46,1299
+2026,Abril,154,Guanajuato,1120607,Dr. Mora,445,100.0,0,0.0,0,0.0,445
+2026,Abril,155,Guanajuato,1120600,Guanajuato Gto.,12268,99.79,25,0.2,1,0.01,12294
+2026,Abril,156,Guanajuato,1120400,Irapuato,18306,86.27,2404,11.33,509,2.4,21219
+2026,Abril,157,Guanajuato,1120708,Juventino Rosas,1419,99.93,1,0.07,0,0.0,1420
+2026,Abril,158,Guanajuato,1120900,León,21248,99.17,136,0.63,41,0.19,21425
+2026,Abril,159,Guanajuato,1120403,Moroleón,1006,98.15,10,0.98,9,0.88,1025
+2026,Abril,160,Guanajuato,1120404,Pénjamo,1505,98.88,17,1.12,0,0.0,1522
+2026,Abril,161,Guanajuato,1120500,Salamanca,5946,98.14,108,1.78,5,0.08,6059
+2026,Abril,162,Guanajuato,1120710,Salvatierra,2480,99.0,20,0.8,5,0.2,2505
+2026,Abril,163,Guanajuato,1120610,San Felipe Torres Mochas,697,99.71,0,0.0,2,0.29,699
+2026,Abril,164,Guanajuato,1120410,San Francisco del Rincón,751,98.95,8,1.05,0,0.0,759
+2026,Abril,165,Guanajuato,1120604,San José Iturbide,981,98.99,8,0.81,2,0.2,991
+2026,Abril,166,Guanajuato,1120603,San Luís de la Paz,1376,99.71,4,0.29,0,0.0,1380
+2026,Abril,167,Guanajuato,1120711,San Miguel de Allende,3266,90.77,295,8.2,37,1.03,3598
+2026,Abril,168,Guanajuato,1120611,Silao,1826,94.91,86,4.47,12,0.62,1924
+2026,Abril,169,Guanajuato,1120405,Uriangato,826,98.8,8,0.96,2,0.24,836
+2026,Abril,170,Guanajuato,1120406,Valle de Santiago,1716,92.56,133,7.17,5,0.27,1854
+2026,Abril,171,Guanajuato,1120606,Villa Victoria,222,100.0,0,0.0,0,0.0,222
+2026,Abril,172,Guanajuato,1120715,Villagrán,2039,90.66,203,9.03,7,0.31,2249
+2026,Abril,173,Guanajuato,1120407,Yuriria,1451,91.43,91,5.73,45,2.84,1587
+2026,Abril,174,Guerrero,1220800,Acapulco,12629,87.27,979,6.77,863,5.96,14471
+2026,Abril,175,Guerrero,1220601,Ajuchitlán del Progreso,423,100.0,0,0.0,0,0.0,423
+2026,Abril,176,Guerrero,1220603,Apaxtla de Castrejón,272,100.0,0,0.0,0,0.0,272
+2026,Abril,177,Guerrero,1220604,Arcelia,739,98.93,8,1.07,0,0.0,747
+2026,Abril,178,Guerrero,1220802,Atoyac de Álvarez,2051,99.9,2,0.1,0,0.0,2053
+2026,Abril,179,Guerrero,1220804,Ayutla de Los Libres,342,87.24,17,4.34,33,8.42,392
+2026,Abril,180,Guerrero,1220605,Buenavista de Cuéllar,262,100.0,0,0.0,0,0.0,262
+2026,Abril,181,Guerrero,1220900,Cd. Altamirano,2568,97.49,56,2.13,10,0.38,2634
+2026,Abril,182,Guerrero,1220803,Cd. Renacimiento,1619,94.29,97,5.65,1,0.06,1717
+2026,Abril,183,Guerrero,1220501,Chilapa de Álvarez,1851,100.0,0,0.0,0,0.0,1851
+2026,Abril,184,Guerrero,1220500,Chilpancingo de Los Bravo,20024,99.51,98,0.49,0,0.0,20122
+2026,Abril,185,Guerrero,1220805,Coyuca de Benítez,928,99.89,0,0.0,1,0.11,929
+2026,Abril,186,Guerrero,1220606,Coyuca de Catalán,870,100.0,0,0.0,0,0.0,870
+2026,Abril,187,Guerrero,1220807,Cuajinicuilapa,392,99.49,0,0.0,2,0.51,394
+2026,Abril,188,Guerrero,1220607,Cutzamala de Pinzón,176,97.24,5,2.76,0,0.0,181
+2026,Abril,189,Guerrero,1220503,El Ocotito,451,98.26,5,1.09,3,0.65,459
+2026,Abril,190,Guerrero,1220509,Huamuxtitlán,249,100.0,0,0.0,0,0.0,249
+2026,Abril,191,Guerrero,1220608,Huitzuco de Los Figueroa,826,100.0,0,0.0,0,0.0,826
+2026,Abril,192,Guerrero,1220600,Iguala de la Independencia,14330,100.0,0,0.0,0,0.0,14330
+2026,Abril,193,Guerrero,1220810,Las Vigas,531,100.0,0,0.0,0,0.0,531
+2026,Abril,194,Guerrero,1220801,Lic. Adolfo López Mateos,198,89.59,22,9.95,1,0.45,221
+2026,Abril,195,Guerrero,1220510,Malinaltepec,377,99.47,0,0.0,2,0.53,379
+2026,Abril,196,Guerrero,1220811,Marquelia,408,92.94,7,1.59,24,5.47,439
+2026,Abril,197,Guerrero,1220502,Mochitlán,814,100.0,0,0.0,0,0.0,814
+2026,Abril,198,Guerrero,1220504,Olinalá,416,84.9,71,14.49,3,0.61,490
+2026,Abril,199,Guerrero,1220700,Ometepec,3160,86.72,159,4.36,325,8.92,3644
+2026,Abril,200,Guerrero,1220812,Petatlán,408,100.0,0,0.0,0,0.0,408
+2026,Abril,201,Guerrero,1220813,San Jerónimo de Juárez,1112,93.68,70,5.9,5,0.42,1187
+2026,Abril,202,Guerrero,1220814,San Luis Acatlán,476,95.39,23,4.61,0,0.0,499
+2026,Abril,203,Guerrero,1220815,San Marcos,560,99.47,0,0.0,3,0.53,563
+2026,Abril,204,Guerrero,1220613,Taxco de Alarcón,2366,100.0,0,0.0,0,0.0,2366
+2026,Abril,205,Guerrero,1220816,Tecoanapa,394,99.49,2,0.51,0,0.0,396
+2026,Abril,206,Guerrero,1221000,Tecpan de Galeana,4184,98.77,50,1.18,2,0.05,4236
+2026,Abril,207,Guerrero,1220609,Teloloapan,2138,99.91,2,0.09,0,0.0,2140
+2026,Abril,208,Guerrero,1220505,Tierra Colorada,495,100.0,0,0.0,0,0.0,495
+2026,Abril,209,Guerrero,1220506,Tixtla de Guerrero,1641,99.88,2,0.12,0,0.0,1643
+2026,Abril,210,Guerrero,1221200,Tlapa de Comonfort,2987,93.14,219,6.83,1,0.03,3207
+2026,Abril,211,Guerrero,1220610,Tlapehuala,774,99.23,5,0.64,1,0.13,780
+2026,Abril,212,Guerrero,1220820,U.h.f. Acapulco,556,83.86,96,14.48,11,1.66,663
+2026,Abril,213,Guerrero,1220821,U.h.f. Vicente Guerrero 200,478,99.79,0,0.0,1,0.21,479
+2026,Abril,214,Guerrero,1220818,Xaltianguis,313,99.05,3,0.95,0,0.0,316
+2026,Abril,215,Guerrero,1220819,Zihuatanejo,2099,99.2,13,0.61,4,0.19,2116
+2026,Abril,216,H.r. 1 de Octubre,9020100,Primero de Octubre,27582,96.74,830,2.91,100,0.35,28512
+2026,Abril,217,H.r. Gral. Ignacio Zaragoza,9720100,Gral. Ignacio Zaragoza,23126,96.41,604,2.52,257,1.07,23987
+2026,Abril,218,H.r. Leon,3720300,León,15238,99.23,112,0.73,6,0.04,15356
+2026,Abril,219,H.r. Manuel Cardenas de la Vega,3320300,Dr. M.cardenas de la Vega Culiacán,34665,99.92,2,0.01,27,0.08,34694
+2026,Abril,220,H.r. Merida,3820300,Mérida,9761,99.78,20,0.2,2,0.02,9783
+2026,Abril,221,H.r. Monterrey,3520300,Monterrey,13523,97.8,241,1.74,63,0.46,13827
+2026,Abril,222,H.r. Presidente Adolfo Lopez Mateos,9820100,Lic. Adolfo López Mateos,28876,95.92,938,3.12,291,0.97,30105
+2026,Abril,223,H.r. Presidente Benito Juarez,3920300,Presidente Benito Juárez Oax.,17998,97.73,408,2.22,10,0.05,18416
+2026,Abril,224,H.r. Puebla,3620300,Puebla Pue.,27641,95.52,1170,4.04,127,0.44,28938
+2026,Abril,225,Hae Acapulco,4620300,Hae Acapulco,11888,90.86,1140,8.71,56,0.43,13084
+2026,Abril,226,Hae Bicentenario de la Independencia,4220300,Bicentenario de la Independencia,19030,98.05,323,1.66,55,0.28,19408
+2026,Abril,227,Hae Centenario de la Revolución Mexicana,4320300,Centenario de la Revolución Mexicana,14266,96.76,456,3.09,22,0.15,14744
+2026,Abril,228,Hae Morelia,4420300,Morelia,14866,95.39,699,4.49,19,0.12,15584
+2026,Abril,229,Hae Tlajomulco de Zúñiga,4820300,Tlajomulco de Zúñiga,5056,93.4,320,5.91,37,0.68,5413
+2026,Abril,230,Hae Torreón,4720300,Torreón,10910,99.94,4,0.04,3,0.03,10917
+2026,Abril,231,Hae Veracruz Ver.,4520300,Veracruz Ver.,17794,97.98,339,1.87,27,0.15,18160
+2026,Abril,232,Hidalgo,1321001,Actopan,2608,95.67,117,4.29,1,0.04,2726
+2026,Abril,233,Hidalgo,1321002,Apan,490,99.39,3,0.61,0,0.0,493
+2026,Abril,234,Hidalgo,1321003,Atotonilco el Grande,593,99.83,1,0.17,0,0.0,594
+2026,Abril,235,Hidalgo,1320705,Calnalí,447,100.0,0,0.0,0,0.0,447
+2026,Abril,236,Hidalgo,1320712,Chapulhuacán,2,100.0,0,0.0,0,0.0,2
+2026,Abril,237,Hidalgo,1320400,Dra. Columba Rivera Osorio Pachuca,11993,96.61,371,2.99,50,0.4,12414
+2026,Abril,238,Hidalgo,1320701,Huautla,900,91.28,32,3.25,54,5.48,986
+2026,Abril,239,Hidalgo,1320700,Huejutla de Reyes,8013,84.46,586,6.18,888,9.36,9487
+2026,Abril,240,Hidalgo,1320503,Huichapan,666,99.7,2,0.3,0,0.0,668
+2026,Abril,241,Hidalgo,1320500,Ixmiquilpan,5707,97.14,150,2.55,18,0.31,5875
+2026,Abril,242,Hidalgo,1320504,Jacala,303,99.34,0,0.0,2,0.66,305
+2026,Abril,243,Hidalgo,1321004,Metztitlán,397,100.0,0,0.0,0,0.0,397
+2026,Abril,244,Hidalgo,1321005,Mineral del Monte,631,99.06,5,0.78,1,0.16,637
+2026,Abril,245,Hidalgo,1320800,Mixquiahuala,4045,91.45,371,8.39,7,0.16,4423
+2026,Abril,246,Hidalgo,1320706,Molango,751,92.49,57,7.02,4,0.49,812
+2026,Abril,247,Hidalgo,1320506,Nopala,198,100.0,0,0.0,0,0.0,198
+2026,Abril,248,Hidalgo,1321000,Pachuca,22286,94.75,1219,5.18,16,0.07,23521
+2026,Abril,249,Hidalgo,1320702,San Felipe Orizatlán,339,98.26,3,0.87,3,0.87,345
+2026,Abril,250,Hidalgo,1321010,Servicio Geologico Mexicano Cmct Los Arcos,156,99.36,1,0.64,0,0.0,157
+2026,Abril,251,Hidalgo,1320508,Tasquillo,693,99.14,6,0.86,0,0.0,699
+2026,Abril,252,Hidalgo,1320509,Tecozautla,269,99.63,1,0.37,0,0.0,270
+2026,Abril,253,Hidalgo,1320602,Tenango de Doria,390,84.05,50,10.78,24,5.17,464
+2026,Abril,254,Hidalgo,1320801,Tepatepec,2037,96.68,70,3.32,0,0.0,2107
+2026,Abril,255,Hidalgo,1321006,Tepeapulco,507,96.57,12,2.29,6,1.14,525
+2026,Abril,256,Hidalgo,1320802,Tepeji del Río,737,99.59,1,0.14,2,0.27,740
+2026,Abril,257,Hidalgo,1320803,Tezontepec de Aldama,1035,99.23,8,0.77,0,0.0,1043
+2026,Abril,258,Hidalgo,1321007,Tizayuca,1441,91.32,135,8.56,2,0.13,1578
+2026,Abril,259,Hidalgo,1320703,Tlanchinol,248,98.02,3,1.19,2,0.79,253
+2026,Abril,260,Hidalgo,1320804,Tlaxcoapan,959,99.17,4,0.41,4,0.41,967
+2026,Abril,261,Hidalgo,1320805,Tula de Allende,1132,99.91,0,0.0,1,0.09,1133
+2026,Abril,262,Hidalgo,1320600,Tulancingo,5700,86.05,139,2.1,785,11.85,6624
+2026,Abril,263,Hidalgo,1321008,Zacualtipán,788,100.0,0,0.0,0,0.0,788
+2026,Abril,264,Hidalgo,1321009,Zapotlan de Juárez,640,100.0,0,0.0,0,0.0,640
+2026,Abril,265,Hidalgo,1320510,Zimapan,1070,94.61,57,5.04,4,0.35,1131
+2026,Abril,266,Jalisco,1420515,Acatlán de Juárez,61,100.0,0,0.0,0,0.0,61
+2026,Abril,267,Jalisco,1420401,Ahualulco de Mercado,775,94.74,38,4.65,5,0.61,818
+2026,Abril,268,Jalisco,1420402,Ameca,1411,78.39,93,5.17,296,16.44,1800
+2026,Abril,269,Jalisco,1420613,Arandas,260,100.0,0,0.0,0,0.0,260
+2026,Abril,270,Jalisco,1420601,Atequiza,934,99.05,8,0.85,1,0.11,943
+2026,Abril,271,Jalisco,1420607,Atotonilco el Alto,112,100.0,0,0.0,0,0.0,112
+2026,Abril,272,Jalisco,1420900,Autlan de Navarro,2760,97.94,53,1.88,5,0.18,2818
+2026,Abril,273,Jalisco,1420614,Ayotlán,243,99.18,1,0.41,1,0.41,245
+2026,Abril,274,Jalisco,1420901,Ayutla,122,100.0,0,0.0,0,0.0,122
+2026,Abril,275,Jalisco,1420415,Bolaños,47,100.0,0,0.0,0,0.0,47
+2026,Abril,276,Jalisco,1420914,Casimiro Castillo,210,100.0,0,0.0,0,0.0,210
+2026,Abril,277,Jalisco,1420800,Cd. Guzmán,10672,98.39,175,1.61,0,0.0,10847
+2026,Abril,278,Jalisco,1420602,Chapala,410,99.76,1,0.24,0,0.0,411
+2026,Abril,279,Jalisco,1420907,Cihuatlán,88,100.0,0,0.0,0,0.0,88
+2026,Abril,280,Jalisco,1420403,Colotlán,290,100.0,0,0.0,0,0.0,290
+2026,Abril,281,Jalisco,1420915,Cuautitlán,158,100.0,0,0.0,0,0.0,158
+2026,Abril,282,Jalisco,1420417,Cuquio,198,99.5,1,0.5,0,0.0,199
+2026,Abril,283,Jalisco,1420623,Degollado,38,100.0,0,0.0,0,0.0,38
+2026,Abril,284,Jalisco,1420400,Dr. Arturo Glez. Guadalajara 1,11694,91.11,985,7.67,156,1.22,12835
+2026,Abril,285,Jalisco,1420902,El Grullo,559,92.24,16,2.64,31,5.12,606
+2026,Abril,286,Jalisco,1420609,El Salto,397,100.0,0,0.0,0,0.0,397
+2026,Abril,287,Jalisco,1421004,El Tuito,141,97.92,3,2.08,0,0.0,144
+2026,Abril,288,Jalisco,1420701,Encarnación de Díaz,33,100.0,0,0.0,0,0.0,33
+2026,Abril,289,Jalisco,1420522,Guachinango,9,100.0,0,0.0,0,0.0,9
+2026,Abril,290,Jalisco,1421300,Guadalajara,3828,99.12,22,0.57,12,0.31,3862
+2026,Abril,291,Jalisco,1420500,Guadalajara # 2,6525,91.16,500,6.99,133,1.86,7158
+2026,Abril,292,Jalisco,1420600,Guadalajara # 3,9389,89.21,570,5.42,566,5.38,10525
+2026,Abril,293,Jalisco,1420702,Jalostotitlán,316,100.0,0,0.0,0,0.0,316
+2026,Abril,294,Jalisco,1420618,Jesus María,41,100.0,0,0.0,0,0.0,41
+2026,Abril,295,Jalisco,1420603,Jocotepec,294,100.0,0,0.0,0,0.0,294
+2026,Abril,296,Jalisco,1420604,La Barca,968,96.22,28,2.78,10,0.99,1006
+2026,Abril,297,Jalisco,1420903,La Huerta,215,87.04,10,4.05,22,8.91,247
+2026,Abril,298,Jalisco,1420700,Lagos de Moreno,2049,88.82,66,2.86,192,8.32,2307
+2026,Abril,299,Jalisco,1420405,Magdalena,123,100.0,0,0.0,0,0.0,123
+2026,Abril,300,Jalisco,1421006,Mascota,148,96.1,3,1.95,3,1.95,154
+2026,Abril,301,Jalisco,1420605,Ocotlan,590,90.77,57,8.77,3,0.46,650
+2026,Abril,302,Jalisco,1420703,Ojuelos de Jalisco,113,100.0,0,0.0,0,0.0,113
+2026,Abril,303,Jalisco,1420617,Poncitlán,98,100.0,0,0.0,0,0.0,98
+2026,Abril,304,Jalisco,1421000,Puerto Vallarta,5397,86.88,812,13.07,3,0.05,6212
+2026,Abril,305,Jalisco,1420704,San Juan de Los Lagos,288,100.0,0,0.0,0,0.0,288
+2026,Abril,306,Jalisco,1420707,San Julián,104,100.0,0,0.0,0,0.0,104
+2026,Abril,307,Jalisco,1420611,San Martín de Las Flores,518,98.67,5,0.95,2,0.38,525
+2026,Abril,308,Jalisco,1420516,San Martín Hidalgo,15,100.0,0,0.0,0,0.0,15
+2026,Abril,309,Jalisco,1420705,San Miguel el Alto,132,96.35,5,3.65,0,0.0,137
+2026,Abril,310,Jalisco,1420913,San Patricio Melaque,161,96.41,4,2.4,2,1.2,167
+2026,Abril,311,Jalisco,1420808,Sayula,903,99.56,4,0.44,0,0.0,907
+2026,Abril,312,Jalisco,1420406,Tala,191,100.0,0,0.0,0,0.0,191
+2026,Abril,313,Jalisco,1420502,Tecolotlán,313,95.43,7,2.13,8,2.44,328
+2026,Abril,314,Jalisco,1420706,Teocaltiche,200,95.24,10,4.76,0,0.0,210
+2026,Abril,315,Jalisco,1420608,Tepatitlán de Morelos,660,89.8,72,9.8,3,0.41,735
+2026,Abril,316,Jalisco,1420409,Tequila,171,100.0,0,0.0,0,0.0,171
+2026,Abril,317,Jalisco,1420612,Tizapán el Alto,353,100.0,0,0.0,0,0.0,353
+2026,Abril,318,Jalisco,1421001,Tomatlán,1019,95.5,43,4.03,5,0.47,1067
+2026,Abril,319,Jalisco,1420801,Tuxpan,1001,100.0,0,0.0,0,0.0,1001
+2026,Abril,320,Jalisco,1420510,U.h. Fovissste Miravalle,2427,99.96,1,0.04,0,0.0,2428
+2026,Abril,321,Jalisco,1420509,U.h.f. Estatuto Jurídico Tuzania,2671,93.0,106,3.69,95,3.31,2872
+2026,Abril,322,Jalisco,1420627,U.h.f. Unidad Modelo,483,93.06,25,4.82,11,2.12,519
+2026,Abril,323,Jalisco,1420904,Unión de Tula,470,97.11,11,2.27,3,0.62,484
+2026,Abril,324,Jalisco,1420404,Villa Guerrero,7,100.0,0,0.0,0,0.0,7
+2026,Abril,325,Jalisco,1420912,Villa Purificación,140,100.0,0,0.0,0,0.0,140
+2026,Abril,326,Jalisco,1420619,Yahualica de González Gallo,507,75.22,31,4.6,136,20.18,674
+2026,Abril,327,Jalisco,1420519,Zacoalco de Torres,63,100.0,0,0.0,0,0.0,63
+2026,Abril,328,Jalisco,1421900,Zapopan,19683,99.98,2,0.01,2,0.01,19687
+2026,Abril,329,Jalisco,1420606,Zapotlanejo,235,97.92,4,1.67,1,0.42,240
+2026,Abril,330,México,1521001,Amecameca de Juárez,1351,98.25,19,1.38,5,0.36,1375
+2026,Abril,331,México,1521302,Atlacomulco de Fabela,2028,95.8,65,3.07,24,1.13,2117
+2026,Abril,332,México,1521319,Capulhúac de Mirafuentes,442,98.22,7,1.56,1,0.22,450
+2026,Abril,333,México,1521002,Chalco de Díaz Covarrubias,8170,96.32,259,3.05,53,0.62,8482
+2026,Abril,334,México,1521600,Cuautitlán Izcalli,9092,99.41,50,0.55,4,0.04,9146
+2026,Abril,335,México,1520500,Ecatepec de Morelos,11216,93.39,459,3.82,335,2.79,12010
+2026,Abril,336,México,1521900,Héroes de Tecámac,2584,79.22,129,3.95,549,16.83,3262
+2026,Abril,337,México,1521303,Ixtapan de la Sal,631,98.29,10,1.56,1,0.16,642
+2026,Abril,338,México,1521304,Ixtlahuaca de Rayón,1714,97.0,42,2.38,11,0.62,1767
+2026,Abril,339,México,1521305,Jilotepec de Abasolo,897,96.87,19,2.05,10,1.08,926
+2026,Abril,340,México,1522000,Juana Belén Gutiérrez Chávez,2238,94.11,81,3.41,59,2.48,2378
+2026,Abril,341,México,1521316,Lerma de Villada (villa Carmela),1483,95.25,67,4.3,7,0.45,1557
+2026,Abril,342,México,1521300,Nueva Oxtotitlán,14563,96.17,549,3.63,31,0.2,15143
+2026,Abril,343,México,1521400,Pantitlan,15681,97.27,428,2.65,12,0.07,16121
+2026,Abril,344,México,1521308,Polotitlán de Ilustración,122,92.42,5,3.79,5,3.79,132
+2026,Abril,345,México,1521309,San Felipe del Progreso,400,99.5,1,0.25,1,0.25,402
+2026,Abril,346,México,1521318,San Jerónimo Acazulco,218,100.0,0,0.0,0,0.0,218
+2026,Abril,347,México,1520501,San Juan Teotihuacán,636,95.07,23,3.44,10,1.49,669
+2026,Abril,348,México,1521311,San Pedro Limón,94,100.0,0,0.0,0,0.0,94
+2026,Abril,349,México,1521310,Santiago Tianguistengo,1437,87.46,28,1.7,178,10.83,1643
+2026,Abril,350,México,1520700,Satélite Naucalpan,5753,98.85,66,1.13,1,0.02,5820
+2026,Abril,351,México,1521312,Tejupilco de Hidalgo,1798,97.24,40,2.16,11,0.59,1849
+2026,Abril,352,México,1521306,Tenancingo de Degollado,1248,79.34,60,3.81,265,16.85,1573
+2026,Abril,353,México,1520503,Tepexpan,1339,99.55,4,0.3,2,0.15,1345
+2026,Abril,354,México,1521313,Texcaltitlán,497,98.61,7,1.39,0,0.0,504
+2026,Abril,355,México,1521000,Texcoco de Mora,12290,96.84,395,3.11,6,0.05,12691
+2026,Abril,356,México,1520800,Tlalnepantla,9376,93.64,596,5.95,41,0.41,10013
+2026,Abril,357,México,1520400,Toluca,10442,99.99,0,0.0,1,0.01,10443
+2026,Abril,358,México,1520600,Valle de Aragón,14205,89.15,425,2.67,1303,8.18,15933
+2026,Abril,359,México,1521314,Valle de Bravo,416,100.0,0,0.0,0,0.0,416
+2026,Abril,360,México,1521317,Villa Cuauhtémoc,1937,99.9,2,0.1,0,0.0,1939
+2026,Abril,361,México,1521100,Xalostoc,13284,96.98,407,2.97,7,0.05,13698
+2026,Abril,362,México,1521320,Zinacantepec S.a.g.a.r.p.a.,95,100.0,0,0.0,0,0.0,95
+2026,Abril,363,México,1520502,Zumpango de Ocampo,1064,98.25,13,1.2,6,0.55,1083
+2026,Abril,364,Michoacán,1620600,Apatzingán de la Constitución,8053,99.99,0,0.0,1,0.01,8054
+2026,Abril,365,Michoacán,1621007,Ario de Rosales,687,94.37,12,1.65,29,3.98,728
+2026,Abril,366,Michoacán,1621201,Arteaga,655,72.3,44,4.86,207,22.85,906
+2026,Abril,367,Michoacán,1620809,Cd. Hidalgo,3394,93.42,203,5.59,36,0.99,3633
+2026,Abril,368,Michoacán,1621204,El Ranchito,314,100.0,0,0.0,0,0.0,314
+2026,Abril,369,Michoacán,1620810,Huetamo de Nuñez,2605,93.44,72,2.58,111,3.98,2788
+2026,Abril,370,Michoacán,1621101,Jiquilpan de Juárez,1525,94.9,38,2.36,44,2.74,1607
+2026,Abril,371,Michoacán,1620607,La Huacana,484,100.0,0,0.0,0,0.0,484
+2026,Abril,372,Michoacán,1620700,La Piedad de Cabadas,5820,95.18,283,4.63,12,0.2,6115
+2026,Abril,373,Michoacán,1620904,Los Reyes de Salgado,957,94.38,51,5.03,6,0.59,1014
+2026,Abril,374,Michoacán,1621402,Maravatío de Ocampo,1558,96.23,55,3.4,6,0.37,1619
+2026,Abril,375,Michoacán,1621400,Morelia,24514,95.8,1063,4.15,12,0.05,25589
+2026,Abril,376,Michoacán,1620604,Nueva Italia de Ruiz,1979,99.3,14,0.7,0,0.0,1993
+2026,Abril,377,Michoacán,1620508,Paracho de Verduzco,405,81.16,54,10.82,40,8.02,499
+2026,Abril,378,Michoacán,1621000,Pátzcuaro,6768,94.07,380,5.28,47,0.65,7195
+2026,Abril,379,Michoacán,1621403,Puruándiro,493,99.2,3,0.6,1,0.2,497
+2026,Abril,380,Michoacán,1621200,R. Flores Magón Lázaro Cárdenas,5646,98.5,56,0.98,30,0.52,5732
+2026,Abril,381,Michoacán,1621100,Sahuayo,5225,98.09,96,1.8,6,0.11,5327
+2026,Abril,382,Michoacán,1621006,Tacámbaro de Codallos,1449,86.4,42,2.5,186,11.09,1677
+2026,Abril,383,Michoacán,1620500,Uruapan del Progreso,10139,81.29,807,6.47,1526,12.24,12472
+2026,Abril,384,Michoacán,1621300,Zacapu,4032,83.81,231,4.8,548,11.39,4811
+2026,Abril,385,Michoacán,1620900,Zamora,8994,97.26,248,2.68,5,0.05,9247
+2026,Abril,386,Michoacán,1620800,Zitácuaro,8258,96.78,225,2.64,50,0.59,8533
+2026,Abril,387,Morelos,1720801,Amacuzac,598,97.71,13,2.12,1,0.16,612
+2026,Abril,388,Morelos,1720511,Atlatlahucán,723,100.0,0,0.0,0,0.0,723
+2026,Abril,389,Morelos,1720509,Axochiapan,719,99.58,3,0.42,0,0.0,722
+2026,Abril,390,Morelos,1720504,Cd. Ayala,1973,92.85,119,5.6,33,1.55,2125
+2026,Abril,391,Morelos,1720600,Cuernavaca,1,33.33,0,0.0,2,66.67,3
+2026,Abril,392,Morelos,1720900,Dr Carlos Calero Elorduy,21101,98.97,192,0.9,27,0.13,21320
+2026,Abril,393,Morelos,1720500,Dr. Rafael Barba Ocampo Cuautla,18066,99.97,2,0.01,4,0.02,18072
+2026,Abril,394,Morelos,1720602,Emiliano Zapata,1285,98.02,25,1.91,1,0.08,1311
+2026,Abril,395,Morelos,1720603,Jiutepec,3092,92.88,229,6.88,8,0.24,3329
+2026,Abril,396,Morelos,1720800,Jojutla de Juárez,6385,97.51,147,2.24,16,0.24,6548
+2026,Abril,397,Morelos,1720501,Jonacatepec,823,98.44,0,0.0,13,1.56,836
+2026,Abril,398,Morelos,1720512,Ocuituco,627,99.84,0,0.0,1,0.16,628
+2026,Abril,399,Morelos,1720606,Puente de Ixtla,1085,97.22,26,2.33,5,0.45,1116
+2026,Abril,400,Morelos,1720607,S.e.p.,196,98.99,2,1.01,0,0.0,198
+2026,Abril,401,Morelos,1720608,Temixco,1181,68.03,77,4.44,478,27.53,1736
+2026,Abril,402,Morelos,1720502,Tepalcingo,760,99.48,2,0.26,2,0.26,764
+2026,Abril,403,Morelos,1720609,Tepoztlán,1194,99.92,1,0.08,0,0.0,1195
+2026,Abril,404,Morelos,1720610,Tetecala,776,83.08,86,9.21,72,7.71,934
+2026,Abril,405,Morelos,1720508,Tetela del Volcán,386,100.0,0,0.0,0,0.0,386
+2026,Abril,406,Morelos,1720803,Tlaltizapan,977,99.39,6,0.61,0,0.0,983
+2026,Abril,407,Morelos,1720802,Tlaquiltenango,665,93.53,34,4.78,12,1.69,711
+2026,Abril,408,Morelos,1720503,Tlayacapan,490,99.8,1,0.2,0,0.0,491
+2026,Abril,409,Morelos,1720613,Tres Marías,828,88.37,80,8.54,29,3.09,937
+2026,Abril,410,Morelos,1720614,Xochitepec,1887,83.83,308,13.68,56,2.49,2251
+2026,Abril,411,Morelos,1720804,Xoxocotla,780,100.0,0,0.0,0,0.0,780
+2026,Abril,412,Morelos,1720505,Yautepec,2130,91.3,111,4.76,92,3.94,2333
+2026,Abril,413,Morelos,1720506,Yecapixtla,702,100.0,0,0.0,0,0.0,702
+2026,Abril,414,Morelos,1720805,Zacatepec,1643,96.25,62,3.63,2,0.12,1707
+2026,Abril,415,Morelos,1720507,Zacualpan de Amilpas,828,100.0,0,0.0,0,0.0,828
+2026,Abril,416,Nayarit,1820500,Acaponeta,4701,91.6,418,8.14,13,0.25,5132
+2026,Abril,417,Nayarit,1820601,Ahuacatlán,499,99.4,1,0.2,2,0.4,502
+2026,Abril,418,Nayarit,1820602,Amatlán de Cañas,103,100.0,0,0.0,0,0.0,103
+2026,Abril,419,Nayarit,1820603,Compostela,1214,96.89,21,1.68,18,1.44,1253
+2026,Abril,420,Nayarit,1820600,Dr. Joaquín Cánovas Puchades Tepic,14008,95.5,644,4.39,16,0.11,14668
+2026,Abril,421,Nayarit,1820604,Ixtlan del Río,693,92.15,57,7.58,2,0.27,752
+2026,Abril,422,Nayarit,1820607,Jala,224,100.0,0,0.0,0,0.0,224
+2026,Abril,423,Nayarit,1820606,Las Varas,259,100.0,0,0.0,0,0.0,259
+2026,Abril,424,Nayarit,1820609,Peñita de Jaltemba,293,100.0,0,0.0,0,0.0,293
+2026,Abril,425,Nayarit,1820503,Rosamorada,412,93.64,17,3.86,11,2.5,440
+2026,Abril,426,Nayarit,1820504,Ruíz,284,100.0,0,0.0,0,0.0,284
+2026,Abril,427,Nayarit,1820608,San Blas,177,100.0,0,0.0,0,0.0,177
+2026,Abril,428,Nayarit,1820501,San Felipe Aztatán,1015,97.41,26,2.5,1,0.1,1042
+2026,Abril,429,Nayarit,1820610,San Juan de Abajo,351,95.64,8,2.18,8,2.18,367
+2026,Abril,430,Nayarit,1820616,San Pedro Lagunillas,85,100.0,0,0.0,0,0.0,85
+2026,Abril,431,Nayarit,1820611,Santa María del Oro,108,100.0,0,0.0,0,0.0,108
+2026,Abril,432,Nayarit,1820612,Santiago Ixcuintla,427,97.94,4,0.92,5,1.15,436
+2026,Abril,433,Nayarit,1820505,Tecuala,1282,96.61,23,1.73,22,1.66,1327
+2026,Abril,434,Nayarit,1820400,Tepic,16681,97.53,418,2.44,4,0.02,17103
+2026,Abril,435,Nayarit,1820506,Tuxpan,1183,94.34,40,3.19,31,2.47,1254
+2026,Abril,436,Nayarit,1820613,Villa Hidalgo,451,98.69,3,0.66,3,0.66,457
+2026,Abril,437,Nuevo León,1920401,Aramberri,530,100.0,0,0.0,0,0.0,530
+2026,Abril,438,Nuevo León,1920404,Cadereyta de Jiménez,1156,100.0,0,0.0,0,0.0,1156
+2026,Abril,439,Nuevo León,1920405,Cd. Anáhuac,303,98.06,6,1.94,0,0.0,309
+2026,Abril,440,Nuevo León,1920400,Constitución,14689,84.9,1051,6.07,1562,9.03,17302
+2026,Abril,441,Nuevo León,1920407,Dr. Arroyo,1121,99.64,4,0.36,0,0.0,1125
+2026,Abril,442,Nuevo León,1920427,El Potosí,182,90.55,8,3.98,11,5.47,201
+2026,Abril,443,Nuevo León,1920800,Escobedo,8484,93.82,530,5.86,29,0.32,9043
+2026,Abril,444,Nuevo León,1920408,Galeana,2078,96.34,74,3.43,5,0.23,2157
+2026,Abril,445,Nuevo León,1920410,Gral. Terán,194,97.0,6,3.0,0,0.0,200
+2026,Abril,446,Nuevo León,1920600,Guadalupe Col. de Maestros,8402,84.6,684,6.89,846,8.52,9932
+2026,Abril,447,Nuevo León,1920425,Hualahuises,79,100.0,0,0.0,0,0.0,79
+2026,Abril,448,Nuevo León,1920412,Iturbide,131,97.76,3,2.24,0,0.0,134
+2026,Abril,449,Nuevo León,1920500,Linares,2509,98.01,49,1.91,2,0.08,2560
+2026,Abril,450,Nuevo León,1920416,Montemorelos,1617,91.56,57,3.23,92,5.21,1766
+2026,Abril,451,Nuevo León,1920419,Sabinas Hidalgo,1699,88.54,149,7.76,71,3.7,1919
+2026,Abril,452,Nuevo León,1920431,San José de Raíces,178,98.89,2,1.11,0,0.0,180
+2026,Abril,453,Nuevo León,1920403,U.h.f. Col. Burócratas Federales,1887,99.53,9,0.47,0,0.0,1896
+2026,Abril,454,Nuevo León,1920423,Villa de Santiago,419,99.76,1,0.24,0,0.0,420
+2026,Abril,455,Nuevo León,1920429,Villa Dorada,3434,87.87,410,10.49,64,1.64,3908
+2026,Abril,456,Oaxaca,2020601,Acatlan de Pérez Figueroa,491,99.19,4,0.81,0,0.0,495
+2026,Abril,457,Oaxaca,2020914,Asuncion Nochixtlán,479,95.8,6,1.2,15,3.0,500
+2026,Abril,458,Oaxaca,2020901,Ayutla Mixe,147,97.35,3,1.99,1,0.66,151
+2026,Abril,459,Oaxaca,2020401,Cd. Ixtepec,1660,88.16,63,3.35,160,8.5,1883
+2026,Abril,460,Oaxaca,2020406,El Espinal,893,99.0,7,0.78,2,0.22,902
+2026,Abril,461,Oaxaca,2020904,Guelatao de Juárez,610,98.39,7,1.13,3,0.48,620
+2026,Abril,462,Oaxaca,2020700,Huajuapan de León,7162,96.29,141,1.9,135,1.82,7438
+2026,Abril,463,Oaxaca,2020905,Huautla de Jiménez,475,100.0,0,0.0,0,0.0,475
+2026,Abril,464,Oaxaca,2020402,Juchitán de Zaragoza,2925,95.78,61,2.0,68,2.23,3054
+2026,Abril,465,Oaxaca,2020602,Loma Bonita,629,94.87,4,0.6,30,4.52,663
+2026,Abril,466,Oaxaca,2020501,Matías Romero,837,84.97,119,12.08,29,2.94,985
+2026,Abril,467,Oaxaca,2020906,Miahuatlán de Porfirio Díaz,480,99.59,2,0.41,0,0.0,482
+2026,Abril,468,Oaxaca,2020900,Oaxaca,13686,87.13,1006,6.4,1015,6.46,15707
+2026,Abril,469,Oaxaca,2020907,Ocotlán de Morelos,70,100.0,0,0.0,0,0.0,70
+2026,Abril,470,Oaxaca,2021000,Pinotepa Nacional,2382,97.58,48,1.97,11,0.45,2441
+2026,Abril,471,Oaxaca,2020802,Pochutla,458,92.9,12,2.43,23,4.67,493
+2026,Abril,472,Oaxaca,2020800,Puerto Escondido,2497,96.08,60,2.31,42,1.62,2599
+2026,Abril,473,Oaxaca,2020708,Putla Villa de Guerrero,731,89.15,18,2.2,71,8.66,820
+2026,Abril,474,Oaxaca,2020803,Río Grande,507,92.86,33,6.04,6,1.1,546
+2026,Abril,475,Oaxaca,2020400,Salina Cruz,3043,88.61,132,3.84,259,7.54,3434
+2026,Abril,476,Oaxaca,2020504,San Francisco del Mar,290,98.31,4,1.36,1,0.34,295
+2026,Abril,477,Oaxaca,2020503,San Francisco Ixhuatán,461,97.67,8,1.69,3,0.64,472
+2026,Abril,478,Oaxaca,2020604,San Lucas Ojitlán,347,98.02,4,1.13,3,0.85,354
+2026,Abril,479,Oaxaca,2020908,San Pablo Huixtepec,540,92.31,22,3.76,23,3.93,585
+2026,Abril,480,Oaxaca,2020507,San Pedro Comitancillo,248,98.8,2,0.8,1,0.4,251
+2026,Abril,481,Oaxaca,2020502,San Pedro Tapanatepec,457,98.28,7,1.51,1,0.22,465
+2026,Abril,482,Oaxaca,2020804,Santa Rosa de Lima,206,93.21,7,3.17,8,3.62,221
+2026,Abril,483,Oaxaca,2020404,Santiago Laollaga,311,99.04,3,0.96,0,0.0,314
+2026,Abril,484,Oaxaca,2020506,Santo Domingo Zanatepec,200,99.01,1,0.5,1,0.5,202
+2026,Abril,485,Oaxaca,2020705,Silacayoapam,136,98.55,2,1.45,0,0.0,138
+2026,Abril,486,Oaxaca,2020706,Tamazulapam,909,96.39,22,2.33,12,1.27,943
+2026,Abril,487,Oaxaca,2020500,Tehuantepec,5149,97.76,85,1.61,33,0.63,5267
+2026,Abril,488,Oaxaca,2020911,Telixtlahuaca,619,83.54,2,0.27,120,16.19,741
+2026,Abril,489,Oaxaca,2020605,Temascal,889,99.66,1,0.11,2,0.22,892
+2026,Abril,490,Oaxaca,2020910,Teotitlán de Flores Magón,567,97.93,10,1.73,2,0.35,579
+2026,Abril,491,Oaxaca,2020912,Tlacolula de Matamoros,406,99.51,2,0.49,0,0.0,408
+2026,Abril,492,Oaxaca,2021100,Tlaxiaco,1275,88.11,49,3.39,123,8.5,1447
+2026,Abril,493,Oaxaca,2020600,Tuxtepec,4317,97.38,70,1.58,46,1.04,4433
+2026,Abril,494,Oaxaca,2020403,Unión Hidalgo,1205,96.02,49,3.9,1,0.08,1255
+2026,Abril,495,Oaxaca,2020606,Valle Nacional,313,90.99,28,8.14,3,0.87,344
+2026,Abril,496,Puebla,2120500,Acatlán de Osorio,2463,97.27,51,2.01,18,0.71,2532
+2026,Abril,497,Puebla,2121411,Acatzingo de Hidalgo,470,100.0,0,0.0,0,0.0,470
+2026,Abril,498,Puebla,2120600,Atlixco,1692,99.76,4,0.24,0,0.0,1696
+2026,Abril,499,Puebla,2120801,Cd. Serdán,439,100.0,0,0.0,0,0.0,439
+2026,Abril,500,Puebla,2120602,Chiautla de Tapia,417,98.82,5,1.18,0,0.0,422
+2026,Abril,501,Puebla,2120703,Chignahuapán,703,93.11,8,1.06,44,5.83,755
+2026,Abril,502,Puebla,2121412,Cholula,1253,100.0,0,0.0,0,0.0,1253
+2026,Abril,503,Puebla,2121413,Col. Magisterial Federal México 68,275,100.0,0,0.0,0,0.0,275
+2026,Abril,504,Puebla,2121416,Col. Reforma Sur,449,100.0,0,0.0,0,0.0,449
+2026,Abril,505,Puebla,2121001,Cuetzalán del Progreso,532,99.81,1,0.19,0,0.0,533
+2026,Abril,506,Puebla,2120802,Esperanza,409,100.0,0,0.0,0,0.0,409
+2026,Abril,507,Puebla,2120601,Estación Atencingo,224,99.56,0,0.0,1,0.44,225
+2026,Abril,508,Puebla,2120805,Guadalupe Victoria,95,95.0,4,4.0,1,1.0,100
+2026,Abril,509,Puebla,2120700,Huauchinango,4634,95.13,162,3.33,75,1.54,4871
+2026,Abril,510,Puebla,2121011,Huehuetla,22,100.0,0,0.0,0,0.0,22
+2026,Abril,511,Puebla,2120901,Huejotzingo,749,100.0,0,0.0,0,0.0,749
+2026,Abril,512,Puebla,2120603,Izúcar de Matamoros,1315,97.7,29,2.15,2,0.15,1346
+2026,Abril,513,Puebla,2121405,Libres,357,100.0,0,0.0,0,0.0,357
+2026,Abril,514,Puebla,2120701,Pahuatlán del Valle,243,100.0,0,0.0,0,0.0,243
+2026,Abril,515,Puebla,2121400,Puebla Pue.,19128,99.75,46,0.24,2,0.01,19176
+2026,Abril,516,Puebla,2121406,San Juan Ixcaquixtla,532,98.7,7,1.3,0,0.0,539
+2026,Abril,517,Puebla,2120900,San Martín Texmelucan,2457,91.14,87,3.23,152,5.64,2696
+2026,Abril,518,Puebla,2121407,Tecamachalco,412,95.59,4,0.93,15,3.48,431
+2026,Abril,519,Puebla,2120800,Tehuacán,6804,91.34,283,3.8,362,4.86,7449
+2026,Abril,520,Puebla,2121408,Tepeaca,857,100.0,0,0.0,0,0.0,857
+2026,Abril,521,Puebla,2120704,Tetela de Ocampo,230,100.0,0,0.0,0,0.0,230
+2026,Abril,522,Puebla,2121000,Teziutlán,6341,92.62,396,5.78,109,1.59,6846
+2026,Abril,523,Puebla,2121004,Tlatlauquitepec,1311,97.91,24,1.79,4,0.3,1339
+2026,Abril,524,Puebla,2121414,U.h. Fovissste San Roque,665,99.4,1,0.15,3,0.45,669
+2026,Abril,525,Puebla,2121417,U.h. Fovissste Villa Verde,437,100.0,0,0.0,0,0.0,437
+2026,Abril,526,Puebla,2121404,Villa Rafael Lara Grajales,132,97.78,3,2.22,0,0.0,135
+2026,Abril,527,Puebla,2120702,Xicotepec de Juárez,964,85.46,53,4.7,111,9.84,1128
+2026,Abril,528,Puebla,2121006,Zacapoaxtla,967,93.97,61,5.93,1,0.1,1029
+2026,Abril,529,Puebla,2120705,Zacatlán,967,98.47,15,1.53,0,0.0,982
+2026,Abril,530,Puebla,2121007,Zaragoza,749,86.19,22,2.53,98,11.28,869
+2026,Abril,531,Queretaro,2220503,Amealco,754,98.95,5,0.66,3,0.39,762
+2026,Abril,532,Queretaro,2220519,Azteca Iii,3127,96.81,44,1.36,59,1.83,3230
+2026,Abril,533,Queretaro,2220505,Cadereyta de Montes,661,100.0,0,0.0,0,0.0,661
+2026,Abril,534,Queretaro,2220518,Col. Satélite,2643,88.42,170,5.69,176,5.89,2989
+2026,Abril,535,Queretaro,2220507,Ezequiel Montes,469,100.0,0,0.0,0,0.0,469
+2026,Abril,536,Queretaro,2220508,Jalpan de Serra,1213,92.17,43,3.27,60,4.56,1316
+2026,Abril,537,Queretaro,2220516,Pedro Escobedo,796,99.87,0,0.0,1,0.13,797
+2026,Abril,538,Queretaro,2220500,Querétaro,14771,92.05,1263,7.87,12,0.07,16046
+2026,Abril,539,Queretaro,2220600,Querétaro,15145,99.97,3,0.02,1,0.01,15149
+2026,Abril,540,Queretaro,2220515,San Juan del Río,6131,95.29,215,3.34,88,1.37,6434
+2026,Abril,541,Queretaro,2220513,Tequisquiapan,985,90.45,64,5.88,40,3.67,1089
+2026,Abril,542,Queretaro,2220514,Tolimán,263,99.62,1,0.38,0,0.0,264
+2026,Abril,543,Queretaro,2220506,Villa Colón,394,100.0,0,0.0,0,0.0,394
+2026,Abril,544,Quintana Roo,2320403,Bakalar,697,90.52,72,9.35,1,0.13,770
+2026,Abril,545,Quintana Roo,2320500,Cd. Cancún,7031,90.75,652,8.42,65,0.84,7748
+2026,Abril,546,Quintana Roo,2320400,Chetumal,3067,95.55,138,4.3,5,0.16,3210
+2026,Abril,547,Quintana Roo,2320700,Clidda,11266,93.52,501,4.16,280,2.32,12047
+2026,Abril,548,Quintana Roo,2320600,Cozumel,2436,87.37,194,6.96,158,5.67,2788
+2026,Abril,549,Quintana Roo,2320401,Felipe Carrillo Puerto,1249,97.43,8,0.62,25,1.95,1282
+2026,Abril,550,Quintana Roo,2320502,Isla Mujeres,299,96.45,7,2.26,4,1.29,310
+2026,Abril,551,Quintana Roo,2320402,José Ma. Morelos,559,94.59,32,5.41,0,0.0,591
+2026,Abril,552,Quintana Roo,2320501,Kantunilkin,382,100.0,0,0.0,0,0.0,382
+2026,Abril,553,Quintana Roo,2320505,Playa del Carmen,1189,79.75,219,14.69,83,5.57,1491
+2026,Abril,554,San Luis Potosi,2420801,Axtla de Terrazas,759,88.05,40,4.64,63,7.31,862
+2026,Abril,555,San Luis Potosi,2420901,Cárdenas,1103,99.82,2,0.18,0,0.0,1105
+2026,Abril,556,San Luis Potosi,2420604,Cd. Charcas,649,97.89,10,1.51,4,0.6,663
+2026,Abril,557,San Luis Potosi,2420902,Cd. del Maíz,679,99.27,3,0.44,2,0.29,684
+2026,Abril,558,San Luis Potosi,2420500,Cd. Valles,9684,95.63,314,3.1,128,1.26,10126
+2026,Abril,559,San Luis Potosi,2420603,Cerritos,628,99.68,2,0.32,0,0.0,630
+2026,Abril,560,San Luis Potosi,2420601,Col. Burócratas,5433,99.67,16,0.29,2,0.04,5451
+2026,Abril,561,San Luis Potosi,2420600,Dr. Pedro Bárcena Hiriart S.l.p.,23195,87.35,1038,3.91,2322,8.74,26555
+2026,Abril,562,San Luis Potosi,2420502,Ébano,948,98.34,10,1.04,6,0.62,964
+2026,Abril,563,San Luis Potosi,2420700,Matehuala,7343,98.34,118,1.58,6,0.08,7467
+2026,Abril,564,San Luis Potosi,2420900,Ríoverde,7646,96.13,271,3.41,37,0.47,7954
+2026,Abril,565,San Luis Potosi,2420605,Salinas de Hidalgo,652,95.74,25,3.67,4,0.59,681
+2026,Abril,566,San Luis Potosi,2420400,San Luis Potosí S.l.p.,8497,99.59,35,0.41,0,0.0,8532
+2026,Abril,567,San Luis Potosi,2420609,Soledad de Graciano Sánchez,2949,95.34,74,2.39,70,2.26,3093
+2026,Abril,568,San Luis Potosi,2420800,Tamazunchale,4356,88.27,284,5.75,295,5.98,4935
+2026,Abril,569,San Luis Potosi,2420510,Tancanhuitz de Santos,916,100.0,0,0.0,0,0.0,916
+2026,Abril,570,San Luis Potosi,2420504,Tanquian de Escobedo,787,99.24,6,0.76,0,0.0,793
+2026,Abril,571,San Luis Potosi,2420607,Villa Hidalgo,140,97.9,1,0.7,2,1.4,143
+2026,Abril,572,San Luis Potosi,2420505,Xilitla,492,98.8,5,1.0,1,0.2,498
+2026,Abril,573,Sinaloa,2520501,Ahome,1031,99.81,1,0.1,1,0.1,1033
+2026,Abril,574,Sinaloa,2520601,Angostura,926,95.66,34,3.51,8,0.83,968
+2026,Abril,575,Sinaloa,2520602,Badiraguato,255,99.61,1,0.39,0,0.0,256
+2026,Abril,576,Sinaloa,2520504,Choix,582,99.49,3,0.51,0,0.0,585
+2026,Abril,577,Sinaloa,2520615,Col. S.t.a.s.e.,3188,97.08,90,2.74,6,0.18,3284
+2026,Abril,578,Sinaloa,2520401,Concordia,1014,98.35,16,1.55,1,0.1,1031
+2026,Abril,579,Sinaloa,2520603,Cosalá,542,98.37,2,0.36,7,1.27,551
+2026,Abril,580,Sinaloa,2520614,Costa Rica,972,98.98,7,0.71,3,0.31,982
+2026,Abril,581,Sinaloa,2520600,Culiacán,16650,94.48,771,4.37,202,1.15,17623
+2026,Abril,582,Sinaloa,2520505,El Carrizo,1059,99.53,5,0.47,0,0.0,1064
+2026,Abril,583,Sinaloa,2520604,El Dorado,878,100.0,0,0.0,0,0.0,878
+2026,Abril,584,Sinaloa,2520506,El Fuerte,2865,96.89,83,2.81,9,0.3,2957
+2026,Abril,585,Sinaloa,2520403,El Rosario,3553,80.62,114,2.59,740,16.79,4407
+2026,Abril,586,Sinaloa,2520404,Escuinapa,4053,95.34,116,2.73,82,1.93,4251
+2026,Abril,587,Sinaloa,2520503,Estación Bamoa,562,97.23,12,2.08,4,0.69,578
+2026,Abril,588,Sinaloa,2520606,Estación la Cruz,2551,95.9,75,2.82,34,1.28,2660
+2026,Abril,589,Sinaloa,2520507,Estación Naranjo,1227,98.48,19,1.52,0,0.0,1246
+2026,Abril,590,Sinaloa,2520613,Gato de Lara,308,100.0,0,0.0,0,0.0,308
+2026,Abril,591,Sinaloa,2520510,Gral. Juan José Rios,1545,84.38,40,2.18,246,13.44,1831
+2026,Abril,592,Sinaloa,2520605,Guamúchil,3296,92.4,115,3.22,156,4.37,3567
+2026,Abril,593,Sinaloa,2520508,Guasave,5962,95.53,241,3.86,38,0.61,6241
+2026,Abril,594,Sinaloa,2520509,Higuera de Zaragoza,1318,99.92,1,0.08,0,0.0,1319
+2026,Abril,595,Sinaloa,2520407,La Esperanza,3302,77.57,160,3.76,795,18.68,4257
+2026,Abril,596,Sinaloa,2520500,Los Mochis,15270,84.1,434,2.39,2454,13.51,18158
+2026,Abril,597,Sinaloa,2520400,Mazatlán,14801,82.14,1020,5.66,2198,12.2,18019
+2026,Abril,598,Sinaloa,2520607,Mocorito,1119,98.42,11,0.97,7,0.62,1137
+2026,Abril,599,Sinaloa,2520608,Navolato,1612,96.58,50,3.0,7,0.42,1669
+2026,Abril,600,Sinaloa,2520514,Ocoroni,483,98.37,8,1.63,0,0.0,491
+2026,Abril,601,Sinaloa,2520609,Pericos,630,100.0,0,0.0,0,0.0,630
+2026,Abril,602,Sinaloa,2520610,Quila,594,93.1,14,2.19,30,4.7,638
+2026,Abril,603,Sinaloa,2520512,San Blas,729,100.0,0,0.0,0,0.0,729
+2026,Abril,604,Sinaloa,2520405,San Ignacio,870,96.77,19,2.11,10,1.11,899
+2026,Abril,605,Sinaloa,2520513,Sinaloa de Leyva,2047,90.66,171,7.57,40,1.77,2258
+2026,Abril,606,Sinaloa,2520612,U.h. Fovissste Catra (casa del Trabajador),7003,86.88,738,9.16,320,3.97,8061
+2026,Abril,607,Sonora,2621201,Aconchi (baviacora),249,100.0,0,0.0,0,0.0,249
+2026,Abril,608,Sonora,2621506,Agua Prieta,1815,97.16,48,2.57,5,0.27,1868
+2026,Abril,609,Sonora,2620601,Alamos,308,100.0,0,0.0,0,0.0,308
+2026,Abril,610,Sonora,2620602,Bacobampo,905,94.17,45,4.68,11,1.14,961
+2026,Abril,611,Sonora,2621501,Caborca,1351,86.0,65,4.14,155,9.87,1571
+2026,Abril,612,Sonora,2621509,Cananea,1218,98.46,12,0.97,7,0.57,1237
+2026,Abril,613,Sonora,2621202,Carbo,118,100.0,0,0.0,0,0.0,118
+2026,Abril,614,Sonora,2621502,Cd. Magdalena de Kino,609,100.0,0,0.0,0,0.0,609
+2026,Abril,615,Sonora,2620500,Cd. Obregón,11247,93.22,754,6.25,64,0.53,12065
+2026,Abril,616,Sonora,2621203,Cumpas,48,100.0,0,0.0,0,0.0,48
+2026,Abril,617,Sonora,2620400,Dr. Fernando Ocaranza Hermosillo,7352,96.66,245,3.22,9,0.12,7606
+2026,Abril,618,Sonora,2620801,Empalme,1680,82.31,189,9.26,172,8.43,2041
+2026,Abril,619,Sonora,2620501,Estación Esperanza,648,93.24,11,1.58,36,5.18,695
+2026,Abril,620,Sonora,2620502,Estación Vicam,497,97.45,8,1.57,5,0.98,510
+2026,Abril,621,Sonora,2620604,Etchojoa,645,99.23,5,0.77,0,0.0,650
+2026,Abril,622,Sonora,2620800,Guaymas,5440,90.89,544,9.09,1,0.02,5985
+2026,Abril,623,Sonora,2621200,Hermosillo,13907,96.5,488,3.39,17,0.12,14412
+2026,Abril,624,Sonora,2620603,Huatabampo,1307,99.47,7,0.53,0,0.0,1314
+2026,Abril,625,Sonora,2621211,Huépac,108,100.0,0,0.0,0,0.0,108
+2026,Abril,626,Sonora,2621504,Imuris,278,99.29,1,0.36,1,0.36,280
+2026,Abril,627,Sonora,2621210,Mazatán,192,100.0,0,0.0,0,0.0,192
+2026,Abril,628,Sonora,2621204,Moctezuma,401,98.77,5,1.23,0,0.0,406
+2026,Abril,629,Sonora,2620600,Navojoa,10444,91.25,992,8.67,9,0.08,11445
+2026,Abril,630,Sonora,2621500,Nogales,4633,92.2,281,5.59,111,2.21,5025
+2026,Abril,631,Sonora,2621207,Poblado Miguel Alemán,128,100.0,0,0.0,0,0.0,128
+2026,Abril,632,Sonora,2621101,Puerto Peñasco,1665,97.2,45,2.63,3,0.18,1713
+2026,Abril,633,Sonora,2621206,Sahuaripa,332,97.94,1,0.29,6,1.77,339
+2026,Abril,634,Sonora,2621100,San Luís Río Colorado,5598,97.76,126,2.2,2,0.03,5726
+2026,Abril,635,Sonora,2621503,Santa Ana,309,100.0,0,0.0,0,0.0,309
+2026,Abril,636,Sonora,2621102,Sonoyta,341,98.27,5,1.44,1,0.29,347
+2026,Abril,637,Sonora,2621208,U.h. Fovissste 1 Hermosillo,1541,96.43,52,3.25,5,0.31,1598
+2026,Abril,638,Sonora,2621205,Ures,415,99.52,0,0.0,2,0.48,417
+2026,Abril,639,Sonora,2620503,Villa Juárez,413,92.19,32,7.14,3,0.67,448
+2026,Abril,640,Tabasco,2720601,Balancán de Domínguez,846,94.53,35,3.91,14,1.56,895
+2026,Abril,641,Tabasco,2720500,Cárdenas,4083,79.37,411,7.99,650,12.64,5144
+2026,Abril,642,Tabasco,2720600,Casablanca Villahermosa,15143,87.62,398,2.3,1742,10.08,17283
+2026,Abril,643,Tabasco,2720602,Comalcalco,2017,90.49,81,3.63,131,5.88,2229
+2026,Abril,644,Tabasco,2720603,Cunduacán,984,100.0,0,0.0,0,0.0,984
+2026,Abril,645,Tabasco,2720618,El Triunfo,310,100.0,0,0.0,0,0.0,310
+2026,Abril,646,Tabasco,2720604,Emiliano Zapata,761,100.0,0,0.0,0,0.0,761
+2026,Abril,647,Tabasco,2720605,Frontera Centla,1760,94.83,68,3.66,28,1.51,1856
+2026,Abril,648,Tabasco,2720606,Huimanguillo,1293,95.14,65,4.78,1,0.07,1359
+2026,Abril,649,Tabasco,2720607,Jalpa de Méndez,2395,92.79,182,7.05,4,0.15,2581
+2026,Abril,650,Tabasco,2720608,Macuspana,1777,95.8,56,3.02,22,1.19,1855
+2026,Abril,651,Tabasco,2720613,Nacajuca,1629,100.0,0,0.0,0,0.0,1629
+2026,Abril,652,Tabasco,2720609,Paraíso,1309,98.2,24,1.8,0,0.0,1333
+2026,Abril,653,Tabasco,2720615,Tacotalpa,732,99.86,0,0.0,1,0.14,733
+2026,Abril,654,Tabasco,2720610,Teapa,1057,95.4,25,2.26,26,2.35,1108
+2026,Abril,655,Tabasco,2720611,Tenosique de Pino Suárez,498,97.46,13,2.54,0,0.0,511
+2026,Abril,656,Tabasco,2720612,Villa Benito Juárez (cárdenas),431,99.54,2,0.46,0,0.0,433
+2026,Abril,657,Tabasco,2720400,Villahermosa,8948,91.36,464,4.74,382,3.9,9794
+2026,Abril,658,Tamaulipas,2820401,Abasolo,462,100.0,0,0.0,0,0.0,462
+2026,Abril,659,Tamaulipas,2820800,Agosto 12 Nuevo Laredo,7854,94.77,396,4.78,37,0.45,8287
+2026,Abril,660,Tamaulipas,2821103,Altamira,1198,95.0,39,3.09,24,1.9,1261
+2026,Abril,661,Tamaulipas,2820601,Cd. Camargo,311,98.42,5,1.58,0,0.0,316
+2026,Abril,662,Tamaulipas,2820602,Cd. Gustavo Díaz Ordaz,676,98.54,3,0.44,7,1.02,686
+2026,Abril,663,Tamaulipas,2821000,Cd. Mante,3779,85.91,217,4.93,403,9.16,4399
+2026,Abril,664,Tamaulipas,2820605,Cd. Mier,111,100.0,0,0.0,0,0.0,111
+2026,Abril,665,Tamaulipas,2820604,Cd. Miguel Alemán,452,99.56,1,0.22,1,0.22,454
+2026,Abril,666,Tamaulipas,2820400,Cd. Victoria,6402,99.94,3,0.05,1,0.02,6406
+2026,Abril,667,Tamaulipas,2821400,Cd. Victoria,13150,83.08,1037,6.55,1641,10.37,15828
+2026,Abril,668,Tamaulipas,2820701,Control,691,95.31,25,3.45,9,1.24,725
+2026,Abril,669,Tamaulipas,2820600,Dr. Baudelio Villanueva Reynosa,11652,90.8,921,7.18,259,2.02,12832
+2026,Abril,670,Tamaulipas,2820700,Dr. Manuel F. Rodriguez Matamoros,7409,97.54,169,2.22,18,0.24,7596
+2026,Abril,671,Tamaulipas,2820405,Hidalgo,334,100.0,0,0.0,0,0.0,334
+2026,Abril,672,Tamaulipas,2820403,Jaumave,425,100.0,0,0.0,0,0.0,425
+2026,Abril,673,Tamaulipas,2820406,Llera de Canales,393,100.0,0,0.0,0,0.0,393
+2026,Abril,674,Tamaulipas,2821001,Los Aztecas,244,100.0,0,0.0,0,0.0,244
+2026,Abril,675,Tamaulipas,2820801,Nueva Cd. Guerrero,87,98.86,1,1.14,0,0.0,88
+2026,Abril,676,Tamaulipas,2821002,Ocampo,300,98.04,3,0.98,3,0.98,306
+2026,Abril,677,Tamaulipas,2820408,Padilla,318,85.95,44,11.89,8,2.16,370
+2026,Abril,678,Tamaulipas,2820900,Río Bravo,3664,90.09,246,6.05,157,3.86,4067
+2026,Abril,679,Tamaulipas,2820703,San Fernando,798,88.27,26,2.88,80,8.85,904
+2026,Abril,680,Tamaulipas,2820404,Santander Jiménez,286,99.65,1,0.35,0,0.0,287
+2026,Abril,681,Tamaulipas,2820412,Soto la Marina,393,95.85,10,2.44,7,1.71,410
+2026,Abril,682,Tamaulipas,2820500,Tampico,11813,91.83,999,7.77,52,0.4,12864
+2026,Abril,683,Tamaulipas,2821100,Tampico,9319,93.77,566,5.7,53,0.53,9938
+2026,Abril,684,Tamaulipas,2820409,Tula,426,99.77,1,0.23,0,0.0,427
+2026,Abril,685,Tamaulipas,2821102,U.h.f. Las Arboledas,341,100.0,0,0.0,0,0.0,341
+2026,Abril,686,Tamaulipas,2820702,Valle Hermoso,1020,95.51,23,2.15,25,2.34,1068
+2026,Abril,687,Tamaulipas,2821101,Villa Aldama,1260,100.0,0,0.0,0,0.0,1260
+2026,Abril,688,Tamaulipas,2821003,Villa González,579,95.7,13,2.15,13,2.15,605
+2026,Abril,689,Tamaulipas,2821004,Villa Xicoténcatl,870,96.77,3,0.33,26,2.89,899
+2026,Abril,690,Tamaulipas,2820410,Villagrán,142,98.61,1,0.69,1,0.69,144
+2026,Abril,691,Tlaxcala,2920401,Apizaco,4513,84.66,224,4.2,594,11.14,5331
+2026,Abril,692,Tlaxcala,2920402,Calpulalpan,1440,85.51,109,6.47,135,8.02,1684
+2026,Abril,693,Tlaxcala,2920403,Huamantla,2215,96.39,66,2.87,17,0.74,2298
+2026,Abril,694,Tlaxcala,2920500,Tlaxcala,13408,90.43,807,5.44,612,4.13,14827
+2026,Abril,695,Tlaxcala,2920400,Tlaxcala Tlax.,13357,96.67,442,3.2,18,0.13,13817
+2026,Abril,696,Tlaxcala,2920404,Zacatelco,3796,95.83,164,4.14,1,0.03,3961
+2026,Abril,697,Veracruz,3022000,Acayucán,2725,83.1,122,3.72,432,13.17,3279
+2026,Abril,698,Veracruz,3022301,Alvarado,1059,92.98,19,1.67,61,5.36,1139
+2026,Abril,699,Veracruz,3020912,Cd. Miguel Alemán,941,99.37,5,0.53,1,0.11,947
+2026,Abril,700,Veracruz,3022306,Cd. José Cardel,658,98.36,8,1.2,3,0.45,669
+2026,Abril,701,Veracruz,3020808,Cerro Azul,1502,93.23,104,6.46,5,0.31,1611
+2026,Abril,702,Veracruz,3020805,Chicontepec de Tejeda,395,98.75,2,0.5,3,0.75,400
+2026,Abril,703,Veracruz,3020401,Coatepec,680,99.85,1,0.15,0,0.0,681
+2026,Abril,704,Veracruz,3021000,Coatzacoalcos,5788,95.03,258,4.24,45,0.74,6091
+2026,Abril,705,Veracruz,3020600,Córdoba,5573,95.04,176,3.0,115,1.96,5864
+2026,Abril,706,Veracruz,3020911,Cosamaloapan de Carpio,1543,92.34,53,3.17,75,4.49,1671
+2026,Abril,707,Veracruz,3020905,Gutiérrez Zamora,667,96.95,20,2.91,1,0.15,688
+2026,Abril,708,Veracruz,3022300,Heroica de Veracruz (cóyol),11558,85.38,884,6.53,1095,8.09,13537
+2026,Abril,709,Veracruz,3020601,Huatusco de Chicuéllar,807,97.82,3,0.36,15,1.82,825
+2026,Abril,710,Veracruz,3020906,Huayacocotla,121,100.0,0,0.0,0,0.0,121
+2026,Abril,711,Veracruz,3021003,Las Choapas,1181,100.0,0,0.0,0,0.0,1181
+2026,Abril,712,Veracruz,3021304,Lerdo de Tejada,596,99.33,3,0.5,1,0.17,600
+2026,Abril,713,Veracruz,3021600,Martínez de la Torre,2976,97.19,76,2.48,10,0.33,3062
+2026,Abril,714,Veracruz,3021400,Minatitlán,5810,97.12,109,1.82,63,1.05,5982
+2026,Abril,715,Veracruz,3021603,Misantla,244,100.0,0,0.0,0,0.0,244
+2026,Abril,716,Veracruz,3020809,Naranjos,2711,98.4,44,1.6,0,0.0,2755
+2026,Abril,717,Veracruz,3020700,Orizaba,8727,95.65,396,4.34,1,0.01,9124
+2026,Abril,718,Veracruz,3020811,Pánuco,2618,97.8,49,1.83,10,0.37,2677
+2026,Abril,719,Veracruz,3020909,Papantla,1114,98.5,7,0.62,10,0.88,1131
+2026,Abril,720,Veracruz,3020402,Perote,829,96.51,28,3.26,2,0.23,859
+2026,Abril,721,Veracruz,3021305,Playa Vicente,205,99.51,0,0.0,1,0.49,206
+2026,Abril,722,Veracruz,3020900,Poza Rica de Hidalgo,7779,98.38,111,1.4,17,0.21,7907
+2026,Abril,723,Veracruz,3021300,San Andrés Tuxtla,2531,95.94,107,4.06,0,0.0,2638
+2026,Abril,724,Veracruz,3021306,Santiago Tuxtla,453,98.69,5,1.09,1,0.22,459
+2026,Abril,725,Veracruz,3020803,Tantoyuca,2298,97.41,56,2.37,5,0.21,2359
+2026,Abril,726,Veracruz,3020605,Tierra Blanca,1266,96.49,42,3.2,4,0.3,1312
+2026,Abril,727,Veracruz,3021605,Tlapacoyán,158,94.61,2,1.2,7,4.19,167
+2026,Abril,728,Veracruz,3020800,Tuxpan,8100,95.8,283,3.35,72,0.85,8455
+2026,Abril,729,Veracruz,3020400,Xalapa,22833,96.22,889,3.75,9,0.04,23731
+2026,Abril,730,Veracruz,3020702,Zongolica,590,96.72,16,2.62,4,0.66,610
+2026,Abril,731,Yucatán,3120103,Dzidzantún,1994,97.6,47,2.3,2,0.1,2043
+2026,Abril,732,Yucatán,3120105,Izamal,1149,88.66,17,1.31,130,10.03,1296
+2026,Abril,733,Yucatán,3120106,Maxcanú,1051,87.58,24,2.0,125,10.42,1200
+2026,Abril,734,Yucatán,3120400,Mérida,3076,99.61,11,0.36,1,0.03,3088
+2026,Abril,735,Yucatán,3120100,Mérida (col. Lindavista),31732,95.8,704,2.13,686,2.07,33122
+2026,Abril,736,Yucatán,3120107,Motul de Felipe Carrillo Puerto,1621,99.82,2,0.12,1,0.06,1624
+2026,Abril,737,Yucatán,3120108,Muna de Leopoldo Arana Cabrera,544,96.8,17,3.02,1,0.18,562
+2026,Abril,738,Yucatán,3120109,Oxkutzcab,1009,97.49,25,2.42,1,0.1,1035
+2026,Abril,739,Yucatán,3120110,Peto,1132,79.55,54,3.79,237,16.65,1423
+2026,Abril,740,Yucatán,3120102,Progreso,1858,87.56,39,1.84,225,10.6,2122
+2026,Abril,741,Yucatán,3120111,Tekax de Álvaro Obregón,2978,99.93,0,0.0,2,0.07,2980
+2026,Abril,742,Yucatán,3120112,Ticul,2685,99.93,0,0.0,2,0.07,2687
+2026,Abril,743,Yucatán,3120114,Tixkokob,1374,99.06,9,0.65,4,0.29,1387
+2026,Abril,744,Yucatán,3120113,Tizimín,1970,99.24,7,0.35,8,0.4,1985
+2026,Abril,745,Yucatán,3120101,U.h.f. San Carlos,1163,97.0,34,2.84,2,0.17,1199
+2026,Abril,746,Yucatán,3120115,Valladolid,3318,97.96,63,1.86,6,0.18,3387
+2026,Abril,747,Zacatecas,3220501,Cañitas de Felipe Pescador,106,100.0,0,0.0,0,0.0,106
+2026,Abril,748,Zacatecas,3220433,Cd. Cuauhtémoc,695,97.48,15,2.1,3,0.42,713
+2026,Abril,749,Zacatecas,3220404,Concepción del Oro,180,100.0,0,0.0,0,0.0,180
+2026,Abril,750,Zacatecas,3220408,Estancia de Animas,98,100.0,0,0.0,0,0.0,98
+2026,Abril,751,Zacatecas,3220500,Fresnillo,8967,92.86,424,4.39,265,2.74,9656
+2026,Abril,752,Zacatecas,3220600,Guadalupe,9426,85.98,344,3.14,1193,10.88,10963
+2026,Abril,753,Zacatecas,3220425,Hacienda Troncoso,567,97.26,3,0.51,13,2.23,583
+2026,Abril,754,Zacatecas,3220409,Jalpa,738,100.0,0,0.0,0,0.0,738
+2026,Abril,755,Zacatecas,3220410,Jérez,3130,84.12,105,2.82,486,13.06,3721
+2026,Abril,756,Zacatecas,3220511,Juan Aldama,823,97.63,2,0.24,18,2.14,843
+2026,Abril,757,Zacatecas,3220412,Juchipila,826,99.52,0,0.0,4,0.48,830
+2026,Abril,758,Zacatecas,3220413,Loreto,1468,88.97,73,4.42,109,6.61,1650
+2026,Abril,759,Zacatecas,3220414,Luis Moya,462,100.0,0,0.0,0,0.0,462
+2026,Abril,760,Zacatecas,3220415,Monte Escobedo,234,100.0,0,0.0,0,0.0,234
+2026,Abril,761,Zacatecas,3220516,Nieves,1491,100.0,0,0.0,0,0.0,1491
+2026,Abril,762,Zacatecas,3220434,Nochistlán,810,99.88,1,0.12,0,0.0,811
+2026,Abril,763,Zacatecas,3220417,Ojocaliente,1311,98.2,1,0.07,23,1.72,1335
+2026,Abril,764,Zacatecas,3220418,Pinos,727,99.86,0,0.0,1,0.14,728
+2026,Abril,765,Zacatecas,3220519,Río Grande,2687,93.82,167,5.83,10,0.35,2864
+2026,Abril,766,Zacatecas,3220520,Saín Alto,702,88.97,81,10.27,6,0.76,789
+2026,Abril,767,Zacatecas,3220521,Sombrerete,996,83.77,112,9.42,81,6.81,1189
+2026,Abril,768,Zacatecas,3220422,Tabasco,575,100.0,0,0.0,0,0.0,575
+2026,Abril,769,Zacatecas,3220423,Teúl de González Ortega,45,100.0,0,0.0,0,0.0,45
+2026,Abril,770,Zacatecas,3220424,Tlaltenango de Sánchez Román,545,97.32,13,2.32,2,0.36,560
+2026,Abril,771,Zacatecas,3220526,Valparaiso,1201,88.05,22,1.61,141,10.34,1364
+2026,Abril,772,Zacatecas,3220402,Víctor Calera Rosales,1163,99.91,1,0.09,0,0.0,1164
+2026,Abril,773,Zacatecas,3220440,Villa García,317,100.0,0,0.0,0,0.0,317
+2026,Abril,774,Zacatecas,3220429,Villanueva,647,99.85,1,0.15,0,0.0,648
+2026,Abril,775,Zacatecas,3220700,Zacatecas,10082,96.67,332,3.18,15,0.14,10429
+2026,Abril,776,Zacatecas,3220400,Zacatecas Zac.,11220,100.0,0,0.0,0,0.0,11220
+2026,Abril,777,Zona Norte,9120600,Aragón,11178,87.89,545,4.29,995,7.82,12718
+2026,Abril,778,Zona Norte,9121100,Cinco de Febrero,2882,96.42,20,0.67,87,2.91,2989
+2026,Abril,779,Zona Norte,9120800,Cto. de Cirugia Amb. 1º de Octubre,1188,99.92,1,0.08,0,0.0,1189
+2026,Abril,780,Zona Norte,9122000,Dr. Honorato Villa Esp. Dentales,195,100.0,0,0.0,0,0.0,195
+2026,Abril,781,Zona Norte,9121400,Dr. Javier Domínguez Estrada Chapultepec,3789,99.97,1,0.03,0,0.0,3790
+2026,Abril,782,Zona Norte,9120700,Guadalupe,6067,81.86,402,5.42,942,12.71,7411
+2026,Abril,783,Zona Norte,9121700,Guerrero,5197,95.78,187,3.45,42,0.77,5426
+2026,Abril,784,Zona Norte,9120500,Gustavo A. Madero,7822,88.06,284,3.2,777,8.75,8883
+2026,Abril,785,Zona Norte,9121000,Indianilla,5663,98.68,71,1.24,5,0.09,5739
+2026,Abril,786,Zona Norte,9121200,Juárez,5534,95.91,228,3.95,8,0.14,5770
+2026,Abril,787,Zona Norte,9122100,Neuropsiquiatría,6844,100.0,0,0.0,0,0.0,6844
+2026,Abril,788,Zona Norte,9121600,Peralvillo,4097,95.08,204,4.73,8,0.19,4309
+2026,Abril,789,Zona Norte,9121900,Perú,2807,96.66,90,3.1,7,0.24,2904
+2026,Abril,790,Zona Norte,9121300,San Antonio Abad,5401,94.61,304,5.32,4,0.07,5709
+2026,Abril,791,Zona Norte,9121800,Santa María,6191,86.58,443,6.19,517,7.23,7151
+2026,Abril,792,Zona Oriente,9220400,Balbuena,13244,97.33,350,2.57,14,0.1,13608
+2026,Abril,793,Zona Oriente,9221200,Ermita Zaragoza,10752,97.75,126,1.15,122,1.11,11000
+2026,Abril,794,Zona Oriente,9221000,Gral. José Maria Morelos y Pavón,9293,99.27,63,0.67,5,0.05,9361
+2026,Abril,795,Zona Oriente,9220900,Iztapalapa I,11723,96.72,389,3.21,8,0.07,12120
+2026,Abril,796,Zona Oriente,9221100,Iztapalapa Ii,13002,97.46,332,2.49,7,0.05,13341
+2026,Abril,797,Zona Oriente,9221400,Leonardo y Nicolás Bravo,3863,100.0,0,0.0,0,0.0,3863
+2026,Abril,798,Zona Oriente,9220700,Moctezuma,11354,97.4,297,2.55,6,0.05,11657
+2026,Abril,799,Zona Oriente,9220500,Morelos,6590,94.04,411,5.86,7,0.1,7008
+2026,Abril,800,Zona Oriente,9220600,Oriente,16667,95.95,686,3.95,18,0.1,17371
+2026,Abril,801,Zona Poniente,9420700,Azcapotzalco,9895,94.6,560,5.35,5,0.05,10460
+2026,Abril,802,Zona Poniente,9421205,Cuajimalpa,3872,95.0,193,4.74,11,0.27,4076
+2026,Abril,803,Zona Poniente,9420400,Cuitláhuac,15351,94.76,819,5.06,30,0.19,16200
+2026,Abril,804,Zona Poniente,9421100,Dr. Alberto Pisanty Ovadia,5986,99.9,5,0.08,1,0.02,5992
+2026,Abril,805,Zona Poniente,9420500,Dr. Fernando Quiroz Gutiérrez,21762,98.92,222,1.01,15,0.07,21999
+2026,Abril,806,Zona Poniente,9420800,Legaria,6704,89.95,444,5.96,305,4.09,7453
+2026,Abril,807,Zona Poniente,9420600,Marina Nacional,5545,94.53,312,5.32,9,0.15,5866
+2026,Abril,808,Zona Poniente,9421200,Observatorio,5743,94.83,308,5.09,5,0.08,6056
+2026,Abril,809,Zona Poniente,9421400,Revolución,10171,88.67,816,7.11,484,4.22,11471
+2026,Abril,810,Zona Poniente,9420900,Tacuba,11474,97.83,185,1.58,70,0.6,11729
+2026,Abril,811,Zona Sur,9320700,Churubusco,8334,97.58,206,2.41,1,0.01,8541
+2026,Abril,812,Zona Sur,9321200,Coyoacán,10211,94.15,346,3.19,289,2.66,10846
+2026,Abril,813,Zona Sur,9320600,Del Valle,7151,95.77,316,4.23,0,0.0,7467
+2026,Abril,814,Zona Sur,9321000,División del Norte,9826,91.12,717,6.65,240,2.23,10783
+2026,Abril,815,Zona Sur,9321500,Dr. Darío Fernández Fierro,13004,99.84,12,0.09,9,0.07,13025
+2026,Abril,816,Zona Sur,9320800,Dr. Ignacio Chávez,12326,89.97,741,5.41,633,4.62,13700
+2026,Abril,817,Zona Sur,9322000,Dra. Matilde Petra Montoya Lafragua (app),12415,86.3,1461,10.16,510,3.55,14386
+2026,Abril,818,Zona Sur,9321100,Ermita,13369,93.73,503,3.53,391,2.74,14263
+2026,Abril,819,Zona Sur,9321700,Fuentes Brotantes,4659,98.64,61,1.29,3,0.06,4723
+2026,Abril,820,Zona Sur,9320400,Medicina Física y Rehabilitación,170,100.0,0,0.0,0,0.0,170
+2026,Abril,821,Zona Sur,9321400,Milpa Alta,9899,91.74,489,4.53,402,3.73,10790
+2026,Abril,822,Zona Sur,9320500,Narvarte,7742,95.88,300,3.72,33,0.41,8075
+2026,Abril,823,Zona Sur,9320900,Tlalpan,11047,89.51,1259,10.2,35,0.28,12341
+2026,Abril,824,Zona Sur,9321900,Villa Álvaro Obregón,15805,94.45,768,4.59,160,0.96,16733
+2026,Abril,825,Zona Sur,9321300,Xochimilco,15173,83.01,1280,7.0,1825,9.98,18278

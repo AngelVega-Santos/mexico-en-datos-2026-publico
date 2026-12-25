@@ -1,0 +1,826 @@
+anio,mes,consecutivo,delegacion,clave_presupuestal,unidad_medica,numero_recetas_surtidas,porcentaje_recetas_surtidas,numero_recetas_parciales,porcentaje_recetas_parciales,numero_recetas_negadas,porcentaje_recetas_negadas,total_recetas
+2026,Enero,1,Aguascalientes,120400,Aguascalientes,8557,97.25,220,2.5,22,0.25,8799
+2026,Enero,2,Aguascalientes,120500,Aguascalientes,11808,93.53,796,6.3,21,0.17,12625
+2026,Enero,3,Aguascalientes,120501,Calvillo,886,98.88,0,0.0,10,1.12,896
+2026,Enero,4,Aguascalientes,120509,Cosio,608,96.66,20,3.18,100,0.16,629
+2026,Enero,5,Aguascalientes,120600,Ojocaliente,9570,92.03,282,2.71,547,5.26,10399
+2026,Enero,6,Aguascalientes,120503,Pabellón de Arteaga,3026,78.19,125,3.23,719,18.58,3870
+2026,Enero,7,Aguascalientes,120510,Palo Alto,1032,94.25,55,5.02,8,0.73,1095
+2026,Enero,8,Aguascalientes,120504,Rincón de Romos,1631,95.38,77,4.5,2,0.12,1710
+2026,Enero,9,Aguascalientes,120511,San Francisco de Los Romo,1073,100.0,0,0.0,0,0.0,1073
+2026,Enero,10,Aguascalientes,120508,San José de Gracia,711,89.43,82,10.31,2,0.25,795
+2026,Enero,11,Aguascalientes,120505,Villa Juárez,802,94.8,20,2.36,24,2.84,846
+2026,Enero,12,Baja California,220400,"5 de Diciembre, Mexicali",17981,91.16,1605,8.14,138,0.7,19724
+2026,Enero,13,Baja California,220600,Ensenada,11150,97.57,271,2.37,7,0.06,11428
+2026,Enero,14,Baja California,220402,Estación Delta,2594,94.98,118,4.32,19,0.7,2731
+2026,Enero,15,Baja California,220900,"Fray Junípero Serra, Tijuana",5719,96.18,224,3.77,3,0.05,5946
+2026,Enero,16,Baja California,220401,Los Algodones,525,94.77,1,0.18,28,5.05,554
+2026,Enero,17,Baja California,220800,Mesa de Otay,11487,78.14,1757,11.95,1456,9.9,14700
+2026,Enero,18,Baja California,220403,San Felipe,506,99.02,4,0.78,1,0.2,511
+2026,Enero,19,Baja California,220603,San Quintín,1707,85.26,99,4.95,196,9.79,2002
+2026,Enero,20,Baja California,220902,Tecate,1426,93.88,33,2.17,60,3.95,1519
+2026,Enero,21,Baja California Sur,321100,Cabo San Lucas,3533,93.79,139,3.69,95,2.52,3767
+2026,Enero,22,Baja California Sur,320500,"Cd, Constitución",5324,98.61,60,1.11,15,0.28,5399
+2026,Enero,23,Baja California Sur,320603,Guerrero Negro,1060,99.91,1,0.09,0,0.0,1061
+2026,Enero,24,Baja California Sur,320700,La Paz,6515,96.11,263,3.88,1,0.01,6779
+2026,Enero,25,Baja California Sur,320900,La Paz,25152,93.49,1710,6.36,42,0.16,26904
+2026,Enero,26,Baja California Sur,320501,Loreto,1447,94.95,41,2.69,36,2.36,1524
+2026,Enero,27,Baja California Sur,320503,Puerto San Carlos,184,92.46,11,5.53,4,2.01,199
+2026,Enero,28,Baja California Sur,320800,San José del Cabo,5264,87.65,545,9.07,197,3.28,6006
+2026,Enero,29,Baja California Sur,320600,Santa Rosalía,3811,99.9,2,0.05,2,0.05,3815
+2026,Enero,30,Baja California Sur,320607,Sebastián Vizcaino,916,99.78,2,0.22,0,0.0,918
+2026,Enero,31,Baja California Sur,320711,Todos Santos,253,94.4,13,4.85,2,0.75,268
+2026,Enero,32,Baja California Sur,320506,Villa Insurgentes,1236,99.92,0,0.0,1,0.08,1237
+2026,Enero,33,"C,M,N, 20 de Noviembre",9620100,20 de Noviembre,44527,97.15,454,0.99,853,1.86,45834
+2026,Enero,34,Campeche,420401,Calkini,2779,97.03,78,2.72,7,0.24,2864
+2026,Enero,35,Campeche,420500,"Cd, del Carmen",5212,89.45,273,4.69,342,5.87,5827
+2026,Enero,36,Campeche,420403,Champotón,803,99.5,2,0.25,2,0.25,807
+2026,Enero,37,Campeche,420400,"Dr, Patricio Trueba Regil, Camp,",23359,90.92,2089,8.13,243,0.95,25691
+2026,Enero,38,Campeche,420404,Escárcega,2388,96.72,79,3.2,2,0.08,2469
+2026,Enero,39,Campeche,420405,Hecelchakán,1203,97.73,21,1.71,7,0.57,1231
+2026,Enero,40,Campeche,420406,Hopelchén,803,91.67,11,1.26,62,7.08,876
+2026,Enero,41,Chiapas,720506,Acapetahua,469,88.16,15,2.82,48,9.02,532
+2026,Enero,42,Chiapas,720801,Arriaga,626,99.84,0,0.0,1,0.16,627
+2026,Enero,43,Chiapas,720802,Bochil,868,92.44,43,4.58,28,2.98,939
+2026,Enero,44,Chiapas,720501,Cacahoatán,281,93.67,13,4.33,6,2.0,300
+2026,Enero,45,Chiapas,720502,"Cd, Hidalgo",262,92.58,16,5.65,5,1.77,283
+2026,Enero,46,Chiapas,720806,Chiapa de Corzo,1116,99.02,3,0.27,8,0.71,1127
+2026,Enero,47,Chiapas,720803,Cintalapa de Figueroa,1332,85.22,44,2.82,187,11.96,1563
+2026,Enero,48,Chiapas,720700,Comitán de Domínguez,7822,97.54,191,2.38,6,0.07,8019
+2026,Enero,49,Chiapas,720805,Copainalá,479,99.79,0,0.0,1,0.21,480
+2026,Enero,50,Chiapas,720400,"Dr, Belisario Dominguez, Tuxtla Gutiérrez,",15583,90.86,1547,9.02,20,0.12,17150
+2026,Enero,51,Chiapas,720500,"Dr, Roberto Nettel F,, Tapachula",9324,92.59,707,7.02,39,0.39,10070
+2026,Enero,52,Chiapas,720701,Frontera Comalapa,3,1.61,10,5.38,173,93.01,186
+2026,Enero,53,Chiapas,720503,Huixtla,619,100.0,0,0.0,0,0.0,619
+2026,Enero,54,Chiapas,720808,Jiquipilas,842,87.89,54,5.64,62,6.47,958
+2026,Enero,55,Chiapas,720702,Las Margaritas,349,91.12,4,1.04,30,7.83,383
+2026,Enero,56,Chiapas,720504,Mapastepec,390,96.53,2,0.5,12,2.97,404
+2026,Enero,57,Chiapas,720505,Motozintla de Mendoza,1461,99.86,2,0.14,0,0.0,1463
+2026,Enero,58,Chiapas,720601,Ocosingo,1426,93.02,93,6.07,14,0.91,1533
+2026,Enero,59,Chiapas,720809,Ocozocoautla de Espinosa,1447,98.84,14,0.96,3,0.2,1464
+2026,Enero,60,Chiapas,721100,Palenque,3285,95.27,155,4.5,8,0.23,3448
+2026,Enero,61,Chiapas,720811,Pichucalco,1967,94.52,51,2.45,63,3.03,2081
+2026,Enero,62,Chiapas,720604,Salto de Agua,297,96.43,5,1.62,6,1.95,308
+2026,Enero,63,Chiapas,720600,San Cristóbal de Las Casas,12736,89.53,1445,10.16,45,0.32,14226
+2026,Enero,64,Chiapas,720816,Tapilula,330,99.7,1,0.3,0,0.0,331
+2026,Enero,65,Chiapas,720817,Tonalá,2376,91.14,206,7.9,25,0.96,2607
+2026,Enero,66,Chiapas,720800,Tuxtla Gutiérrez,16462,93.94,1014,5.79,48,0.27,17524
+2026,Enero,67,Chiapas,720820,Villa Flores,3885,99.74,8,0.21,2,0.05,3895
+2026,Enero,68,Chiapas,720603,Yajalón,1154,98.21,14,1.19,7,0.6,1175
+2026,Enero,69,Chihuahua,821010,Adolfo López Mateos (La Junta),85,95.51,4,4.49,0,0.0,89
+2026,Enero,70,Chihuahua,821101,Ascensión,23,100.0,0,0.0,0,0.0,23
+2026,Enero,71,Chihuahua,821001,Bahuichivo,155,100.0,0,0.0,0,0.0,155
+2026,Enero,72,Chihuahua,820701,Balleza,172,97.18,4,2.26,1,0.56,177
+2026,Enero,73,Chihuahua,821303,"Cd, Camargo",2037,79.14,96,3.73,441,17.13,2574
+2026,Enero,74,Chihuahua,821000,"Cd, Cuauhtémoc",7826,93.75,484,5.8,38,0.46,8348
+2026,Enero,75,Chihuahua,820600,"Cd, Delicias",1648,85.17,171,8.84,116,5.99,1935
+2026,Enero,76,Chihuahua,821300,"Cd, Delicias",7714,65.99,327,2.8,3648,31.21,11689
+2026,Enero,77,Chihuahua,821011,"Cd, Guerrero",944,92.82,10,0.98,63,6.19,1017
+2026,Enero,78,Chihuahua,820713,"Cd, Jiménez",2505,96.94,78,3.02,1,0.04,2584
+2026,Enero,79,Chihuahua,820500,"Cd, Juárez",11342,87.63,1524,11.77,77,0.59,12943
+2026,Enero,80,Chihuahua,821100,"Cd, Juárez",10260,95.45,481,4.47,8,0.07,10749
+2026,Enero,81,Chihuahua,821700,Chihuahua,23647,92.25,1748,6.82,238,0.93,25633
+2026,Enero,82,Chihuahua,821004,Chinipas,110,100.0,0,0.0,0,0.0,110
+2026,Enero,83,Chihuahua,821020,Creel,295,100.0,0,0.0,0,0.0,295
+2026,Enero,84,Chihuahua,820704,Guachochi,1419,99.51,5,0.35,2,0.14,1426
+2026,Enero,85,Chihuahua,820703,Guadalupe y Calvo,136,97.14,4,2.86,0,0.0,140
+2026,Enero,86,Chihuahua,820700,Hidalgo del Parral,11698,99.03,92,0.78,23,0.19,11813
+2026,Enero,87,Chihuahua,821013,Madera,376,97.66,1,0.26,8,2.08,385
+2026,Enero,88,Chihuahua,821009,Matachi,15,100.0,0,0.0,0,0.0,15
+2026,Enero,89,Chihuahua,821105,Nuevo Casas Grandes,2873,96.51,99,3.33,5,0.17,2977
+2026,Enero,90,Chihuahua,820408,Ojinaga,1522,89.79,115,6.78,58,3.42,1695
+2026,Enero,91,Chihuahua,820400,"Presidente Gral, Lázaro Cárdenas, Chihuahua",11911,95.91,503,4.05,5,0.04,12419
+2026,Enero,92,Chihuahua,820705,San Francisco del Oro,115,99.14,1,0.86,0,0.0,116
+2026,Enero,93,Chihuahua,821006,San Juanito,70,100.0,0,0.0,0,0.0,70
+2026,Enero,94,Chihuahua,821023,San Rafael Urique,150,100.0,0,0.0,0,0.0,150
+2026,Enero,95,Chihuahua,820706,Santa Bárbara,36,100.0,0,0.0,0,0.0,36
+2026,Enero,96,Chihuahua,821302,Saucillo,891,96.95,21,2.29,7,0.76,919
+2026,Enero,97,Chihuahua,821025,Temoris,150,100.0,0,0.0,0,0.0,150
+2026,Enero,98,Chihuahua,820707,Valle de Allende,82,100.0,0,0.0,0,0.0,82
+2026,Enero,99,Chihuahua,820708,Valle de Zaragoza,221,99.55,1,0.45,0,0.0,222
+2026,Enero,100,Chihuahua,820404,Villa Aldama,5,100.0,0,0.0,0,0.0,5
+2026,Enero,101,Coahuila,520601,Castaños,34,100.0,0,0.0,0,0.0,34
+2026,Enero,102,Coahuila,520800,"Cd, Acuña",2479,95.46,85,3.27,33,1.27,2597
+2026,Enero,103,Coahuila,520701,"Cd, Allende",174,97.75,3,1.69,1,0.56,178
+2026,Enero,104,Coahuila,520901,"Cd, Melchor Muzquiz",499,95.59,17,3.26,6,1.15,522
+2026,Enero,105,Coahuila,521000,"Cd, Sabinas",2196,95.19,106,4.59,5,0.22,2307
+2026,Enero,106,Coahuila,520602,Cuatro Cienegas de Carranza,355,99.72,1,0.28,0,0.0,356
+2026,Enero,107,Coahuila,521101,"Francisco I, Madero",1320,96.0,39,2.84,16,1.16,1375
+2026,Enero,108,Coahuila,522001,General Cepeda,536,95.37,25,4.45,1,0.18,562
+2026,Enero,109,Coahuila,521601,Matamoros,2167,93.0,122,5.24,41,1.76,2330
+2026,Enero,110,Coahuila,520600,Monclova,7184,95.79,291,3.88,25,0.33,7500
+2026,Enero,111,Coahuila,520900,Nueva Rosita,1911,92.14,111,5.35,52,2.51,2074
+2026,Enero,112,Coahuila,520604,Ocampo,6,100.0,0,0.0,0,0.0,6
+2026,Enero,113,Coahuila,522007,Parras de la Fuente,2001,92.64,158,7.31,1,0.05,2160
+2026,Enero,114,Coahuila,520700,Piedras Negras,5836,97.27,155,2.58,9,0.15,6000
+2026,Enero,115,Coahuila,522006,Ramos Arizpe,126,96.18,4,3.05,1,0.76,131
+2026,Enero,116,Coahuila,522000,Saltillo,12716,91.36,1091,7.84,111,0.8,13918
+2026,Enero,117,Coahuila,522100,Saltillo,15920,99.97,1,0.01,3,0.02,15924
+2026,Enero,118,Coahuila,520605,San Buenaventura,257,95.19,10,3.7,3,1.11,270
+2026,Enero,119,Coahuila,521100,San Pedro de Las Colonias,6650,93.07,282,3.95,213,2.98,7145
+2026,Enero,120,Coahuila,521600,Torreón,14939,97.2,311,2.02,120,0.78,15370
+2026,Enero,121,Coahuila,522002,"U,H, Fovissste Chapultepec",2335,69.72,1005,30.01,9,0.27,3349
+2026,Enero,122,Coahuila,522005,"U,H,F, Lomas del Bosque",4110,99.85,3,0.07,3,0.07,4116
+2026,Enero,123,Coahuila,520703,Zaragoza,231,94.29,11,4.49,3,1.22,245
+2026,Enero,124,Colima,620400,"Dr, Miguel Trejo Ochoa, Colima",16171,89.18,962,5.31,1000,5.51,18133
+2026,Enero,125,Colima,620500,Manzanillo,5416,92.5,374,6.39,65,1.11,5855
+2026,Enero,126,Colima,620403,Tecoman,958,98.66,13,1.34,0,0.0,971
+2026,Enero,127,Durango,1020701,Canatlán de Las Manzanas,2585,99.23,15,0.58,5,0.19,2605
+2026,Enero,128,Durango,1020500,"Cd, Lerdo",20668,97.52,478,2.26,47,0.22,21193
+2026,Enero,129,Durango,1020601,Cuencame,487,99.8,1,0.2,0,0.0,488
+2026,Enero,130,Durango,1020400,"Dr, Santiago Ramon y Cajal, Dgo,",16005,96.66,506,3.06,47,0.28,16558
+2026,Enero,131,Durango,1020700,Durango,32261,97.86,485,1.47,221,0.67,32967
+2026,Enero,132,Durango,1020703,El Salto,604,96.49,16,2.56,6,0.96,626
+2026,Enero,133,Durango,1020600,Gómez Palacio,4563,99.96,1,0.02,1,0.02,4565
+2026,Enero,134,Durango,1020705,Guadalupe Victoria,1200,99.17,9,0.74,1,0.08,1210
+2026,Enero,135,Durango,1020707,José Guadalupe Aguilera,685,96.21,6,0.84,21,2.95,712
+2026,Enero,136,Durango,1020605,Las Nieves,545,97.5,10,1.79,4,0.72,559
+2026,Enero,137,Durango,1020606,Mapimí,117,96.69,3,2.48,1,0.83,121
+2026,Enero,138,Durango,1020708,Nombre de Dios,678,97.55,15,2.16,2,0.29,695
+2026,Enero,139,Durango,1020709,Nuevo Ideal,719,100.0,0,0.0,0,0.0,719
+2026,Enero,140,Durango,1020607,Paso Nacional,820,100.0,0,0.0,0,0.0,820
+2026,Enero,141,Durango,1020603,Rodeo,744,99.33,4,0.53,1,0.13,749
+2026,Enero,142,Durango,1020610,Santa María del Oro,805,97.1,22,2.65,2,0.24,829
+2026,Enero,143,Durango,1020712,Santiago Papasquíaro,2002,97.8,39,1.91,6,0.29,2047
+2026,Enero,144,Durango,1020716,Tepehuanes,384,91.87,5,1.2,29,6.94,418
+2026,Enero,145,Durango,1020611,Tlahualilo de Zaragoza,662,97.93,11,1.63,3,0.44,676
+2026,Enero,146,Durango,1020718,Vicente Guerrero,848,96.25,15,1.7,18,2.04,881
+2026,Enero,147,Durango,1020719,Villa Unión,763,82.04,24,2.58,143,15.38,930
+2026,Enero,148,Guanajuato,1120401,Abasolo,1589,87.02,115,6.3,122,6.68,1826
+2026,Enero,149,Guanajuato,1120701,Acámbaro,2478,94.69,115,4.39,24,0.92,2617
+2026,Enero,150,Guanajuato,1120702,Apaseo el Alto,489,92.26,6,1.13,35,6.6,530
+2026,Enero,151,Guanajuato,1120703,Apaseo el Grande,623,96.74,8,1.24,13,2.02,644
+2026,Enero,152,Guanajuato,1120700,Celaya,12216,81.82,1561,10.45,1154,7.73,14931
+2026,Enero,153,Guanajuato,1120705,Cortázar,2177,99.0,17,0.77,5,0.23,2199
+2026,Enero,154,Guanajuato,1120601,Dolores Hidalgo,1119,97.22,24,2.09,8,0.7,1151
+2026,Enero,155,Guanajuato,1120607,"Dr, Mora",387,100.0,0,0.0,0,0.0,387
+2026,Enero,156,Guanajuato,1120600,"Guanajuato, Gto,",12003,99.64,32,0.27,11,0.09,12046
+2026,Enero,157,Guanajuato,1120400,Irapuato,18319,84.59,2551,11.78,787,3.63,21657
+2026,Enero,158,Guanajuato,1120708,Juventino Rosas,1402,99.93,1,0.07,0,0.0,1403
+2026,Enero,159,Guanajuato,1120900,León,21231,98.94,170,0.79,58,0.27,21459
+2026,Enero,160,Guanajuato,1120403,Moroleón,1180,95.16,55,4.44,5,0.4,1240
+2026,Enero,161,Guanajuato,1120404,Pénjamo,1655,99.28,11,0.66,1,0.06,1667
+2026,Enero,162,Guanajuato,1120500,Salamanca,7146,97.41,166,2.26,24,0.33,7336
+2026,Enero,163,Guanajuato,1120710,Salvatierra,2511,99.33,13,0.51,4,0.16,2528
+2026,Enero,164,Guanajuato,1120610,San Felipe Torres Mochas,1135,100.0,0,0.0,0,0.0,1135
+2026,Enero,165,Guanajuato,1120410,San Francisco del Rincón,1478,93.25,95,5.99,12,0.76,1585
+2026,Enero,166,Guanajuato,1120604,San José Iturbide,1050,98.59,14,1.31,1,0.09,1065
+2026,Enero,167,Guanajuato,1120603,San Luís de la Paz,1371,99.13,11,0.8,1,0.07,1383
+2026,Enero,168,Guanajuato,1120711,San Miguel de Allende,4122,95.86,163,3.79,15,0.35,4300
+2026,Enero,169,Guanajuato,1120611,Silao,1986,94.17,117,5.55,6,0.28,2109
+2026,Enero,170,Guanajuato,1120405,Uriangato,894,98.03,9,0.99,9,0.99,912
+2026,Enero,171,Guanajuato,1120406,Valle de Santiago,2233,90.4,205,8.3,32,1.3,2470
+2026,Enero,172,Guanajuato,1120606,Villa Victoria,395,99.75,1,0.25,0,0.0,396
+2026,Enero,173,Guanajuato,1120715,Villagrán,2132,92.06,174,7.51,10,0.43,2316
+2026,Enero,174,Guanajuato,1120407,Yuriria,1570,91.97,81,4.75,56,3.28,1707
+2026,Enero,175,Guerrero,1220400,Acapulco,461,84.9,82,15.1,0,0.0,543
+2026,Enero,176,Guerrero,1220800,Acapulco,13316,83.45,1591,9.97,1050,6.58,15957
+2026,Enero,177,Guerrero,1220601,Ajuchitlán del Progreso,534,99.63,2,0.37,0,0.0,536
+2026,Enero,178,Guerrero,1220603,Apaxtla de Castrejón,295,100.0,0,0.0,0,0.0,295
+2026,Enero,179,Guerrero,1220604,Arcelia,823,98.68,5,0.6,6,0.72,834
+2026,Enero,180,Guerrero,1220802,Atoyac de Álvarez,2250,99.91,2,0.09,0,0.0,2252
+2026,Enero,181,Guerrero,1220804,Ayutla de Los Libres,305,71.43,100,23.42,22,5.15,427
+2026,Enero,182,Guerrero,1220605,Buenavista de Cuéllar,129,100.0,0,0.0,0,0.0,129
+2026,Enero,183,Guerrero,1220900,"Cd, Altamirano",3197,98.25,52,1.6,5,0.15,3254
+2026,Enero,184,Guerrero,1220803,"Cd, Renacimiento",1473,81.79,328,18.21,0,0.0,1801
+2026,Enero,185,Guerrero,1220501,Chilapa de Álvarez,2004,100.0,0,0.0,0,0.0,2004
+2026,Enero,186,Guerrero,1220500,Chilpancingo de Los Bravo,18882,99.99,1,0.01,0,0.0,18883
+2026,Enero,187,Guerrero,1220805,Coyuca de Benítez,916,99.78,1,0.11,1,0.11,918
+2026,Enero,188,Guerrero,1220606,Coyuca de Catalán,734,100.0,0,0.0,0,0.0,734
+2026,Enero,189,Guerrero,1220807,Cuajinicuilapa,351,99.43,2,0.57,0,0.0,353
+2026,Enero,190,Guerrero,1220503,El Ocotito,409,84.5,62,12.81,13,2.69,484
+2026,Enero,191,Guerrero,1220509,Huamuxtitlán,297,100.0,0,0.0,0,0.0,297
+2026,Enero,192,Guerrero,1220608,Huitzuco de Los Figueroa,981,100.0,0,0.0,0,0.0,981
+2026,Enero,193,Guerrero,1220600,Iguala de la Independencia,17410,99.99,0,0.0,1,0.01,17411
+2026,Enero,194,Guerrero,1220810,Las Vigas,511,100.0,0,0.0,0,0.0,511
+2026,Enero,195,Guerrero,1220801,"Lic, Adolfo López Mateos",179,89.05,22,10.95,0,0.0,201
+2026,Enero,196,Guerrero,1220510,Malinaltepec,173,99.43,1,0.57,0,0.0,174
+2026,Enero,197,Guerrero,1220811,Marquelia,516,90.37,10,1.75,45,7.88,571
+2026,Enero,198,Guerrero,1220502,Mochitlán,856,98.85,6,0.69,4,0.46,866
+2026,Enero,199,Guerrero,1220504,Olinalá,469,88.83,58,10.98,1,0.19,528
+2026,Enero,200,Guerrero,1220700,Ometepec,3842,92.11,245,5.87,84,2.01,4171
+2026,Enero,201,Guerrero,1220812,Petatlán,377,99.74,1,0.26,0,0.0,378
+2026,Enero,202,Guerrero,1220813,San Jerónimo de Juárez,976,98.69,13,1.31,0,0.0,989
+2026,Enero,203,Guerrero,1220814,San Luis Acatlán,527,93.61,34,6.04,2,0.36,563
+2026,Enero,204,Guerrero,1220815,San Marcos,513,99.81,1,0.19,0,0.0,514
+2026,Enero,205,Guerrero,1220613,Taxco de Alarcón,2900,100.0,0,0.0,0,0.0,2900
+2026,Enero,206,Guerrero,1220816,Tecoanapa,393,100.0,0,0.0,0,0.0,393
+2026,Enero,207,Guerrero,1221000,Tecpan de Galeana,5261,99.23,41,0.77,0,0.0,5302
+2026,Enero,208,Guerrero,1220609,Teloloapan,2266,99.91,1,0.04,1,0.04,2268
+2026,Enero,209,Guerrero,1220505,Tierra Colorada,586,100.0,0,0.0,0,0.0,586
+2026,Enero,210,Guerrero,1220506,Tixtla de Guerrero,1704,99.88,1,0.06,1,0.06,1706
+2026,Enero,211,Guerrero,1221200,Tlapa de Comonfort,3156,91.74,279,8.11,5,0.15,3440
+2026,Enero,212,Guerrero,1220610,Tlapehuala,912,98.81,8,0.87,3,0.33,923
+2026,Enero,213,Guerrero,1220820,"U,H,F, Acapulco",394,71.9,150,27.37,4,0.73,548
+2026,Enero,214,Guerrero,1220821,"U,H,F, Vicente Guerrero 200",293,99.66,1,0.34,0,0.0,294
+2026,Enero,215,Guerrero,1220818,Xaltianguis,119,100.0,0,0.0,0,0.0,119
+2026,Enero,216,Guerrero,1220819,Zihuatanejo,2532,99.53,11,0.43,1,0.04,2544
+2026,Enero,217,"H,R, 1 de Octubre",9020100,Primero de Octubre,26364,93.93,1498,5.34,206,0.73,28068
+2026,Enero,218,"H,R, Gral, Ignacio Zaragoza",9720100,"Gral, Ignacio Zaragoza",22184,93.62,702,2.96,810,3.42,23696
+2026,Enero,219,"H,R, Leon",3720300,León,14240,98.83,165,1.15,3,0.02,14408
+2026,Enero,220,"H,R, Manuel Cardenas de la Vega",3320300,"Dr, M,Cardenas de la Vega,Culiacán",32692,99.87,14,0.04,27,0.08,32733
+2026,Enero,221,"H,R, Merida",3820300,Mérida,9753,99.56,42,0.43,1,0.01,9796
+2026,Enero,222,"H,R, Monterrey",3520300,Monterrey,12741,97.06,264,2.01,122,0.93,13127
+2026,Enero,223,"H,R, Presidente Adolfo Lopez Mateos",9820100,"Lic, Adolfo López Mateos",28532,95.6,1050,3.52,264,0.88,29846
+2026,Enero,224,"H,R, Presidente Benito Juarez",3920300,"Presidente Benito Juárez, Oax,",16893,94.44,966,5.4,29,0.16,17888
+2026,Enero,225,"H,R, Puebla",3620300,"Puebla, Pue,",28691,95.47,1224,4.07,136,0.45,30051
+2026,Enero,226,Hae Acapulco,4620300,Hae Acapulco,9015,89.72,995,9.9,38,0.38,10048
+2026,Enero,227,Hae Bicentenario de la Independencia,4220300,Bicentenario de la Independencia,17567,94.91,707,3.82,236,1.27,18510
+2026,Enero,228,Hae Centenario de la Revolución Mexicana,4320300,Centenario de la Revolución Mexicana,13874,94.46,793,5.4,21,0.14,14688
+2026,Enero,229,Hae Morelia,4420300,Morelia,14402,92.69,1121,7.22,14,0.09,15537
+2026,Enero,230,Hae Tlajomulco de Zúñiga,4820300,Tlajomulco de Zúñiga,2675,93.76,149,5.22,29,1.02,2853
+2026,Enero,231,Hae Torreón,4720300,Torreón,10094,99.9,5,0.05,5,0.05,10104
+2026,Enero,232,"Hae Veracruz,Ver,",4520300,"Veracruz, Ver,",17721,97.99,324,1.79,39,0.22,18084
+2026,Enero,233,Hidalgo,1321001,Actopan,2797,95.56,129,4.41,1,0.03,2927
+2026,Enero,234,Hidalgo,1321002,Apan,603,99.18,5,0.82,0,0.0,608
+2026,Enero,235,Hidalgo,1321003,Atotonilco el Grande,470,99.79,1,0.21,0,0.0,471
+2026,Enero,236,Hidalgo,1320705,Calnalí,448,100.0,0,0.0,0,0.0,448
+2026,Enero,237,Hidalgo,1320400,"Dra, Columba Rivera Osorio, Pachuca",11346,96.78,349,2.98,29,0.25,11724
+2026,Enero,238,Hidalgo,1320701,Huautla,865,85.64,42,4.16,103,10.2,1010
+2026,Enero,239,Hidalgo,1320700,Huejutla de Reyes,7951,87.58,568,6.26,560,6.17,9079
+2026,Enero,240,Hidalgo,1320503,Huichapan,665,98.66,6,0.89,3,0.45,674
+2026,Enero,241,Hidalgo,1320500,Ixmiquilpan,5483,97.39,136,2.42,11,0.2,5630
+2026,Enero,242,Hidalgo,1320504,Jacala,310,98.1,0,0.0,6,1.9,316
+2026,Enero,243,Hidalgo,1321004,Metztitlán,348,98.86,4,1.14,0,0.0,352
+2026,Enero,244,Hidalgo,1321005,Mineral del Monte,564,98.95,6,1.05,0,0.0,570
+2026,Enero,245,Hidalgo,1320800,Mixquiahuala,4964,93.43,341,6.42,8,0.15,5313
+2026,Enero,246,Hidalgo,1320706,Molango,808,95.51,32,3.78,6,0.71,846
+2026,Enero,247,Hidalgo,1320506,Nopala,213,100.0,0,0.0,0,0.0,213
+2026,Enero,248,Hidalgo,1321000,Pachuca,24323,93.6,1601,6.16,62,0.24,25986
+2026,Enero,249,Hidalgo,1320702,San Felipe Orizatlán,488,97.41,10,2.0,3,0.6,501
+2026,Enero,250,Hidalgo,1321010,Servicio Geologico Mexicano Cmct Los Arcos,185,97.37,4,2.11,1,0.53,190
+2026,Enero,251,Hidalgo,1320508,Tasquillo,749,97.65,16,2.09,2,0.26,767
+2026,Enero,252,Hidalgo,1320509,Tecozautla,293,99.32,1,0.34,1,0.34,295
+2026,Enero,253,Hidalgo,1320602,Tenango de Doria,248,87.02,21,7.37,16,5.61,285
+2026,Enero,254,Hidalgo,1320801,Tepatepec,1859,97.79,41,2.16,1,0.05,1901
+2026,Enero,255,Hidalgo,1321006,Tepeapulco,791,99.5,2,0.25,2,0.25,795
+2026,Enero,256,Hidalgo,1320802,Tepeji del Río,722,96.14,6,0.8,23,3.06,751
+2026,Enero,257,Hidalgo,1320803,Tezontepec de Aldama,938,99.47,5,0.53,0,0.0,943
+2026,Enero,258,Hidalgo,1321007,Tizayuca,1907,94.73,104,5.17,2,0.1,2013
+2026,Enero,259,Hidalgo,1320703,Tlanchinol,243,96.05,4,1.58,6,2.37,253
+2026,Enero,260,Hidalgo,1320804,Tlaxcoapan,1037,98.2,4,0.38,15,1.42,1056
+2026,Enero,261,Hidalgo,1320805,Tula de Allende,1270,99.69,3,0.24,1,0.08,1274
+2026,Enero,262,Hidalgo,1320600,Tulancingo,6861,85.61,229,2.86,924,11.53,8014
+2026,Enero,263,Hidalgo,1321008,Zacualtipán,769,99.23,6,0.77,0,0.0,775
+2026,Enero,264,Hidalgo,1321009,Zapotlan de Juárez,717,100.0,0,0.0,0,0.0,717
+2026,Enero,265,Hidalgo,1320510,Zimapan,336,100.0,0,0.0,0,0.0,336
+2026,Enero,266,Jalisco,1420515,Acatlán de Juárez,110,100.0,0,0.0,0,0.0,110
+2026,Enero,267,Jalisco,1420401,Ahualulco de Mercado,719,95.23,36,4.77,0,0.0,755
+2026,Enero,268,Jalisco,1420402,Ameca,1586,92.97,116,6.8,4,0.23,1706
+2026,Enero,269,Jalisco,1420613,Arandas,3,100.0,0,0.0,0,0.0,3
+2026,Enero,270,Jalisco,1420601,Atequiza,1048,99.62,2,0.19,2,0.19,1052
+2026,Enero,271,Jalisco,1420607,Atotonilco el Alto,44,100.0,0,0.0,0,0.0,44
+2026,Enero,272,Jalisco,1420900,Autlan de Navarro,3440,97.78,76,2.16,2,0.06,3518
+2026,Enero,273,Jalisco,1420614,Ayotlán,217,98.19,2,0.9,2,0.9,221
+2026,Enero,274,Jalisco,1420901,Ayutla,66,100.0,0,0.0,0,0.0,66
+2026,Enero,275,Jalisco,1420914,Casimiro Castillo,232,100.0,0,0.0,0,0.0,232
+2026,Enero,276,Jalisco,1420800,"Cd, Guzmán",11089,97.92,233,2.06,2,0.02,11324
+2026,Enero,277,Jalisco,1420602,Chapala,1,100.0,0,0.0,0,0.0,1
+2026,Enero,278,Jalisco,1420907,Cihuatlán,97,100.0,0,0.0,0,0.0,97
+2026,Enero,279,Jalisco,1420504,Cocula,262,98.5,4,1.5,0,0.0,266
+2026,Enero,280,Jalisco,1420403,Colotlán,355,97.53,8,2.2,1,0.27,364
+2026,Enero,281,Jalisco,1420915,Cuautitlán,107,100.0,0,0.0,0,0.0,107
+2026,Enero,282,Jalisco,1420417,Cuquio,253,97.31,7,2.69,0,0.0,260
+2026,Enero,283,Jalisco,1420623,Degollado,2,100.0,0,0.0,0,0.0,2
+2026,Enero,284,Jalisco,1420400,"Dr, Arturo Glez,, Guadalajara 1",13186,90.96,1259,8.68,52,0.36,14497
+2026,Enero,285,Jalisco,1420414,El Arenal,95,98.96,0,0.0,1,1.04,96
+2026,Enero,286,Jalisco,1420902,El Grullo,521,85.41,20,3.28,69,11.31,610
+2026,Enero,287,Jalisco,1420609,El Salto,83,100.0,0,0.0,0,0.0,83
+2026,Enero,288,Jalisco,1421004,El Tuito,184,98.4,2,1.07,1,0.53,187
+2026,Enero,289,Jalisco,1420701,Encarnación de Díaz,5,100.0,0,0.0,0,0.0,5
+2026,Enero,290,Jalisco,1420522,Guachinango,67,100.0,0,0.0,0,0.0,67
+2026,Enero,291,Jalisco,1421300,Guadalajara,4416,99.91,3,0.07,1,0.02,4420
+2026,Enero,292,Jalisco,1420500,Guadalajara # 2,6265,88.76,776,10.99,17,0.24,7058
+2026,Enero,293,Jalisco,1420600,Guadalajara # 3,11526,86.4,1366,10.24,448,3.36,13340
+2026,Enero,294,Jalisco,1420408,Huejúcar,126,97.67,3,2.33,0,0.0,129
+2026,Enero,295,Jalisco,1420702,Jalostotitlán,474,100.0,0,0.0,0,0.0,474
+2026,Enero,296,Jalisco,1420618,Jesus María,43,100.0,0,0.0,0,0.0,43
+2026,Enero,297,Jalisco,1420603,Jocotepec,222,99.55,1,0.45,0,0.0,223
+2026,Enero,298,Jalisco,1420604,La Barca,751,96.28,27,3.46,2,0.26,780
+2026,Enero,299,Jalisco,1420903,La Huerta,273,95.12,2,0.7,12,4.18,287
+2026,Enero,300,Jalisco,1420700,Lagos de Moreno,1938,76.78,53,2.1,533,21.12,2524
+2026,Enero,301,Jalisco,1420405,Magdalena,294,99.66,0,0.0,1,0.34,295
+2026,Enero,302,Jalisco,1421006,Mascota,13,100.0,0,0.0,0,0.0,13
+2026,Enero,303,Jalisco,1420605,Ocotlan,757,93.57,51,6.3,1,0.12,809
+2026,Enero,304,Jalisco,1420703,Ojuelos de Jalisco,214,100.0,0,0.0,0,0.0,214
+2026,Enero,305,Jalisco,1420617,Poncitlán,75,100.0,0,0.0,0,0.0,75
+2026,Enero,306,Jalisco,1421000,Puerto Vallarta,5745,85.2,992,14.71,6,0.09,6743
+2026,Enero,307,Jalisco,1420704,San Juan de Los Lagos,112,100.0,0,0.0,0,0.0,112
+2026,Enero,308,Jalisco,1420707,San Julián,105,100.0,0,0.0,0,0.0,105
+2026,Enero,309,Jalisco,1420611,San Martín de Las Flores,596,99.67,2,0.33,0,0.0,598
+2026,Enero,310,Jalisco,1420516,San Martín Hidalgo,47,100.0,0,0.0,0,0.0,47
+2026,Enero,311,Jalisco,1420913,San Patricio Melaque,158,100.0,0,0.0,0,0.0,158
+2026,Enero,312,Jalisco,1420808,Sayula,902,99.34,6,0.66,0,0.0,908
+2026,Enero,313,Jalisco,1420406,Tala,241,96.4,8,3.2,1,0.4,250
+2026,Enero,314,Jalisco,1421005,Talpa de Allende,189,100.0,0,0.0,0,0.0,189
+2026,Enero,315,Jalisco,1420502,Tecolotlán,313,91.25,15,4.37,15,4.37,343
+2026,Enero,316,Jalisco,1420706,Teocaltiche,220,95.65,6,2.61,4,1.74,230
+2026,Enero,317,Jalisco,1420608,Tepatitlán de Morelos,785,90.75,77,8.9,3,0.35,865
+2026,Enero,318,Jalisco,1420409,Tequila,172,96.09,5,2.79,2,1.12,179
+2026,Enero,319,Jalisco,1421001,Tomatlán,1116,94.02,68,5.73,3,0.25,1187
+2026,Enero,320,Jalisco,1420801,Tuxpan,1102,100.0,0,0.0,0,0.0,1102
+2026,Enero,321,Jalisco,1420510,"U,H, Fovissste Miravalle",2389,99.62,4,0.17,5,0.21,2398
+2026,Enero,322,Jalisco,1420509,"U,H,F, Estatuto Jurídico Tuzania",3561,99.97,1,0.03,0,0.0,3562
+2026,Enero,323,Jalisco,1420627,"U,H,F, Unidad Modelo",482,97.57,11,2.23,1,0.2,494
+2026,Enero,324,Jalisco,1420904,Unión de Tula,467,93.78,30,6.02,1,0.2,498
+2026,Enero,325,Jalisco,1420404,Villa Guerrero,9,90.0,1,10.0,0,0.0,10
+2026,Enero,326,Jalisco,1420912,Villa Purificación,80,100.0,0,0.0,0,0.0,80
+2026,Enero,327,Jalisco,1420619,Yahualica de González Gallo,621,79.82,19,2.44,138,17.74,778
+2026,Enero,328,Jalisco,1420519,Zacoalco de Torres,84,100.0,0,0.0,0,0.0,84
+2026,Enero,329,Jalisco,1421900,Zapopan,20727,99.98,2,0.01,2,0.01,20731
+2026,Enero,330,Jalisco,1420606,Zapotlanejo,8,100.0,0,0.0,0,0.0,8
+2026,Enero,331,México,1521001,Amecameca de Juárez,1373,98.28,21,1.5,3,0.21,1397
+2026,Enero,332,México,1521302,Atlacomulco de Fabela,2219,96.6,64,2.79,14,0.61,2297
+2026,Enero,333,México,1521319,Capulhúac de Mirafuentes,451,97.41,8,1.73,4,0.86,463
+2026,Enero,334,México,1521002,Chalco de Díaz Covarrubias,7696,93.48,516,6.27,21,0.26,8233
+2026,Enero,335,México,1521600,Cuautitlán Izcalli,8655,99.24,59,0.68,7,0.08,8721
+2026,Enero,336,México,1520500,Ecatepec de Morelos,12084,81.96,705,4.78,1954,13.25,14743
+2026,Enero,337,México,1521900,Héroes de Tecámac,1526,69.81,61,2.79,599,27.4,2186
+2026,Enero,338,México,1521303,Ixtapan de la Sal,576,95.84,19,3.16,6,1.0,601
+2026,Enero,339,México,1521304,Ixtlahuaca de Rayón,1870,95.55,68,3.47,19,0.97,1957
+2026,Enero,340,México,1521305,Jilotepec de Abasolo,1157,96.66,15,1.25,25,2.09,1197
+2026,Enero,341,México,1522000,Juana Belén Gutiérrez Chávez,1728,93.46,55,2.97,66,3.57,1849
+2026,Enero,342,México,1521316,Lerma de Villada (Villa Carmela),1594,95.68,66,3.96,6,0.36,1666
+2026,Enero,343,México,1521300,Nueva Oxtotitlán,15449,94.27,831,5.07,108,0.66,16388
+2026,Enero,344,México,1521400,Pantitlan,17099,96.8,501,2.84,64,0.36,17664
+2026,Enero,345,México,1521308,Polotitlán de Ilustración,98,100.0,0,0.0,0,0.0,98
+2026,Enero,346,México,1521309,San Felipe del Progreso,417,98.82,2,0.47,3,0.71,422
+2026,Enero,347,México,1521318,San Jerónimo Acazulco,118,97.52,3,2.48,0,0.0,121
+2026,Enero,348,México,1520501,San Juan Teotihuacán,708,92.79,42,5.5,13,1.7,763
+2026,Enero,349,México,1521311,San Pedro Limón,212,100.0,0,0.0,0,0.0,212
+2026,Enero,350,México,1521310,Santiago Tianguistengo,1471,95.4,26,1.69,45,2.92,1542
+2026,Enero,351,México,1520700,Satélite Naucalpan,6419,98.54,95,1.46,0,0.0,6514
+2026,Enero,352,México,1521312,Tejupilco de Hidalgo,2064,96.67,64,3.0,7,0.33,2135
+2026,Enero,353,México,1521306,Tenancingo de Degollado,1423,77.84,114,6.24,291,15.92,1828
+2026,Enero,354,México,1520503,Tepexpan,1381,99.14,10,0.72,2,0.14,1393
+2026,Enero,355,México,1521313,Texcaltitlán,515,100.0,0,0.0,0,0.0,515
+2026,Enero,356,México,1521000,Texcoco de Mora,14425,96.17,548,3.65,26,0.17,14999
+2026,Enero,357,México,1520800,Tlalnepantla,12683,92.9,916,6.71,54,0.4,13653
+2026,Enero,358,México,1520400,Toluca,10528,100.0,0,0.0,0,0.0,10528
+2026,Enero,359,México,1520600,Valle de Aragón,16680,86.55,649,3.37,1943,10.08,19272
+2026,Enero,360,México,1521314,Valle de Bravo,364,99.45,2,0.55,0,0.0,366
+2026,Enero,361,México,1521317,Villa Cuauhtémoc,2043,100.0,0,0.0,0,0.0,2043
+2026,Enero,362,México,1521100,Xalostoc,13837,97.01,419,2.94,7,0.05,14263
+2026,Enero,363,México,1521320,"Zinacantepec S,A,G,A,R,P,A,",79,100.0,0,0.0,0,0.0,79
+2026,Enero,364,México,1520502,Zumpango de Ocampo,1260,92.99,37,2.73,58,4.28,1355
+2026,Enero,365,Michoacán,1620600,Apatzingán de la Constitución,8786,99.99,1,0.01,0,0.0,8787
+2026,Enero,366,Michoacán,1621007,Ario de Rosales,633,93.64,11,1.63,32,4.73,676
+2026,Enero,367,Michoacán,1621201,Arteaga,758,92.21,43,5.23,21,2.55,822
+2026,Enero,368,Michoacán,1620809,"Cd, Hidalgo",3240,91.73,251,7.11,41,1.16,3532
+2026,Enero,369,Michoacán,1621204,El Ranchito,228,98.7,2,0.87,1,0.43,231
+2026,Enero,370,Michoacán,1620810,Huetamo de Nuñez,3229,89.92,190,5.29,172,4.79,3591
+2026,Enero,371,Michoacán,1621101,Jiquilpan de Juárez,1426,87.7,60,3.69,140,8.61,1626
+2026,Enero,372,Michoacán,1620607,La Huacana,510,99.22,4,0.78,0,0.0,514
+2026,Enero,373,Michoacán,1620700,La Piedad de Cabadas,5436,93.37,378,6.49,8,0.14,5822
+2026,Enero,374,Michoacán,1620904,Los Reyes de Salgado,876,96.16,14,1.54,21,2.31,911
+2026,Enero,375,Michoacán,1621402,Maravatío de Ocampo,1731,95.69,71,3.92,7,0.39,1809
+2026,Enero,376,Michoacán,1621400,Morelia,24816,94.59,1403,5.35,16,0.06,26235
+2026,Enero,377,Michoacán,1620604,Nueva Italia de Ruiz,2171,99.63,7,0.32,1,0.05,2179
+2026,Enero,378,Michoacán,1620508,Paracho de Verduzco,588,86.09,41,6.0,54,7.91,683
+2026,Enero,379,Michoacán,1621000,Pátzcuaro,7650,87.41,876,10.01,226,2.58,8752
+2026,Enero,380,Michoacán,1621403,Puruándiro,467,99.57,2,0.43,0,0.0,469
+2026,Enero,381,Michoacán,1621200,"R, Flores Magón, Lázaro Cárdenas",6317,98.92,37,0.58,32,0.5,6386
+2026,Enero,382,Michoacán,1621100,Sahuayo,5001,96.14,193,3.71,8,0.15,5202
+2026,Enero,383,Michoacán,1621006,Tacámbaro de Codallos,1513,86.26,45,2.57,196,11.17,1754
+2026,Enero,384,Michoacán,1620500,Uruapan del Progreso,9883,74.85,984,7.45,2336,17.69,13203
+2026,Enero,385,Michoacán,1621300,Zacapu,4463,81.12,403,7.32,636,11.56,5502
+2026,Enero,386,Michoacán,1620900,Zamora,9371,97.6,219,2.28,11,0.11,9601
+2026,Enero,387,Michoacán,1620800,Zitácuaro,9089,97.22,209,2.24,51,0.55,9349
+2026,Enero,388,Morelos,1720801,Amacuzac,952,83.8,184,16.2,0,0.0,1136
+2026,Enero,389,Morelos,1720511,Atlatlahucán,822,100.0,0,0.0,0,0.0,822
+2026,Enero,390,Morelos,1720509,Axochiapan,576,100.0,0,0.0,0,0.0,576
+2026,Enero,391,Morelos,1720504,"Cd, Ayala",1607,89.93,153,8.56,27,1.51,1787
+2026,Enero,392,Morelos,1720600,Cuernavaca,15550,83.95,818,4.42,2155,11.63,18523
+2026,Enero,393,Morelos,1720500,"Dr, Rafael Barba Ocampo, Cuautla",16246,100.0,0,0.0,0,0.0,16246
+2026,Enero,394,Morelos,1720602,Emiliano Zapata,1058,91.68,83,7.19,13,1.13,1154
+2026,Enero,395,Morelos,1720603,Jiutepec,4166,97.45,90,2.11,19,0.44,4275
+2026,Enero,396,Morelos,1720800,Jojutla de Juárez,6554,89.72,743,10.17,8,0.11,7305
+2026,Enero,397,Morelos,1720501,Jonacatepec,713,100.0,0,0.0,0,0.0,713
+2026,Enero,398,Morelos,1720512,Ocuituco,475,99.79,1,0.21,0,0.0,476
+2026,Enero,399,Morelos,1720606,Puente de Ixtla,1036,96.1,42,3.9,0,0.0,1078
+2026,Enero,400,Morelos,1720607,"S,E,P,",301,100.0,0,0.0,0,0.0,301
+2026,Enero,401,Morelos,1720608,Temixco,1844,76.39,236,9.78,334,13.84,2414
+2026,Enero,402,Morelos,1720502,Tepalcingo,850,100.0,0,0.0,0,0.0,850
+2026,Enero,403,Morelos,1720609,Tepoztlán,978,98.69,13,1.31,0,0.0,991
+2026,Enero,404,Morelos,1720610,Tetecala,839,83.15,110,10.9,60,5.95,1009
+2026,Enero,405,Morelos,1720508,Tetela del Volcán,381,100.0,0,0.0,0,0.0,381
+2026,Enero,406,Morelos,1720803,Tlaltizapan,933,89.45,104,9.97,6,0.58,1043
+2026,Enero,407,Morelos,1720802,Tlaquiltenango,647,83.81,29,3.76,96,12.44,772
+2026,Enero,408,Morelos,1720503,Tlayacapan,515,99.61,2,0.39,0,0.0,517
+2026,Enero,409,Morelos,1720613,Tres Marías,866,89.28,97,10.0,7,0.72,970
+2026,Enero,410,Morelos,1720614,Xochitepec,1869,73.38,613,24.07,65,2.55,2547
+2026,Enero,411,Morelos,1720804,Xoxocotla,864,100.0,0,0.0,0,0.0,864
+2026,Enero,412,Morelos,1720505,Yautepec,2446,92.62,170,6.44,25,0.95,2641
+2026,Enero,413,Morelos,1720506,Yecapixtla,794,99.87,1,0.13,0,0.0,795
+2026,Enero,414,Morelos,1720805,Zacatepec,1503,94.17,88,5.51,5,0.31,1596
+2026,Enero,415,Morelos,1720507,Zacualpan de Amilpas,798,100.0,0,0.0,0,0.0,798
+2026,Enero,416,Nayarit,1820500,Acaponeta,5356,93.51,364,6.35,8,0.14,5728
+2026,Enero,417,Nayarit,1820601,Ahuacatlán,740,100.0,0,0.0,0,0.0,740
+2026,Enero,418,Nayarit,1820602,Amatlán de Cañas,30,100.0,0,0.0,0,0.0,30
+2026,Enero,419,Nayarit,1820603,Compostela,1320,94.02,23,1.64,61,4.34,1404
+2026,Enero,420,Nayarit,1820600,"Dr, Joaquín Cánovas Puchades,Tepic",14973,95.18,734,4.67,25,0.16,15732
+2026,Enero,421,Nayarit,1820604,Ixtlan del Río,737,96.72,24,3.15,1,0.13,762
+2026,Enero,422,Nayarit,1820607,Jala,244,99.59,1,0.41,0,0.0,245
+2026,Enero,423,Nayarit,1820606,Las Varas,280,100.0,0,0.0,0,0.0,280
+2026,Enero,424,Nayarit,1820609,Peñita de Jaltemba,294,98.99,0,0.0,3,1.01,297
+2026,Enero,425,Nayarit,1820503,Rosamorada,497,91.03,46,8.42,3,0.55,546
+2026,Enero,426,Nayarit,1820504,Ruíz,433,100.0,0,0.0,0,0.0,433
+2026,Enero,427,Nayarit,1820608,San Blas,278,100.0,0,0.0,0,0.0,278
+2026,Enero,428,Nayarit,1820501,San Felipe Aztatán,705,94.5,40,5.36,1,0.13,746
+2026,Enero,429,Nayarit,1820610,San Juan de Abajo,332,97.94,3,0.88,4,1.18,339
+2026,Enero,430,Nayarit,1820616,San Pedro Lagunillas,99,100.0,0,0.0,0,0.0,99
+2026,Enero,431,Nayarit,1820611,Santa María del Oro,164,100.0,0,0.0,0,0.0,164
+2026,Enero,432,Nayarit,1820612,Santiago Ixcuintla,415,93.26,9,2.02,21,4.72,445
+2026,Enero,433,Nayarit,1820505,Tecuala,1278,97.41,31,2.36,3,0.23,1312
+2026,Enero,434,Nayarit,1820400,Tepic,15308,96.8,489,3.09,17,0.11,15814
+2026,Enero,435,Nayarit,1820506,Tuxpan,1438,95.8,30,2.0,33,2.2,1501
+2026,Enero,436,Nayarit,1820613,Villa Hidalgo,607,94.11,6,0.93,32,4.96,645
+2026,Enero,437,Nuevo León,1920401,Aramberri,459,100.0,0,0.0,0,0.0,459
+2026,Enero,438,Nuevo León,1920404,Cadereyta de Jiménez,1345,100.0,0,0.0,0,0.0,1345
+2026,Enero,439,Nuevo León,1920405,"Cd, Anáhuac",410,98.09,8,1.91,0,0.0,418
+2026,Enero,440,Nuevo León,1920424,Cerralvo,76,100.0,0,0.0,0,0.0,76
+2026,Enero,441,Nuevo León,1920400,Constitución,15309,93.96,966,5.93,18,0.11,16293
+2026,Enero,442,Nuevo León,1920407,"Dr, Arroyo",1119,99.29,8,0.71,0,0.0,1127
+2026,Enero,443,Nuevo León,1920427,El Potosí,212,90.6,17,7.26,5,2.14,234
+2026,Enero,444,Nuevo León,1920800,Escobedo,8591,94.24,477,5.23,48,0.53,9116
+2026,Enero,445,Nuevo León,1920408,Galeana,1989,97.5,42,2.06,9,0.44,2040
+2026,Enero,446,Nuevo León,1920410,"Gral, Terán",249,98.42,2,0.79,2,0.79,253
+2026,Enero,447,Nuevo León,1920600,"Guadalupe Col, de Maestros",9499,85.99,557,5.04,991,8.97,11047
+2026,Enero,448,Nuevo León,1920425,Hualahuises,26,100.0,0,0.0,0,0.0,26
+2026,Enero,449,Nuevo León,1920412,Iturbide,38,100.0,0,0.0,0,0.0,38
+2026,Enero,450,Nuevo León,1920500,Linares,2858,96.95,84,2.85,6,0.2,2948
+2026,Enero,451,Nuevo León,1920416,Montemorelos,1666,88.66,68,3.62,145,7.72,1879
+2026,Enero,452,Nuevo León,1920419,Sabinas Hidalgo,1649,87.2,221,11.69,21,1.11,1891
+2026,Enero,453,Nuevo León,1920431,San José de Raíces,141,98.6,2,1.4,0,0.0,143
+2026,Enero,454,Nuevo León,1920403,"U,H,F, Col, Burócratas Federales",1879,99.21,15,0.79,0,0.0,1894
+2026,Enero,455,Nuevo León,1920423,Villa de Santiago,564,100.0,0,0.0,0,0.0,564
+2026,Enero,456,Nuevo León,1920429,Villa Dorada,3119,92.52,209,6.2,43,1.28,3371
+2026,Enero,457,Oaxaca,2020601,Acatlan de Pérez Figueroa,692,99.86,1,0.14,0,0.0,693
+2026,Enero,458,Oaxaca,2020914,Asuncion Nochixtlán,591,90.37,23,3.52,40,6.12,654
+2026,Enero,459,Oaxaca,2020901,Ayutla Mixe,157,96.32,5,3.07,1,0.61,163
+2026,Enero,460,Oaxaca,2020401,"Cd, Ixtepec",2002,85.56,158,6.75,180,7.69,2340
+2026,Enero,461,Oaxaca,2020902,Cuicatlán,32,100.0,0,0.0,0,0.0,32
+2026,Enero,462,Oaxaca,2020406,El Espinal,846,96.8,22,2.52,6,0.69,874
+2026,Enero,463,Oaxaca,2020904,Guelatao de Juárez,606,97.9,11,1.78,2,0.32,619
+2026,Enero,464,Oaxaca,2020700,Huajuapan de León,6812,95.29,217,3.04,120,1.68,7149
+2026,Enero,465,Oaxaca,2020905,Huautla de Jiménez,483,100.0,0,0.0,0,0.0,483
+2026,Enero,466,Oaxaca,2020402,Juchitán de Zaragoza,3219,95.21,70,2.07,92,2.72,3381
+2026,Enero,467,Oaxaca,2020602,Loma Bonita,656,87.47,6,0.8,88,11.73,750
+2026,Enero,468,Oaxaca,2020501,Matías Romero,865,76.35,210,18.53,58,5.12,1133
+2026,Enero,469,Oaxaca,2020906,Miahuatlán de Porfirio Díaz,593,96.74,12,1.96,8,1.31,613
+2026,Enero,470,Oaxaca,2020900,Oaxaca,16187,90.16,1080,6.02,687,3.83,17954
+2026,Enero,471,Oaxaca,2020907,Ocotlán de Morelos,41,97.62,1,2.38,0,0.0,42
+2026,Enero,472,Oaxaca,2021000,Pinotepa Nacional,2656,97.97,49,1.81,6,0.22,2711
+2026,Enero,473,Oaxaca,2020802,Pochutla,497,93.6,14,2.64,20,3.77,531
+2026,Enero,474,Oaxaca,2020800,Puerto Escondido,2673,93.99,91,3.2,80,2.81,2844
+2026,Enero,475,Oaxaca,2020708,Putla Villa de Guerrero,732,91.5,20,2.5,48,6.0,800
+2026,Enero,476,Oaxaca,2020803,Río Grande,309,93.64,20,6.06,1,0.3,330
+2026,Enero,477,Oaxaca,2020400,Salina Cruz,3013,97.48,73,2.36,5,0.16,3091
+2026,Enero,478,Oaxaca,2020504,San Francisco del Mar,180,82.95,17,7.83,20,9.22,217
+2026,Enero,479,Oaxaca,2020604,San Lucas Ojitlán,392,86.53,32,7.06,29,6.4,453
+2026,Enero,480,Oaxaca,2020908,San Pablo Huixtepec,432,99.77,0,0.0,1,0.23,433
+2026,Enero,481,Oaxaca,2020502,San Pedro Tapanatepec,433,96.87,12,2.68,2,0.45,447
+2026,Enero,482,Oaxaca,2020812,Santa Cruz Huatulco,159,98.15,2,1.23,1,0.62,162
+2026,Enero,483,Oaxaca,2020804,Santa Rosa de Lima,183,93.37,10,5.1,3,1.53,196
+2026,Enero,484,Oaxaca,2020404,Santiago Laollaga,322,97.58,8,2.42,0,0.0,330
+2026,Enero,485,Oaxaca,2020506,Santo Domingo Zanatepec,540,98.54,8,1.46,0,0.0,548
+2026,Enero,486,Oaxaca,2020705,Silacayoapam,147,94.23,9,5.77,0,0.0,156
+2026,Enero,487,Oaxaca,2020706,Tamazulapam,949,96.25,31,3.14,6,0.61,986
+2026,Enero,488,Oaxaca,2020500,Tehuantepec,5711,93.39,270,4.42,134,2.19,6115
+2026,Enero,489,Oaxaca,2020911,Telixtlahuaca,701,85.91,7,0.86,108,13.24,816
+2026,Enero,490,Oaxaca,2020605,Temascal,1058,97.33,17,1.56,12,1.1,1087
+2026,Enero,491,Oaxaca,2020910,Teotitlán de Flores Magón,621,89.61,11,1.59,61,8.8,693
+2026,Enero,492,Oaxaca,2020912,Tlacolula de Matamoros,489,98.59,7,1.41,0,0.0,496
+2026,Enero,493,Oaxaca,2021100,Tlaxiaco,1689,87.38,98,5.07,146,7.55,1933
+2026,Enero,494,Oaxaca,2020600,Tuxtepec,5383,94.94,117,2.06,170,3.0,5670
+2026,Enero,495,Oaxaca,2020403,Unión Hidalgo,1037,94.44,58,5.28,3,0.27,1098
+2026,Enero,496,Oaxaca,2020606,Valle Nacional,253,80.06,58,18.35,5,1.58,316
+2026,Enero,497,Puebla,2120500,Acatlán de Osorio,3311,99.31,21,0.63,2,0.06,3334
+2026,Enero,498,Puebla,2121411,Acatzingo de Hidalgo,531,100.0,0,0.0,0,0.0,531
+2026,Enero,499,Puebla,2120600,Atlixco,1941,99.33,6,0.31,7,0.36,1954
+2026,Enero,500,Puebla,2120801,"Cd, Serdán",614,97.31,8,1.27,9,1.43,631
+2026,Enero,501,Puebla,2120602,Chiautla de Tapia,401,98.04,4,0.98,4,0.98,409
+2026,Enero,502,Puebla,2120703,Chignahuapán,662,89.82,10,1.36,65,8.82,737
+2026,Enero,503,Puebla,2121412,Cholula,1357,99.63,3,0.22,2,0.15,1362
+2026,Enero,504,Puebla,2121413,"Col, Magisterial Federal México 68",293,100.0,0,0.0,0,0.0,293
+2026,Enero,505,Puebla,2121416,"Col, Reforma Sur",409,98.08,8,1.92,0,0.0,417
+2026,Enero,506,Puebla,2121001,Cuetzalán del Progreso,586,99.49,3,0.51,0,0.0,589
+2026,Enero,507,Puebla,2120802,Esperanza,438,99.77,1,0.23,0,0.0,439
+2026,Enero,508,Puebla,2120601,Estación Atencingo,293,100.0,0,0.0,0,0.0,293
+2026,Enero,509,Puebla,2120805,Guadalupe Victoria,130,94.89,7,5.11,0,0.0,137
+2026,Enero,510,Puebla,2120700,Huauchinango,3887,83.7,325,7.0,432,9.3,4644
+2026,Enero,511,Puebla,2120901,Huejotzingo,622,99.84,1,0.16,0,0.0,623
+2026,Enero,512,Puebla,2120603,Izúcar de Matamoros,1513,96.49,53,3.38,2,0.13,1568
+2026,Enero,513,Puebla,2121405,Libres,395,100.0,0,0.0,0,0.0,395
+2026,Enero,514,Puebla,2120701,Pahuatlán del Valle,177,100.0,0,0.0,0,0.0,177
+2026,Enero,515,Puebla,2121400,"Puebla, Pue,",20882,99.51,98,0.47,4,0.02,20984
+2026,Enero,516,Puebla,2121406,San Juan Ixcaquixtla,638,98.31,10,1.54,1,0.15,649
+2026,Enero,517,Puebla,2120900,San Martín Texmelucan,2520,93.68,53,1.97,117,4.35,2690
+2026,Enero,518,Puebla,2121407,Tecamachalco,712,71.2,17,1.7,271,27.1,1000
+2026,Enero,519,Puebla,2120800,Tehuacán,7447,87.66,613,7.22,435,5.12,8495
+2026,Enero,520,Puebla,2121408,Tepeaca,877,99.55,4,0.45,0,0.0,881
+2026,Enero,521,Puebla,2120704,Tetela de Ocampo,225,100.0,0,0.0,0,0.0,225
+2026,Enero,522,Puebla,2121000,Teziutlán,6411,90.77,438,6.2,214,3.03,7063
+2026,Enero,523,Puebla,2121004,Tlatlauquitepec,1786,96.8,47,2.55,12,0.65,1845
+2026,Enero,524,Puebla,2121414,"U,H, Fovissste San Roque",706,98.19,8,1.11,5,0.7,719
+2026,Enero,525,Puebla,2121417,"U,H, Fovissste Villa Verde",437,99.77,1,0.23,0,0.0,438
+2026,Enero,526,Puebla,2121404,Villa Rafael Lara Grajales,24,75.0,4,12.5,4,12.5,32
+2026,Enero,527,Puebla,2120702,Xicotepec de Juárez,764,79.01,49,5.07,154,15.93,967
+2026,Enero,528,Puebla,2121006,Zacapoaxtla,954,95.4,42,4.2,4,0.4,1000
+2026,Enero,529,Puebla,2120705,Zacatlán,986,98.9,11,1.1,0,0.0,997
+2026,Enero,530,Puebla,2121007,Zaragoza,712,76.89,33,3.56,181,19.55,926
+2026,Enero,531,Queretaro,2220503,Amealco,671,94.77,25,3.53,12,1.69,708
+2026,Enero,532,Queretaro,2220519,Azteca Iii,3248,97.65,78,2.35,0,0.0,3326
+2026,Enero,533,Queretaro,2220505,Cadereyta de Montes,413,99.28,2,0.48,1,0.24,416
+2026,Enero,534,Queretaro,2220518,"Col, Satélite",3195,92.29,214,6.18,53,1.53,3462
+2026,Enero,535,Queretaro,2220507,Ezequiel Montes,539,100.0,0,0.0,0,0.0,539
+2026,Enero,536,Queretaro,2220508,Jalpan de Serra,1360,93.79,35,2.41,55,3.79,1450
+2026,Enero,537,Queretaro,2220516,Pedro Escobedo,843,99.88,1,0.12,0,0.0,844
+2026,Enero,538,Queretaro,2220500,Querétaro,15816,89.5,1822,10.31,33,0.19,17671
+2026,Enero,539,Queretaro,2220600,Querétaro,12954,99.95,3,0.02,3,0.02,12960
+2026,Enero,540,Queretaro,2220515,San Juan del Río,6352,95.81,200,3.02,78,1.18,6630
+2026,Enero,541,Queretaro,2220513,Tequisquiapan,611,74.88,95,11.64,110,13.48,816
+2026,Enero,542,Queretaro,2220514,Tolimán,169,100.0,0,0.0,0,0.0,169
+2026,Enero,543,Queretaro,2220506,Villa Colón,499,100.0,0,0.0,0,0.0,499
+2026,Enero,544,Quintana Roo,2320403,Bakalar,706,92.89,54,7.11,0,0.0,760
+2026,Enero,545,Quintana Roo,2320500,"Cd, Cancún",8452,94.5,467,5.22,25,0.28,8944
+2026,Enero,546,Quintana Roo,2320400,Chetumal,3213,96.84,100,3.01,5,0.15,3318
+2026,Enero,547,Quintana Roo,2320700,Clidda,10937,93.65,443,3.79,298,2.55,11678
+2026,Enero,548,Quintana Roo,2320600,Cozumel,2897,93.78,184,5.96,8,0.26,3089
+2026,Enero,549,Quintana Roo,2320401,Felipe Carrillo Puerto,1287,98.55,6,0.46,13,1.0,1306
+2026,Enero,550,Quintana Roo,2320502,Isla Mujeres,329,93.47,4,1.14,19,5.4,352
+2026,Enero,551,Quintana Roo,2320402,"José Ma, Morelos",578,96.66,19,3.18,1,0.17,598
+2026,Enero,552,Quintana Roo,2320501,Kantunilkin,345,100.0,0,0.0,0,0.0,345
+2026,Enero,553,Quintana Roo,2320503,Playa del Carmen,1219,80.73,186,12.32,105,6.95,1510
+2026,Enero,554,San Luis Potosi,2420801,Axtla de Terrazas,848,84.38,67,6.67,90,8.96,1005
+2026,Enero,555,San Luis Potosi,2420901,Cárdenas,1374,98.71,18,1.29,0,0.0,1392
+2026,Enero,556,San Luis Potosi,2420604,"Cd, Charcas",727,97.32,13,1.74,7,0.94,747
+2026,Enero,557,San Luis Potosi,2420902,"Cd, del Maíz",758,97.55,16,2.06,3,0.39,777
+2026,Enero,558,San Luis Potosi,2420500,"Cd, Valles",10259,95.3,368,3.42,138,1.28,10765
+2026,Enero,559,San Luis Potosi,2420603,Cerritos,736,99.86,1,0.14,0,0.0,737
+2026,Enero,560,San Luis Potosi,2420601,"Col, Burócratas",8090,99.89,6,0.07,3,0.04,8099
+2026,Enero,561,San Luis Potosi,2420600,"Dr, Pedro Bárcena Hiriart, S,L,P,",25450,86.98,1108,3.79,2703,9.24,29261
+2026,Enero,562,San Luis Potosi,2420502,Ébano,953,96.07,16,1.61,23,2.32,992
+2026,Enero,563,San Luis Potosi,2420700,Matehuala,9225,98.19,167,1.78,3,0.03,9395
+2026,Enero,564,San Luis Potosi,2420900,Ríoverde,8503,91.88,671,7.25,80,0.86,9254
+2026,Enero,565,San Luis Potosi,2420605,Salinas de Hidalgo,745,98.94,7,0.93,1,0.13,753
+2026,Enero,566,San Luis Potosi,2420400,"San Luis Potosí, S,L,P,",8396,99.33,56,0.66,1,0.01,8453
+2026,Enero,567,San Luis Potosi,2420609,Soledad de Graciano Sánchez,3305,94.92,159,4.57,18,0.52,3482
+2026,Enero,568,San Luis Potosi,2420800,Tamazunchale,4633,89.79,329,6.38,198,3.84,5160
+2026,Enero,569,San Luis Potosi,2420510,Tancanhuitz de Santos,1028,98.75,9,0.86,4,0.38,1041
+2026,Enero,570,San Luis Potosi,2420504,Tanquian de Escobedo,913,98.7,10,1.08,2,0.22,925
+2026,Enero,571,San Luis Potosi,2420607,Villa Hidalgo,127,97.69,2,1.54,1,0.77,130
+2026,Enero,572,San Luis Potosi,2420505,Xilitla,323,99.38,2,0.62,0,0.0,325
+2026,Enero,573,Sinaloa,2520501,Ahome,1020,100.0,0,0.0,0,0.0,1020
+2026,Enero,574,Sinaloa,2520601,Angostura,908,94.39,40,4.16,14,1.46,962
+2026,Enero,575,Sinaloa,2520602,Badiraguato,313,99.68,1,0.32,0,0.0,314
+2026,Enero,576,Sinaloa,2520504,Choix,621,99.52,2,0.32,1,0.16,624
+2026,Enero,577,Sinaloa,2520615,"Col, S,T,A,S,E,",3219,97.43,79,2.39,6,0.18,3304
+2026,Enero,578,Sinaloa,2520401,Concordia,1098,98.92,8,0.72,4,0.36,1110
+2026,Enero,579,Sinaloa,2520603,Cosalá,534,99.44,3,0.56,0,0.0,537
+2026,Enero,580,Sinaloa,2520614,Costa Rica,1072,99.72,2,0.19,1,0.09,1075
+2026,Enero,581,Sinaloa,2520600,Culiacán,16778,95.28,790,4.49,42,0.24,17610
+2026,Enero,582,Sinaloa,2520505,El Carrizo,1455,98.11,24,1.62,4,0.27,1483
+2026,Enero,583,Sinaloa,2520604,El Dorado,859,99.88,1,0.12,0,0.0,860
+2026,Enero,584,Sinaloa,2520506,El Fuerte,3126,96.13,103,3.17,23,0.71,3252
+2026,Enero,585,Sinaloa,2520403,El Rosario,3880,92.58,299,7.13,12,0.29,4191
+2026,Enero,586,Sinaloa,2520404,Escuinapa,4272,94.33,93,2.05,164,3.62,4529
+2026,Enero,587,Sinaloa,2520503,Estación Bamoa,512,98.84,3,0.58,3,0.58,518
+2026,Enero,588,Sinaloa,2520606,Estación la Cruz,3487,89.82,231,5.95,164,4.22,3882
+2026,Enero,589,Sinaloa,2520507,Estación Naranjo,1170,96.14,37,3.04,10,0.82,1217
+2026,Enero,590,Sinaloa,2520613,Gato de Lara,342,100.0,0,0.0,0,0.0,342
+2026,Enero,591,Sinaloa,2520510,"Gral, Juan José Rios",1577,80.71,56,2.87,321,16.43,1954
+2026,Enero,592,Sinaloa,2520605,Guamúchil,3162,88.42,111,3.1,303,8.47,3576
+2026,Enero,593,Sinaloa,2520508,Guasave,7171,96.8,234,3.16,3,0.04,7408
+2026,Enero,594,Sinaloa,2520509,Higuera de Zaragoza,1435,100.0,0,0.0,0,0.0,1435
+2026,Enero,595,Sinaloa,2520407,La Esperanza,3841,81.64,186,3.95,678,14.41,4705
+2026,Enero,596,Sinaloa,2520500,Los Mochis,16076,95.54,720,4.28,30,0.18,16826
+2026,Enero,597,Sinaloa,2520400,Mazatlán,17351,83.0,2378,11.38,1175,5.62,20904
+2026,Enero,598,Sinaloa,2520607,Mocorito,1178,97.6,19,1.57,10,0.83,1207
+2026,Enero,599,Sinaloa,2520608,Navolato,1673,96.93,36,2.09,17,0.98,1726
+2026,Enero,600,Sinaloa,2520514,Ocoroni,526,100.0,0,0.0,0,0.0,526
+2026,Enero,601,Sinaloa,2520609,Pericos,783,100.0,0,0.0,0,0.0,783
+2026,Enero,602,Sinaloa,2520610,Quila,604,76.84,20,2.54,162,20.61,786
+2026,Enero,603,Sinaloa,2520512,San Blas,707,100.0,0,0.0,0,0.0,707
+2026,Enero,604,Sinaloa,2520405,San Ignacio,1065,89.8,13,1.1,108,9.11,1186
+2026,Enero,605,Sinaloa,2520513,Sinaloa de Leyva,2424,90.15,214,7.96,51,1.9,2689
+2026,Enero,606,Sinaloa,2520612,"U,H, Fovissste Catra (Casa del Trabajador)",7380,87.97,612,7.3,397,4.73,8389
+2026,Enero,607,Sonora,2621201,Aconchi (Baviacora),256,100.0,0,0.0,0,0.0,256
+2026,Enero,608,Sonora,2621506,Agua Prieta,1795,96.87,51,2.75,7,0.38,1853
+2026,Enero,609,Sonora,2620601,Alamos,251,92.28,3,1.1,18,6.62,272
+2026,Enero,610,Sonora,2620602,Bacobampo,766,92.85,47,5.7,12,1.45,825
+2026,Enero,611,Sonora,2621501,Caborca,1421,81.95,68,3.92,245,14.13,1734
+2026,Enero,612,Sonora,2621509,Cananea,1466,99.66,5,0.34,0,0.0,1471
+2026,Enero,613,Sonora,2621202,Carbo,244,100.0,0,0.0,0,0.0,244
+2026,Enero,614,Sonora,2621502,"Cd, Magdalena de Kino",484,100.0,0,0.0,0,0.0,484
+2026,Enero,615,Sonora,2620500,"Cd, Obregón",11788,92.65,876,6.89,59,0.46,12723
+2026,Enero,616,Sonora,2621203,Cumpas,99,100.0,0,0.0,0,0.0,99
+2026,Enero,617,Sonora,2620400,"Dr, Fernando Ocaranza, Hermosillo",7139,94.29,421,5.56,11,0.15,7571
+2026,Enero,618,Sonora,2620801,Empalme,1974,86.13,118,5.15,200,8.73,2292
+2026,Enero,619,Sonora,2620501,Estación Esperanza,555,88.66,18,2.88,53,8.47,626
+2026,Enero,620,Sonora,2620502,Estación Vicam,448,90.87,21,4.26,24,4.87,493
+2026,Enero,621,Sonora,2620604,Etchojoa,711,98.61,9,1.25,1,0.14,721
+2026,Enero,622,Sonora,2620800,Guaymas,5615,86.64,821,12.67,45,0.69,6481
+2026,Enero,623,Sonora,2621200,Hermosillo,14419,95.53,651,4.31,24,0.16,15094
+2026,Enero,624,Sonora,2620603,Huatabampo,1551,97.61,36,2.27,2,0.13,1589
+2026,Enero,625,Sonora,2621504,Imuris,372,97.64,8,2.1,1,0.26,381
+2026,Enero,626,Sonora,2621210,Mazatán,332,100.0,0,0.0,0,0.0,332
+2026,Enero,627,Sonora,2621204,Moctezuma,368,98.66,5,1.34,0,0.0,373
+2026,Enero,628,Sonora,2620600,Navojoa,10991,89.03,1341,10.86,13,0.11,12345
+2026,Enero,629,Sonora,2621500,Nogales,5526,91.28,508,8.39,20,0.33,6054
+2026,Enero,630,Sonora,2621207,Poblado Miguel Alemán,232,100.0,0,0.0,0,0.0,232
+2026,Enero,631,Sonora,2621101,Puerto Peñasco,1580,98.44,25,1.56,0,0.0,1605
+2026,Enero,632,Sonora,2621206,Sahuaripa,333,100.0,0,0.0,0,0.0,333
+2026,Enero,633,Sonora,2621100,San Luís Río Colorado,6112,99.22,42,0.68,6,0.1,6160
+2026,Enero,634,Sonora,2621503,Santa Ana,341,100.0,0,0.0,0,0.0,341
+2026,Enero,635,Sonora,2621102,Sonoyta,309,96.87,6,1.88,4,1.25,319
+2026,Enero,636,Sonora,2621208,"U,H, Fovissste 1 Hermosillo",1151,95.84,45,3.75,5,0.42,1201
+2026,Enero,637,Sonora,2621205,Ures,537,98.35,1,0.18,8,1.47,546
+2026,Enero,638,Sonora,2620503,Villa Juárez,295,94.25,9,2.88,9,2.88,313
+2026,Enero,639,Tabasco,2720601,Balancán de Domínguez,965,91.21,36,3.4,57,5.39,1058
+2026,Enero,640,Tabasco,2720500,Cárdenas,4566,94.46,244,5.05,24,0.5,4834
+2026,Enero,641,Tabasco,2720600,"Casablanca, Villahermosa",17256,93.5,803,4.35,397,2.15,18456
+2026,Enero,642,Tabasco,2720602,Comalcalco,2232,83.63,131,4.91,306,11.46,2669
+2026,Enero,643,Tabasco,2720603,Cunduacán,1111,99.82,1,0.09,1,0.09,1113
+2026,Enero,644,Tabasco,2720618,El Triunfo,439,100.0,0,0.0,0,0.0,439
+2026,Enero,645,Tabasco,2720604,Emiliano Zapata,1007,100.0,0,0.0,0,0.0,1007
+2026,Enero,646,Tabasco,2720605,Frontera Centla,1650,94.45,37,2.12,60,3.43,1747
+2026,Enero,647,Tabasco,2720606,Huimanguillo,1186,97.61,28,2.3,1,0.08,1215
+2026,Enero,648,Tabasco,2720607,Jalpa de Méndez,2477,93.65,161,6.09,7,0.26,2645
+2026,Enero,649,Tabasco,2720608,Macuspana,1824,96.87,27,1.43,32,1.7,1883
+2026,Enero,650,Tabasco,2720613,Nacajuca,1439,98.23,25,1.71,1,0.07,1465
+2026,Enero,651,Tabasco,2720609,Paraíso,1312,98.5,16,1.2,4,0.3,1332
+2026,Enero,652,Tabasco,2720615,Tacotalpa,753,99.87,0,0.0,1,0.13,754
+2026,Enero,653,Tabasco,2720610,Teapa,1008,92.65,25,2.3,55,5.06,1088
+2026,Enero,654,Tabasco,2720611,Tenosique de Pino Suárez,625,97.2,11,1.71,7,1.09,643
+2026,Enero,655,Tabasco,2720612,Villa Benito Juárez (Cárdenas),451,99.56,1,0.22,1,0.22,453
+2026,Enero,656,Tabasco,2720400,Villahermosa,8109,91.81,424,4.8,299,3.39,8832
+2026,Enero,657,Tamaulipas,2820401,Abasolo,449,98.68,2,0.44,4,0.88,455
+2026,Enero,658,Tamaulipas,2820800,"Agosto 12, Nuevo Laredo",7961,95.16,397,4.75,8,0.1,8366
+2026,Enero,659,Tamaulipas,2821103,Altamira,1670,97.26,47,2.74,0,0.0,1717
+2026,Enero,660,Tamaulipas,2820601,"Cd, Camargo",364,95.54,15,3.94,2,0.52,381
+2026,Enero,661,Tamaulipas,2820602,"Cd, Gustavo Díaz Ordaz",866,99.43,5,0.57,0,0.0,871
+2026,Enero,662,Tamaulipas,2821000,"Cd, Mante",4544,90.18,132,2.62,363,7.2,5039
+2026,Enero,663,Tamaulipas,2820605,"Cd, Mier",96,100.0,0,0.0,0,0.0,96
+2026,Enero,664,Tamaulipas,2820604,"Cd, Miguel Alemán",706,99.72,1,0.14,1,0.14,708
+2026,Enero,665,Tamaulipas,2820400,"Cd, Victoria",5608,99.98,1,0.02,0,0.0,5609
+2026,Enero,666,Tamaulipas,2821400,"Cd, Victoria",15097,95.82,621,3.94,37,0.23,15755
+2026,Enero,667,Tamaulipas,2820701,Control,803,98.89,9,1.11,0,0.0,812
+2026,Enero,668,Tamaulipas,2820600,"Dr, Baudelio Villanueva, Reynosa",11300,87.07,1260,9.71,418,3.22,12978
+2026,Enero,669,Tamaulipas,2820700,"Dr, Manuel F, Rodriguez, Matamoros",7841,98.07,143,1.79,11,0.14,7995
+2026,Enero,670,Tamaulipas,2820405,Hidalgo,384,100.0,0,0.0,0,0.0,384
+2026,Enero,671,Tamaulipas,2820403,Jaumave,442,100.0,0,0.0,0,0.0,442
+2026,Enero,672,Tamaulipas,2820406,Llera de Canales,613,97.77,13,2.07,1,0.16,627
+2026,Enero,673,Tamaulipas,2821001,Los Aztecas,345,100.0,0,0.0,0,0.0,345
+2026,Enero,674,Tamaulipas,2820801,"Nueva Cd, Guerrero",121,96.8,4,3.2,0,0.0,125
+2026,Enero,675,Tamaulipas,2821002,Ocampo,156,98.73,1,0.63,1,0.63,158
+2026,Enero,676,Tamaulipas,2820408,Padilla,769,85.92,99,11.06,27,3.02,895
+2026,Enero,677,Tamaulipas,2820900,Río Bravo,4072,94.02,242,5.59,17,0.39,4331
+2026,Enero,678,Tamaulipas,2820703,San Fernando,1023,90.29,46,4.06,64,5.65,1133
+2026,Enero,679,Tamaulipas,2820404,Santander Jiménez,284,99.65,1,0.35,0,0.0,285
+2026,Enero,680,Tamaulipas,2820412,Soto la Marina,459,99.57,0,0.0,2,0.43,461
+2026,Enero,681,Tamaulipas,2820500,Tampico,9987,84.34,1780,15.03,74,0.62,11841
+2026,Enero,682,Tamaulipas,2821100,Tampico,10033,94.5,541,5.1,43,0.41,10617
+2026,Enero,683,Tamaulipas,2820409,Tula,311,99.04,3,0.96,0,0.0,314
+2026,Enero,684,Tamaulipas,2821102,"U,H,F, Las Arboledas",192,100.0,0,0.0,0,0.0,192
+2026,Enero,685,Tamaulipas,2820702,Valle Hermoso,1206,95.34,23,1.82,36,2.85,1265
+2026,Enero,686,Tamaulipas,2821101,Villa Aldama,1459,99.93,1,0.07,0,0.0,1460
+2026,Enero,687,Tamaulipas,2821003,Villa González,926,95.37,12,1.24,33,3.4,971
+2026,Enero,688,Tamaulipas,2821004,Villa Xicoténcatl,741,95.12,15,1.93,23,2.95,779
+2026,Enero,689,Tamaulipas,2820410,Villagrán,165,96.49,2,1.17,4,2.34,171
+2026,Enero,690,Tlaxcala,2920401,Apizaco,4641,81.56,203,3.57,846,14.87,5690
+2026,Enero,691,Tlaxcala,2920402,Calpulalpan,1422,85.1,55,3.29,194,11.61,1671
+2026,Enero,692,Tlaxcala,2920403,Huamantla,2471,94.53,117,4.48,26,0.99,2614
+2026,Enero,693,Tlaxcala,2920500,Tlaxcala,13156,93.51,750,5.33,163,1.16,14069
+2026,Enero,694,Tlaxcala,2920400,"Tlaxcala, Tlax,",12839,94.2,788,5.78,2,0.01,13629
+2026,Enero,695,Tlaxcala,2920404,Zacatelco,4057,96.14,147,3.48,16,0.38,4220
+2026,Enero,696,Veracruz,3022000,Acayucán,3046,93.46,84,2.58,129,3.96,3259
+2026,Enero,697,Veracruz,3022301,Alvarado,819,91.3,19,2.12,59,6.58,897
+2026,Enero,698,Veracruz,3020912,"Cd, Miguel Alemán",1031,95.55,25,2.32,23,2.13,1079
+2026,Enero,699,Veracruz,3022306,"Cd, José Cardel",515,97.72,11,2.09,1,0.19,527
+2026,Enero,700,Veracruz,3020808,Cerro Azul,1517,90.24,131,7.79,33,1.96,1681
+2026,Enero,701,Veracruz,3020805,Chicontepec de Tejeda,421,99.53,1,0.24,1,0.24,423
+2026,Enero,702,Veracruz,3020401,Coatepec,715,100.0,0,0.0,0,0.0,715
+2026,Enero,703,Veracruz,3021000,Coatzacoalcos,6890,95.72,270,3.75,38,0.53,7198
+2026,Enero,704,Veracruz,3020600,Córdoba,6065,92.06,417,6.33,106,1.61,6588
+2026,Enero,705,Veracruz,3020911,Cosamaloapan de Carpio,1649,95.26,55,3.18,27,1.56,1731
+2026,Enero,706,Veracruz,3020905,Gutiérrez Zamora,1024,100.0,0,0.0,0,0.0,1024
+2026,Enero,707,Veracruz,3022300,Heroica de Veracruz (Cóyol),11898,84.43,854,6.06,1340,9.51,14092
+2026,Enero,708,Veracruz,3020601,Huatusco de Chicuéllar,953,98.25,6,0.62,11,1.13,970
+2026,Enero,709,Veracruz,3020906,Huayacocotla,215,98.62,1,0.46,2,0.92,218
+2026,Enero,710,Veracruz,3021003,Las Choapas,1099,100.0,0,0.0,0,0.0,1099
+2026,Enero,711,Veracruz,3021304,Lerdo de Tejada,697,99.29,4,0.57,1,0.14,702
+2026,Enero,712,Veracruz,3021600,Martínez de la Torre,3192,94.86,129,3.83,44,1.31,3365
+2026,Enero,713,Veracruz,3021400,Minatitlán,5568,97.19,90,1.57,71,1.24,5729
+2026,Enero,714,Veracruz,3021603,Misantla,615,98.87,4,0.64,3,0.48,622
+2026,Enero,715,Veracruz,3020809,Naranjos,3248,98.22,54,1.63,5,0.15,3307
+2026,Enero,716,Veracruz,3020700,Orizaba,9882,92.72,763,7.16,13,0.12,10658
+2026,Enero,717,Veracruz,3020811,Pánuco,2917,97.2,75,2.5,9,0.3,3001
+2026,Enero,718,Veracruz,3020909,Papantla,906,97.73,8,0.86,13,1.4,927
+2026,Enero,719,Veracruz,3020402,Perote,1389,96.73,47,3.27,0,0.0,1436
+2026,Enero,720,Veracruz,3021305,Playa Vicente,376,100.0,0,0.0,0,0.0,376
+2026,Enero,721,Veracruz,3020900,Poza Rica de Hidalgo,7946,98.18,115,1.42,32,0.4,8093
+2026,Enero,722,Veracruz,3021300,San Andrés Tuxtla,3097,98.57,45,1.43,0,0.0,3142
+2026,Enero,723,Veracruz,3021306,Santiago Tuxtla,427,98.84,4,0.93,1,0.23,432
+2026,Enero,724,Veracruz,3020803,Tantoyuca,2793,96.54,99,3.42,1,0.03,2893
+2026,Enero,725,Veracruz,3020605,Tierra Blanca,1318,97.27,32,2.36,5,0.37,1355
+2026,Enero,726,Veracruz,3021605,Tlapacoyán,184,100.0,0,0.0,0,0.0,184
+2026,Enero,727,Veracruz,3020800,Tuxpan,8392,94.43,316,3.56,179,2.01,8887
+2026,Enero,728,Veracruz,3020400,Xalapa,23131,96.0,943,3.91,21,0.09,24095
+2026,Enero,729,Veracruz,3020702,Zongolica,674,96.84,15,2.16,7,1.01,696
+2026,Enero,730,Yucatán,3120103,Dzidzantún,1710,96.77,51,2.89,6,0.34,1767
+2026,Enero,731,Yucatán,3120105,Izamal,1193,73.46,25,1.54,406,25.0,1624
+2026,Enero,732,Yucatán,3120106,Maxcanú,1048,86.47,33,2.72,131,10.81,1212
+2026,Enero,733,Yucatán,3120400,Mérida,2793,99.82,4,0.14,1,0.04,2798
+2026,Enero,734,Yucatán,3120100,"Mérida (Col, Lindavista)",34681,96.04,894,2.48,536,1.48,36111
+2026,Enero,735,Yucatán,3120107,Motul de Felipe Carrillo Puerto,1649,99.16,5,0.3,9,0.54,1663
+2026,Enero,736,Yucatán,3120108,Muna de Leopoldo Arana Cabrera,621,97.64,13,2.04,2,0.31,636
+2026,Enero,737,Yucatán,3120109,Oxkutzcab,1008,96.46,35,3.35,2,0.19,1045
+2026,Enero,738,Yucatán,3120110,Peto,1062,72.54,35,2.39,367,25.07,1464
+2026,Enero,739,Yucatán,3120102,Progreso,1996,84.79,45,1.91,313,13.3,2354
+2026,Enero,740,Yucatán,3120111,Tekax de Álvaro Obregón,2931,99.76,5,0.17,2,0.07,2938
+2026,Enero,741,Yucatán,3120112,Ticul,3954,100.0,0,0.0,0,0.0,3954
+2026,Enero,742,Yucatán,3120114,Tixkokob,1437,96.12,39,2.61,19,1.27,1495
+2026,Enero,743,Yucatán,3120113,Tizimín,2448,98.83,22,0.89,7,0.28,2477
+2026,Enero,744,Yucatán,3120101,"U,H,F, San Carlos",1509,98.37,22,1.43,3,0.2,1534
+2026,Enero,745,Yucatán,3120115,Valladolid,3700,97.16,84,2.21,24,0.63,3808
+2026,Enero,746,Zacatecas,3220501,Cañitas de Felipe Pescador,72,100.0,0,0.0,0,0.0,72
+2026,Enero,747,Zacatecas,3220433,"Cd, Cuauhtémoc",736,98.0,15,2.0,0,0.0,751
+2026,Enero,748,Zacatecas,3220506,Chalchihuites,318,99.07,3,0.93,0,0.0,321
+2026,Enero,749,Zacatecas,3220404,Concepción del Oro,229,99.57,1,0.43,0,0.0,230
+2026,Enero,750,Zacatecas,3220408,Estancia de Animas,444,100.0,0,0.0,0,0.0,444
+2026,Enero,751,Zacatecas,3220500,Fresnillo,9360,89.54,690,6.6,404,3.86,10454
+2026,Enero,752,Zacatecas,3220600,Guadalupe,10909,86.03,349,2.75,1423,11.22,12681
+2026,Enero,753,Zacatecas,3220425,Hacienda Troncoso,584,91.97,26,4.09,25,3.94,635
+2026,Enero,754,Zacatecas,3220409,Jalpa,708,99.86,1,0.14,0,0.0,709
+2026,Enero,755,Zacatecas,3220410,Jérez,2986,82.35,78,2.15,562,15.5,3626
+2026,Enero,756,Zacatecas,3220511,Juan Aldama,885,93.16,5,0.53,60,6.32,950
+2026,Enero,757,Zacatecas,3220412,Juchipila,952,99.69,1,0.1,2,0.21,955
+2026,Enero,758,Zacatecas,3220413,Loreto,2301,96.16,85,3.55,7,0.29,2393
+2026,Enero,759,Zacatecas,3220414,Luis Moya,505,100.0,0,0.0,0,0.0,505
+2026,Enero,760,Zacatecas,3220415,Monte Escobedo,261,100.0,0,0.0,0,0.0,261
+2026,Enero,761,Zacatecas,3220516,Nieves,239,100.0,0,0.0,0,0.0,239
+2026,Enero,762,Zacatecas,3220434,Nochistlán,873,100.0,0,0.0,0,0.0,873
+2026,Enero,763,Zacatecas,3220417,Ojocaliente,1696,98.43,12,0.7,15,0.87,1723
+2026,Enero,764,Zacatecas,3220418,Pinos,636,99.69,0,0.0,2,0.31,638
+2026,Enero,765,Zacatecas,3220519,Río Grande,2840,93.76,178,5.88,11,0.36,3029
+2026,Enero,766,Zacatecas,3220520,Saín Alto,749,92.47,55,6.79,6,0.74,810
+2026,Enero,767,Zacatecas,3220521,Sombrerete,1309,84.67,109,7.05,128,8.28,1546
+2026,Enero,768,Zacatecas,3220422,Tabasco,878,100.0,0,0.0,0,0.0,878
+2026,Enero,769,Zacatecas,3220423,Teúl de González Ortega,150,96.77,4,2.58,1,0.65,155
+2026,Enero,770,Zacatecas,3220424,Tlaltenango de Sánchez Román,497,98.81,5,0.99,1,0.2,503
+2026,Enero,771,Zacatecas,3220526,Valparaiso,1345,91.25,19,1.29,110,7.46,1474
+2026,Enero,772,Zacatecas,3220402,Víctor Calera Rosales,945,100.0,0,0.0,0,0.0,945
+2026,Enero,773,Zacatecas,3220440,Villa García,219,100.0,0,0.0,0,0.0,219
+2026,Enero,774,Zacatecas,3220429,Villanueva,757,99.74,2,0.26,0,0.0,759
+2026,Enero,775,Zacatecas,3220700,Zacatecas,11382,95.68,369,3.1,145,1.22,11896
+2026,Enero,776,Zacatecas,3220400,"Zacatecas, Zac,",11541,99.97,3,0.03,1,0.01,11545
+2026,Enero,777,Zona Norte,9120600,Aragón,12742,82.63,676,4.38,2003,12.99,15421
+2026,Enero,778,Zona Norte,9121100,Cinco de Febrero,3137,98.59,22,0.69,23,0.72,3182
+2026,Enero,779,Zona Norte,9120800,"Cto, de Cirugia Amb, 1º de Octubre",984,99.9,0,0.0,1,0.1,985
+2026,Enero,780,Zona Norte,9122000,"Dr, Honorato Villa Esp, Dentales",164,100.0,0,0.0,0,0.0,164
+2026,Enero,781,Zona Norte,9121400,"Dr, Javier Domínguez Estrada, Chapultepec",4078,99.95,1,0.02,1,0.02,4080
+2026,Enero,782,Zona Norte,9120700,Guadalupe,6406,74.59,596,6.94,1586,18.47,8588
+2026,Enero,783,Zona Norte,9121700,Guerrero,6226,96.45,225,3.49,4,0.06,6455
+2026,Enero,784,Zona Norte,9120500,"Gustavo A, Madero",9567,76.71,736,5.9,2169,17.39,12472
+2026,Enero,785,Zona Norte,9121000,Indianilla,3885,98.21,63,1.59,8,0.2,3956
+2026,Enero,786,Zona Norte,9121200,Juárez,5939,96.73,191,3.11,10,0.16,6140
+2026,Enero,787,Zona Norte,9122100,Neuropsiquiatría,6097,100.0,0,0.0,0,0.0,6097
+2026,Enero,788,Zona Norte,9121600,Peralvillo,4299,94.15,254,5.56,13,0.28,4566
+2026,Enero,789,Zona Norte,9121900,Perú,3084,97.53,76,2.4,2,0.06,3162
+2026,Enero,790,Zona Norte,9121300,San Antonio Abad,6158,93.25,437,6.62,9,0.14,6604
+2026,Enero,791,Zona Norte,9121800,Santa María,6297,84.12,440,5.88,749,10.01,7486
+2026,Enero,792,Zona Oriente,9220400,Balbuena,15170,97.0,419,2.68,50,0.32,15639
+2026,Enero,793,Zona Oriente,9221200,Ermita Zaragoza,12649,98.64,163,1.27,11,0.09,12823
+2026,Enero,794,Zona Oriente,9221000,"Gral, José Maria Morelos y Pavón",9352,99.49,43,0.46,5,0.05,9400
+2026,Enero,795,Zona Oriente,9220900,Iztapalapa I,12902,96.98,399,3.0,3,0.02,13304
+2026,Enero,796,Zona Oriente,9221100,Iztapalapa Ii,12653,96.97,386,2.96,10,0.08,13049
+2026,Enero,797,Zona Oriente,9221400,Leonardo y Nicolás Bravo,3970,100.0,0,0.0,0,0.0,3970
+2026,Enero,798,Zona Oriente,9220700,Moctezuma,12865,96.96,394,2.97,9,0.07,13268
+2026,Enero,799,Zona Oriente,9220500,Morelos,7506,93.54,514,6.41,4,0.05,8024
+2026,Enero,800,Zona Oriente,9220600,Oriente,16717,83.17,735,3.66,2648,13.17,20100
+2026,Enero,801,Zona Poniente,9420700,Azcapotzalco,10666,94.62,605,5.37,1,0.01,11272
+2026,Enero,802,Zona Poniente,9421205,Cuajimalpa,5890,92.8,426,6.71,31,0.49,6347
+2026,Enero,803,Zona Poniente,9420400,Cuitláhuac,16591,95.57,732,4.22,37,0.21,17360
+2026,Enero,804,Zona Poniente,9421100,"Dr, Alberto Pisanty Ovadia",5146,99.94,2,0.04,1,0.02,5149
+2026,Enero,805,Zona Poniente,9420500,"Dr, Fernando Quiroz Gutiérrez",20996,98.98,214,1.01,3,0.01,21213
+2026,Enero,806,Zona Poniente,9420800,Legaria,6393,84.42,602,7.95,578,7.63,7573
+2026,Enero,807,Zona Poniente,9420600,Marina Nacional,5715,94.26,345,5.69,3,0.05,6063
+2026,Enero,808,Zona Poniente,9421200,Observatorio,6637,96.36,245,3.56,6,0.09,6888
+2026,Enero,809,Zona Poniente,9421400,Revolución,10787,87.96,954,7.78,523,4.26,12264
+2026,Enero,810,Zona Poniente,9420900,Tacuba,10968,96.22,291,2.55,140,1.23,11399
+2026,Enero,811,Zona Sur,9320700,Churubusco,7156,98.46,112,1.54,0,0.0,7268
+2026,Enero,812,Zona Sur,9321200,Coyoacán,10497,90.17,498,4.28,646,5.55,11641
+2026,Enero,813,Zona Sur,9320600,Del Valle,7815,95.61,354,4.33,5,0.06,8174
+2026,Enero,814,Zona Sur,9321000,División del Norte,9953,96.36,363,3.51,13,0.13,10329
+2026,Enero,815,Zona Sur,9321500,"Dr, Darío Fernández Fierro",12823,99.76,7,0.05,24,0.19,12854
+2026,Enero,816,Zona Sur,9320800,"Dr, Ignacio Chávez",12155,80.31,974,6.44,2006,13.25,15135
+2026,Enero,817,Zona Sur,9322000,"Dra, Matilde Petra Montoya Lafragua (App)",11968,83.39,1652,11.51,731,5.09,14351
+2026,Enero,818,Zona Sur,9321100,Ermita,15079,90.82,848,5.11,676,4.07,16603
+2026,Enero,819,Zona Sur,9321700,Fuentes Brotantes,4417,96.89,128,2.81,14,0.31,4559
+2026,Enero,820,Zona Sur,9320400,Medicina Física y Rehabilitación,136,100.0,0,0.0,0,0.0,136
+2026,Enero,821,Zona Sur,9321400,Milpa Alta,9940,87.06,515,4.51,963,8.43,11418
+2026,Enero,822,Zona Sur,9320500,Narvarte,8212,95.47,347,4.03,43,0.5,8602
+2026,Enero,823,Zona Sur,9320900,Tlalpan,11382,92.33,896,7.27,50,0.41,12328
+2026,Enero,824,Zona Sur,9321900,Villa Álvaro Obregón,16740,89.36,1174,6.27,819,4.37,18733
+2026,Enero,825,Zona Sur,9321300,Xochimilco,14059,73.96,1654,8.7,3295,17.33,19008

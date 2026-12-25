@@ -1,0 +1,827 @@
+﻿anio,mes,consecutivo,delegacion,clave_presupuestal,unidade_medica,numero_recetas_surtidas,porcentaje_recetas_surtidas,numero_recetas_parciales,porcentaje_recetas_parciales,numero_recetas_negadas,porcentaje_recetas_negadas,total_recetas
+2026,Mayo,1,Aguascalientes,120400,Aguascalientes,9441,97.8,199,2.06,13,0.13,9653
+2026,Mayo,2,Aguascalientes,120500,Aguascalientes,9868,94.69,524,5.03,29,0.28,10421
+2026,Mayo,3,Aguascalientes,120501,Calvillo,681,99.42,4,0.58,0,0.0,685
+2026,Mayo,4,Aguascalientes,120509,Cosio,535,94.69,30,5.31,0,0.0,565
+2026,Mayo,5,Aguascalientes,120600,Ojocaliente,8647,87.99,276,2.81,904,9.2,9827
+2026,Mayo,6,Aguascalientes,120503,Pabellón de Arteaga,2534,85.15,148,4.97,294,9.88,2976
+2026,Mayo,7,Aguascalientes,120510,Palo Alto,1089,96.89,34,3.02,1,0.09,1124
+2026,Mayo,8,Aguascalientes,120504,Rincón de Romos,1656,94.74,90,5.15,2,0.11,1748
+2026,Mayo,9,Aguascalientes,120511,San Francisco de Los Romo,977,100.0,0,0.0,0,0.0,977
+2026,Mayo,10,Aguascalientes,120508,San José de Gracia,636,93.67,42,6.19,1,0.15,679
+2026,Mayo,11,Aguascalientes,120505,Villa Juárez,757,97.68,9,1.16,9,1.16,775
+2026,Mayo,12,Baja California,220400,5 de Diciembre. Mexicali,17631,87.64,1249,6.21,1238,6.15,20118
+2026,Mayo,13,Baja California,220600,Ensenada,10125,86.4,909,7.76,685,5.85,11719
+2026,Mayo,14,Baja California,220402,Estación Delta,2434,92.23,177,6.71,28,1.06,2639
+2026,Mayo,15,Baja California,220900,Fray Junípero Serra. Tijuana,6237,97.19,171,2.66,9,0.14,6417
+2026,Mayo,16,Baja California,220401,Los Algodones,482,96.4,2,0.4,16,3.2,500
+2026,Mayo,17,Baja California,220800,Mesa de Otay,7383,83.69,421,4.77,1018,11.54,8822
+2026,Mayo,18,Baja California,220403,San Felipe,638,99.38,3,0.47,1,0.16,642
+2026,Mayo,19,Baja California,220603,San Quintín,1526,80.19,111,5.83,266,13.98,1903
+2026,Mayo,20,Baja California,220902,Tecate,1126,86.42,22,1.69,155,11.9,1303
+2026,Mayo,21,Baja California Sur,321100,Cabo San Lucas,3264,94.01,144,4.15,64,1.84,3472
+2026,Mayo,22,Baja California Sur,320500,Cd. Constitución,5306,97.7,86,1.58,39,0.72,5431
+2026,Mayo,23,Baja California Sur,320603,Guerrero Negro,711,98.61,9,1.25,1,0.14,721
+2026,Mayo,24,Baja California Sur,320700,La Paz,7302,96.93,230,3.05,1,0.01,7533
+2026,Mayo,25,Baja California Sur,320900,La Paz,22696,91.61,2010,8.11,69,0.28,24775
+2026,Mayo,26,Baja California Sur,320501,Loreto,1385,87.05,26,1.63,180,11.31,1591
+2026,Mayo,27,Baja California Sur,320503,Puerto San Carlos,143,94.08,7,4.61,2,1.32,152
+2026,Mayo,28,Baja California Sur,320800,San José del Cabo,5621,92.54,292,4.81,161,2.65,6074
+2026,Mayo,29,Baja California Sur,320600,Santa Rosalía,3100,99.87,2,0.06,2,0.06,3104
+2026,Mayo,30,Baja California Sur,320607,Sebastián Vizcaino,913,99.89,1,0.11,0,0.0,914
+2026,Mayo,31,Baja California Sur,320711,Todos Santos,359,96.51,9,2.42,4,1.08,372
+2026,Mayo,32,Baja California Sur,320506,Villa Insurgentes,1020,99.9,0,0.0,1,0.1,1021
+2026,Mayo,33,C.m.n. 20 de Noviembre,9620100,20 de Noviembre,43619,96.94,458,1.02,919,2.04,44996
+2026,Mayo,34,Campeche,420401,Calkini,2739,98.14,50,1.79,2,0.07,2791
+2026,Mayo,35,Campeche,420500,Cd. del Carmen,5305,91.81,214,3.7,259,4.48,5778
+2026,Mayo,36,Campeche,420403,Champotón,686,99.42,4,0.58,0,0.0,690
+2026,Mayo,37,Campeche,420400,Dr. Patricio Trueba Regil. Camp.,21089,94.0,1140,5.08,207,0.92,22436
+2026,Mayo,38,Campeche,420404,Escárcega,2451,96.95,75,2.97,2,0.08,2528
+2026,Mayo,39,Campeche,420405,Hecelchakán,2257,99.96,0,0.0,1,0.04,2258
+2026,Mayo,40,Campeche,420406,Hopelchén,712,80.54,12,1.36,160,18.1,884
+2026,Mayo,41,Chiapas,720506,Acapetahua,412,95.37,15,3.47,5,1.16,432
+2026,Mayo,42,Chiapas,720801,Arriaga,611,100.0,0,0.0,0,0.0,611
+2026,Mayo,43,Chiapas,720802,Bochil,688,91.73,33,4.4,29,3.87,750
+2026,Mayo,44,Chiapas,720501,Cacahoatán,257,98.47,1,0.38,3,1.15,261
+2026,Mayo,45,Chiapas,720502,Cd. Hidalgo,230,97.05,1,0.42,6,2.53,237
+2026,Mayo,46,Chiapas,720806,Chiapa de Corzo,1164,93.49,1,0.08,80,6.43,1245
+2026,Mayo,47,Chiapas,720803,Cintalapa de Figueroa,1268,86.49,36,2.46,162,11.05,1466
+2026,Mayo,48,Chiapas,720700,Comitán de Domínguez,6820,95.12,347,4.84,3,0.04,7170
+2026,Mayo,49,Chiapas,720805,Copainalá,429,100.0,0,0.0,0,0.0,429
+2026,Mayo,50,Chiapas,720400,Dr. Belisario Dominguez. Tuxtla Gutiérrez.,16074,93.02,1187,6.87,19,0.11,17280
+2026,Mayo,51,Chiapas,720500,Dr. Roberto Nettel F.. Tapachula,10234,95.09,522,4.85,7,0.07,10763
+2026,Mayo,52,Chiapas,720701,Frontera Comalapa,165,93.22,11,6.21,1,0.56,177
+2026,Mayo,53,Chiapas,720503,Huixtla,608,99.35,4,0.65,0,0.0,612
+2026,Mayo,54,Chiapas,720808,Jiquipilas,604,93.5,11,1.7,31,4.8,646
+2026,Mayo,55,Chiapas,720702,Las Margaritas,121,67.22,59,32.78,0,0.0,180
+2026,Mayo,56,Chiapas,720504,Mapastepec,392,99.24,3,0.76,0,0.0,395
+2026,Mayo,57,Chiapas,720505,Motozintla de Mendoza,1498,99.8,2,0.13,1,0.07,1501
+2026,Mayo,58,Chiapas,720601,Ocosingo,1227,94.9,56,4.33,10,0.77,1293
+2026,Mayo,59,Chiapas,720809,Ocozocoautla de Espinosa,1143,97.44,27,2.3,3,0.26,1173
+2026,Mayo,60,Chiapas,721100,Palenque,3156,87.35,406,11.24,51,1.41,3613
+2026,Mayo,61,Chiapas,720811,Pichucalco,1966,93.26,73,3.46,69,3.27,2108
+2026,Mayo,62,Chiapas,720604,Salto de Agua,342,90.96,12,3.19,22,5.85,376
+2026,Mayo,63,Chiapas,720600,San Cristóbal de Las Casas,9425,94.36,413,4.13,150,1.5,9988
+2026,Mayo,64,Chiapas,720816,Tapilula,239,100.0,0,0.0,0,0.0,239
+2026,Mayo,65,Chiapas,720817,Tonalá,2355,94.46,124,4.97,14,0.56,2493
+2026,Mayo,66,Chiapas,720800,Tuxtla Gutiérrez,15887,89.25,863,4.85,1050,5.9,17800
+2026,Mayo,67,Chiapas,720820,Villa Flores,3231,99.88,4,0.12,0,0.0,3235
+2026,Mayo,68,Chiapas,720603,Yajalón,1247,99.68,1,0.08,3,0.24,1251
+2026,Mayo,69,Chihuahua,821010,Adolfo López Mateos (la Junta),117,97.5,3,2.5,0,0.0,120
+2026,Mayo,70,Chihuahua,820701,Balleza,207,99.52,0,0.0,1,0.48,208
+2026,Mayo,71,Chihuahua,821303,Cd. Camargo,2388,86.68,137,4.97,230,8.35,2755
+2026,Mayo,72,Chihuahua,821000,Cd. Cuauhtémoc,7035,95.58,250,3.4,75,1.02,7360
+2026,Mayo,73,Chihuahua,820600,Cd. Delicias,1925,89.16,140,6.48,94,4.35,2159
+2026,Mayo,74,Chihuahua,821300,Cd. Delicias,7292,74.55,339,3.47,2151,21.99,9782
+2026,Mayo,75,Chihuahua,821011,Cd. Guerrero,919,97.97,16,1.71,3,0.32,938
+2026,Mayo,76,Chihuahua,820713,Cd. Jiménez,2183,96.13,78,3.43,10,0.44,2271
+2026,Mayo,77,Chihuahua,820500,Cd. Juárez,12576,92.55,992,7.3,21,0.15,13589
+2026,Mayo,78,Chihuahua,821100,Cd. Juárez,9699,95.43,461,4.54,3,0.03,10163
+2026,Mayo,79,Chihuahua,821700,Chihuahua,23320,94.07,1427,5.76,43,0.17,24790
+2026,Mayo,80,Chihuahua,821004,Chinipas,155,100.0,0,0.0,0,0.0,155
+2026,Mayo,81,Chihuahua,821020,Creel,239,100.0,0,0.0,0,0.0,239
+2026,Mayo,82,Chihuahua,821017,Gómez Farías,25,100.0,0,0.0,0,0.0,25
+2026,Mayo,83,Chihuahua,820704,Guachochi,1551,99.36,10,0.64,0,0.0,1561
+2026,Mayo,84,Chihuahua,820703,Guadalupe y Calvo,316,98.44,5,1.56,0,0.0,321
+2026,Mayo,85,Chihuahua,820700,Hidalgo del Parral,11198,98.83,101,0.89,31,0.27,11330
+2026,Mayo,86,Chihuahua,821013,Madera,493,100.0,0,0.0,0,0.0,493
+2026,Mayo,87,Chihuahua,821009,Matachi,58,100.0,0,0.0,0,0.0,58
+2026,Mayo,88,Chihuahua,821105,Nuevo Casas Grandes,2395,97.4,60,2.44,4,0.16,2459
+2026,Mayo,89,Chihuahua,820408,Ojinaga,1446,88.49,76,4.65,112,6.85,1634
+2026,Mayo,90,Chihuahua,820400,Presidente Gral. Lázaro Cárdenas. Chihuahua,12013,96.94,376,3.03,3,0.02,12392
+2026,Mayo,91,Chihuahua,820705,San Francisco del Oro,141,99.3,1,0.7,0,0.0,142
+2026,Mayo,92,Chihuahua,820706,Santa Bárbara,13,100.0,0,0.0,0,0.0,13
+2026,Mayo,93,Chihuahua,821302,Saucillo,785,97.64,16,1.99,3,0.37,804
+2026,Mayo,94,Chihuahua,821025,Temoris,113,100.0,0,0.0,0,0.0,113
+2026,Mayo,95,Chihuahua,820707,Valle de Allende,167,100.0,0,0.0,0,0.0,167
+2026,Mayo,96,Chihuahua,821108,Valle de San Buenaventura,39,100.0,0,0.0,0,0.0,39
+2026,Mayo,97,Chihuahua,820708,Valle de Zaragoza,223,100.0,0,0.0,0,0.0,223
+2026,Mayo,98,Chihuahua,820404,Villa Aldama,2,100.0,0,0.0,0,0.0,2
+2026,Mayo,99,Coahuila,520601,Castaños,43,76.79,12,21.43,1,1.79,56
+2026,Mayo,100,Coahuila,520800,Cd. Acuña,2093,92.61,107,4.73,60,2.65,2260
+2026,Mayo,101,Coahuila,520701,Cd. Allende,171,100.0,0,0.0,0,0.0,171
+2026,Mayo,102,Coahuila,520901,Cd. Melchor Muzquiz,425,97.03,11,2.51,2,0.46,438
+2026,Mayo,103,Coahuila,521000,Cd. Sabinas,2002,94.75,105,4.97,6,0.28,2113
+2026,Mayo,104,Coahuila,520602,Cuatro Cienegas de Carranza,372,99.47,2,0.53,0,0.0,374
+2026,Mayo,105,Coahuila,521101,Francisco I. Madero,987,96.48,35,3.42,1,0.1,1023
+2026,Mayo,106,Coahuila,522001,General Cepeda,765,90.11,79,9.31,5,0.59,849
+2026,Mayo,107,Coahuila,521601,Matamoros,1868,89.12,103,4.91,125,5.96,2096
+2026,Mayo,108,Coahuila,520600,Monclova,6822,89.3,264,3.46,553,7.24,7639
+2026,Mayo,109,Coahuila,520900,Nueva Rosita,1730,94.69,56,3.07,41,2.24,1827
+2026,Mayo,110,Coahuila,520604,Ocampo,94,88.68,10,9.43,2,1.89,106
+2026,Mayo,111,Coahuila,522007,Parras de la Fuente,2059,89.56,139,6.05,101,4.39,2299
+2026,Mayo,112,Coahuila,520700,Piedras Negras,5558,97.44,132,2.31,14,0.25,5704
+2026,Mayo,113,Coahuila,522006,Ramos Arizpe,774,92.58,61,7.3,1,0.12,836
+2026,Mayo,114,Coahuila,522000,Saltillo,13770,90.32,1381,9.06,95,0.62,15246
+2026,Mayo,115,Coahuila,522100,Saltillo,15975,99.97,4,0.03,0,0.0,15979
+2026,Mayo,116,Coahuila,520605,San Buenaventura,122,85.92,14,9.86,6,4.23,142
+2026,Mayo,117,Coahuila,521100,San Pedro de Las Colonias,6528,93.54,260,3.73,191,2.74,6979
+2026,Mayo,118,Coahuila,521600,Torreón,13037,94.4,397,2.87,377,2.73,13811
+2026,Mayo,119,Coahuila,522002,U.h. Fovissste Chapultepec,2483,72.5,934,27.27,8,0.23,3425
+2026,Mayo,120,Coahuila,522005,U.h.f. Lomas del Bosque,4130,100.0,0,0.0,0,0.0,4130
+2026,Mayo,121,Coahuila,520703,Zaragoza,213,90.25,19,8.05,4,1.69,236
+2026,Mayo,122,Colima,620400,Dr. Miguel Trejo Ochoa. Colima,16724,94.95,587,3.33,302,1.71,17613
+2026,Mayo,123,Colima,620500,Manzanillo,5171,93.51,292,5.28,67,1.21,5530
+2026,Mayo,124,Colima,620403,Tecoman,781,98.49,12,1.51,0,0.0,793
+2026,Mayo,125,Durango,1020701,Canatlán de Las Manzanas,2725,98.8,28,1.02,5,0.18,2758
+2026,Mayo,126,Durango,1020500,Cd. Lerdo,18740,83.58,396,1.77,3286,14.66,22422
+2026,Mayo,127,Durango,1020601,Cuencame,486,99.18,4,0.82,0,0.0,490
+2026,Mayo,128,Durango,1020400,Dr. Santiago Ramon y Cajal. Dgo.,17514,98.01,333,1.86,22,0.12,17869
+2026,Mayo,129,Durango,1020700,Durango,31913,95.64,419,1.26,1035,3.1,33367
+2026,Mayo,130,Durango,1020703,El Salto,644,95.69,18,2.67,11,1.63,673
+2026,Mayo,131,Durango,1020600,Gómez Palacio,4360,99.93,3,0.07,0,0.0,4363
+2026,Mayo,132,Durango,1020705,Guadalupe Victoria,1154,99.31,7,0.6,1,0.09,1162
+2026,Mayo,133,Durango,1020707,José Guadalupe Aguilera,579,95.23,6,0.99,23,3.78,608
+2026,Mayo,134,Durango,1020605,Las Nieves,482,98.97,0,0.0,5,1.03,487
+2026,Mayo,135,Durango,1020606,Mapimí,84,100.0,0,0.0,0,0.0,84
+2026,Mayo,136,Durango,1020708,Nombre de Dios,650,99.54,3,0.46,0,0.0,653
+2026,Mayo,137,Durango,1020709,Nuevo Ideal,299,100.0,0,0.0,0,0.0,299
+2026,Mayo,138,Durango,1020607,Paso Nacional,637,100.0,0,0.0,0,0.0,637
+2026,Mayo,139,Durango,1020603,Rodeo,513,100.0,0,0.0,0,0.0,513
+2026,Mayo,140,Durango,1020710,San Juan del Río,776,99.87,0,0.0,1,0.13,777
+2026,Mayo,141,Durango,1020610,Santa María del Oro,555,98.06,8,1.41,3,0.53,566
+2026,Mayo,142,Durango,1020712,Santiago Papasquíaro,1762,97.94,33,1.83,4,0.22,1799
+2026,Mayo,143,Durango,1020716,Tepehuanes,444,88.45,9,1.79,49,9.76,502
+2026,Mayo,144,Durango,1020611,Tlahualilo de Zaragoza,651,99.24,4,0.61,1,0.15,656
+2026,Mayo,145,Durango,1020718,Vicente Guerrero,683,98.27,7,1.01,5,0.72,695
+2026,Mayo,146,Durango,1020719,Villa Unión,737,75.44,26,2.66,214,21.9,977
+2026,Mayo,147,Guanajuato,1120401,Abasolo,1322,82.47,152,9.48,129,8.05,1603
+2026,Mayo,148,Guanajuato,1120701,Acámbaro,1654,81.12,61,2.99,324,15.89,2039
+2026,Mayo,149,Guanajuato,1120702,Apaseo el Alto,992,92.97,11,1.03,64,0.06,1067
+2026,Mayo,150,Guanajuato,1120703,Apaseo el Grande,581,95.09,9,1.47,21,3.44,611
+2026,Mayo,151,Guanajuato,1120700,Celaya,10958,71.32,2578,16.78,1828,11.9,15364
+2026,Mayo,152,Guanajuato,1120705,Cortázar,1898,97.08,45,2.3,12,0.61,1955
+2026,Mayo,153,Guanajuato,1120601,Dolores Hidalgo,1226,98.08,22,1.76,2,0.16,1250
+2026,Mayo,154,Guanajuato,1120607,Dr. Mora,487,100.0,0,0.0,0,0.0,487
+2026,Mayo,155,Guanajuato,1120600,Guanajuato. Gto.,10864,99.71,29,0.27,3,0.03,10896
+2026,Mayo,156,Guanajuato,1120400,Irapuato,16600,83.93,2523,12.76,655,3.31,19778
+2026,Mayo,157,Guanajuato,1120708,Juventino Rosas,1663,100.0,0,0.0,0,0.0,1663
+2026,Mayo,158,Guanajuato,1120900,León,21208,99.39,106,0.5,25,0.12,21339
+2026,Mayo,159,Guanajuato,1120403,Moroleón,910,95.19,40,4.18,6,0.63,956
+2026,Mayo,160,Guanajuato,1120404,Pénjamo,1495,98.88,17,1.12,0,0.0,1512
+2026,Mayo,161,Guanajuato,1120500,Salamanca,5379,97.34,141,2.55,6,0.11,5526
+2026,Mayo,162,Guanajuato,1120710,Salvatierra,2352,97.35,42,1.74,22,0.91,2416
+2026,Mayo,163,Guanajuato,1120610,San Felipe Torres Mochas,903,97.62,5,0.54,17,1.84,925
+2026,Mayo,164,Guanajuato,1120410,San Francisco del Rincón,695,97.48,15,2.1,3,0.42,713
+2026,Mayo,165,Guanajuato,1120604,San José Iturbide,963,98.47,12,1.23,3,0.31,978
+2026,Mayo,166,Guanajuato,1120603,San Luís de la Paz,1659,99.34,10,0.6,1,0.06,1670
+2026,Mayo,167,Guanajuato,1120711,San Miguel de Allende,3190,93.38,202,5.91,24,0.7,3416
+2026,Mayo,168,Guanajuato,1120611,Silao,1568,93.84,93,5.57,10,0.6,1671
+2026,Mayo,169,Guanajuato,1120405,Uriangato,850,98.38,6,0.69,8,0.93,864
+2026,Mayo,170,Guanajuato,1120406,Valle de Santiago,2093,94.88,107,4.85,6,0.27,2206
+2026,Mayo,171,Guanajuato,1120606,Villa Victoria,250,99.6,0,0.0,1,0.4,251
+2026,Mayo,172,Guanajuato,1120715,Villagrán,2108,96.74,67,3.07,4,0.18,2179
+2026,Mayo,173,Guanajuato,1120407,Yuriria,1235,86.61,102,7.15,89,6.24,1426
+2026,Mayo,174,Guerrero,1220800,Acapulco,11720,84.6,1100,7.94,1034,7.46,13854
+2026,Mayo,175,Guerrero,1220601,Ajuchitlán del Progreso,459,99.78,1,0.22,0,0.0,460
+2026,Mayo,176,Guerrero,1220603,Apaxtla de Castrejón,285,100.0,0,0.0,0,0.0,285
+2026,Mayo,177,Guerrero,1220604,Arcelia,749,99.21,6,0.79,0,0.0,755
+2026,Mayo,178,Guerrero,1220802,Atoyac de Álvarez,2015,100.0,0,0.0,0,0.0,2015
+2026,Mayo,179,Guerrero,1220804,Ayutla de Los Libres,373,90.53,31,7.52,8,1.94,412
+2026,Mayo,180,Guerrero,1220605,Buenavista de Cuéllar,107,100.0,0,0.0,0,0.0,107
+2026,Mayo,181,Guerrero,1220900,Cd. Altamirano,2587,98.1,43,1.63,7,0.27,2637
+2026,Mayo,182,Guerrero,1220803,Cd. Renacimiento,1528,94.26,92,5.68,1,0.06,1621
+2026,Mayo,183,Guerrero,1220501,Chilapa de Álvarez,1778,99.94,1,0.06,0,0.0,1779
+2026,Mayo,184,Guerrero,1220500,Chilpancingo de Los Bravo,20105,99.93,15,0.07,0,0.0,20120
+2026,Mayo,185,Guerrero,1220805,Coyuca de Benítez,896,100.0,0,0.0,0,0.0,896
+2026,Mayo,186,Guerrero,1220606,Coyuca de Catalán,936,86.75,125,11.58,18,1.67,1079
+2026,Mayo,187,Guerrero,1220806,Cruz Grande,312,99.68,1,0.32,0,0.0,313
+2026,Mayo,188,Guerrero,1220807,Cuajinicuilapa,328,98.5,4,1.2,1,0.3,333
+2026,Mayo,189,Guerrero,1220607,Cutzamala de Pinzón,58,98.31,1,1.69,0,0.0,59
+2026,Mayo,190,Guerrero,1220503,El Ocotito,451,97.2,3,0.65,10,2.16,464
+2026,Mayo,191,Guerrero,1220509,Huamuxtitlán,161,100.0,0,0.0,0,0.0,161
+2026,Mayo,192,Guerrero,1220608,Huitzuco de Los Figueroa,686,100.0,0,0.0,0,0.0,686
+2026,Mayo,193,Guerrero,1220600,Iguala de la Independencia,14741,99.99,1,0.01,0,0.0,14742
+2026,Mayo,194,Guerrero,1220810,Las Vigas,329,99.4,0,0.0,2,0.6,331
+2026,Mayo,195,Guerrero,1220801,Lic. Adolfo López Mateos,206,90.75,21,9.25,0,0.0,227
+2026,Mayo,196,Guerrero,1220510,Malinaltepec,127,98.45,1,0.78,1,0.78,129
+2026,Mayo,197,Guerrero,1220811,Marquelia,534,89.3,26,4.35,38,6.35,598
+2026,Mayo,198,Guerrero,1220502,Mochitlán,815,99.27,1,0.12,5,0.61,821
+2026,Mayo,199,Guerrero,1220504,Olinalá,431,88.68,54,11.11,1,0.21,486
+2026,Mayo,200,Guerrero,1220700,Ometepec,2923,92.38,117,3.7,124,3.92,3164
+2026,Mayo,201,Guerrero,1220812,Petatlán,305,96.83,8,2.54,2,0.63,315
+2026,Mayo,202,Guerrero,1220813,San Jerónimo de Juárez,906,97.42,24,2.58,0,0.0,930
+2026,Mayo,203,Guerrero,1220814,San Luis Acatlán,319,92.2,19,5.49,8,2.31,346
+2026,Mayo,204,Guerrero,1220815,San Marcos,558,95.88,7,1.2,17,2.92,582
+2026,Mayo,205,Guerrero,1220613,Taxco de Alarcón,2378,100.0,0,0.0,0,0.0,2378
+2026,Mayo,206,Guerrero,1220816,Tecoanapa,321,100.0,0,0.0,0,0.0,321
+2026,Mayo,207,Guerrero,1221000,Tecpan de Galeana,4329,98.25,74,1.68,3,0.07,4406
+2026,Mayo,208,Guerrero,1220609,Teloloapan,1444,100.0,0,0.0,0,0.0,1444
+2026,Mayo,209,Guerrero,1220505,Tierra Colorada,523,99.81,1,0.19,0,0.0,524
+2026,Mayo,210,Guerrero,1220506,Tixtla de Guerrero,1444,99.86,2,0.14,0,0.0,1446
+2026,Mayo,211,Guerrero,1221200,Tlapa de Comonfort,2921,92.44,237,7.5,2,0.06,3160
+2026,Mayo,212,Guerrero,1220610,Tlapehuala,574,97.79,9,1.53,4,0.68,587
+2026,Mayo,213,Guerrero,1220820,U.h.f. Acapulco,558,90.29,55,8.9,5,0.81,618
+2026,Mayo,214,Guerrero,1220821,U.h.f. Vicente Guerrero 200,416,100.0,0,0.0,0,0.0,416
+2026,Mayo,215,Guerrero,1220818,Xaltianguis,222,99.55,1,0.45,0,0.0,223
+2026,Mayo,216,Guerrero,1220819,Zihuatanejo,2012,98.58,19,0.93,10,0.49,2041
+2026,Mayo,217,H.r. 1 de Octubre,9020100,Primero de Octubre,27226,97.72,577,2.07,57,0.2,27860
+2026,Mayo,218,H.r. Gral. Ignacio Zaragoza,9720100,Gral. Ignacio Zaragoza,23438,97.34,511,2.12,129,0.54,24078
+2026,Mayo,219,H.r. Leon,3720300,León,15434,99.43,80,0.52,8,0.05,15522
+2026,Mayo,220,H.r. Manuel Cardenas de la Vega,3320300,Dr. M.cardenas de la Vega.culiacán,34606,99.86,11,0.03,37,0.11,34654
+2026,Mayo,221,H.r. Merida,3820300,Mérida,9716,99.67,31,0.32,1,0.01,9748
+2026,Mayo,222,H.r. Monterrey,3520300,Monterrey,12241,97.41,273,2.17,53,0.42,12567
+2026,Mayo,223,H.r. Presidente Adolfo Lopez Mateos,9820100,Lic. Adolfo López Mateos,28554,95.97,910,3.06,290,0.97,29754
+2026,Mayo,224,H.r. Presidente Benito Juarez,3920300,Presidente Benito Juárez. Oax.,18044,97.37,449,2.42,38,0.21,18531
+2026,Mayo,225,H.r. Puebla,3620300,Puebla. Pue.,26433,96.16,845,3.07,210,0.76,27488
+2026,Mayo,226,Hae Acapulco,4620300,Hae Acapulco,11685,88.79,1400,10.64,76,0.58,13161
+2026,Mayo,227,Hae Bicentenario de la Independencia,4220300,Bicentenario de la Independencia,18438,98.54,233,1.25,40,0.21,18711
+2026,Mayo,228,Hae Centenario de la Revolución Mexicana,4320300,Centenario de la Revolución Mexicana,15164,96.83,479,3.06,18,0.11,15661
+2026,Mayo,229,Hae Morelia,4420300,Morelia,14860,95.38,697,4.47,23,0.15,15580
+2026,Mayo,230,Hae Tlajomulco de Zúñiga,4820300,Tlajomulco de Zúñiga,6377,91.26,552,7.9,59,0.84,6988
+2026,Mayo,231,Hae Torreón,4720300,Torreón,10813,99.89,11,0.1,1,0.01,10825
+2026,Mayo,232,Hae Veracruz.ver.,4520300,Veracruz. Ver.,18367,98.02,357,1.91,14,0.07,18738
+2026,Mayo,233,Hidalgo,1321001,Actopan,2610,95.43,123,4.5,2,0.07,2735
+2026,Mayo,234,Hidalgo,1321002,Apan,771,99.48,3,0.39,1,0.13,775
+2026,Mayo,235,Hidalgo,1321003,Atotonilco el Grande,458,98.49,3,0.65,4,0.86,465
+2026,Mayo,236,Hidalgo,1320705,Calnalí,382,100.0,0,0.0,0,0.0,382
+2026,Mayo,237,Hidalgo,1320712,Chapulhuacán,20,100.0,0,0.0,0,0.0,20
+2026,Mayo,238,Hidalgo,1320400,Dra. Columba Rivera Osorio. Pachuca,10606,95.77,436,3.94,32,0.29,11074
+2026,Mayo,239,Hidalgo,1320701,Huautla,706,85.58,53,6.42,66,0.08,825
+2026,Mayo,240,Hidalgo,1320700,Huejutla de Reyes,7459,84.54,583,6.61,781,8.85,8823
+2026,Mayo,241,Hidalgo,1320503,Huichapan,634,99.84,1,0.16,0,0.0,635
+2026,Mayo,242,Hidalgo,1320500,Ixmiquilpan,5271,97.14,149,2.75,6,0.11,5426
+2026,Mayo,243,Hidalgo,1320504,Jacala,285,97.94,1,0.34,5,1.72,291
+2026,Mayo,244,Hidalgo,1321004,Metztitlán,389,100.0,0,0.0,0,0.0,389
+2026,Mayo,245,Hidalgo,1321005,Mineral del Monte,655,99.39,4,0.61,0,0.0,659
+2026,Mayo,246,Hidalgo,1320800,Mixquiahuala,4146,91.42,387,8.53,2,0.04,4535
+2026,Mayo,247,Hidalgo,1320706,Molango,685,90.73,67,8.87,3,0.4,755
+2026,Mayo,248,Hidalgo,1320506,Nopala,147,100.0,0,0.0,0,0.0,147
+2026,Mayo,249,Hidalgo,1321000,Pachuca,23253,94.89,1243,5.07,9,0.04,24505
+2026,Mayo,250,Hidalgo,1320702,San Felipe Orizatlán,371,98.15,4,1.06,3,0.79,378
+2026,Mayo,251,Hidalgo,1321010,Servicio Geologico Mexicano Cmct Los Arcos,174,99.43,1,0.57,0,0.0,175
+2026,Mayo,252,Hidalgo,1320508,Tasquillo,612,97.3,17,2.7,0,0.0,629
+2026,Mayo,253,Hidalgo,1320509,Tecozautla,270,99.63,1,0.37,0,0.0,271
+2026,Mayo,254,Hidalgo,1320602,Tenango de Doria,394,94.71,9,2.16,13,3.12,416
+2026,Mayo,255,Hidalgo,1320801,Tepatepec,1956,97.12,57,2.83,1,0.05,2014
+2026,Mayo,256,Hidalgo,1321006,Tepeapulco,539,93.9,23,4.01,12,2.09,574
+2026,Mayo,257,Hidalgo,1320802,Tepeji del Río,640,99.69,2,0.31,0,0.0,642
+2026,Mayo,258,Hidalgo,1320803,Tezontepec de Aldama,978,99.39,6,0.61,0,0.0,984
+2026,Mayo,259,Hidalgo,1321007,Tizayuca,1371,91.34,130,8.66,0,0.0,1501
+2026,Mayo,260,Hidalgo,1320703,Tlanchinol,202,98.54,2,0.98,1,0.49,205
+2026,Mayo,261,Hidalgo,1320804,Tlaxcoapan,839,98.94,7,0.83,2,0.24,848
+2026,Mayo,262,Hidalgo,1320805,Tula de Allende,1132,100.0,0,0.0,0,0.0,1132
+2026,Mayo,263,Hidalgo,1320600,Tulancingo,6262,89.64,170,2.43,554,7.93,6986
+2026,Mayo,264,Hidalgo,1321008,Zacualtipán,685,100.0,0,0.0,0,0.0,685
+2026,Mayo,265,Hidalgo,1321009,Zapotlan de Juárez,605,99.51,3,0.49,0,0.0,608
+2026,Mayo,266,Hidalgo,1320510,Zimapan,878,95.85,34,3.71,4,0.44,916
+2026,Mayo,267,Jalisco,1420515,Acatlán de Juárez,48,96.0,2,0.04,0,0.0,50
+2026,Mayo,268,Jalisco,1420401,Ahualulco de Mercado,474,97.73,11,2.27,0,0.0,485
+2026,Mayo,269,Jalisco,1420402,Ameca,1705,94.04,97,5.35,11,0.61,1813
+2026,Mayo,270,Jalisco,1420613,Arandas,249,99.6,1,0.4,0,0.0,250
+2026,Mayo,271,Jalisco,1420601,Atequiza,648,98.48,10,1.52,0,0.0,658
+2026,Mayo,272,Jalisco,1420607,Atotonilco el Alto,118,90.08,11,8.4,2,1.53,131
+2026,Mayo,273,Jalisco,1420900,Autlan de Navarro,2599,98.41,41,1.55,1,0.04,2641
+2026,Mayo,274,Jalisco,1420614,Ayotlán,41,89.13,5,10.87,0,0.0,46
+2026,Mayo,275,Jalisco,1420901,Ayutla,47,100.0,0,0.0,0,0.0,47
+2026,Mayo,276,Jalisco,1420415,Bolaños,19,100.0,0,0.0,0,0.0,19
+2026,Mayo,277,Jalisco,1420914,Casimiro Castillo,198,100.0,0,0.0,0,0.0,198
+2026,Mayo,278,Jalisco,1420800,Cd. Guzmán,10684,98.38,176,1.62,0,0.0,10860
+2026,Mayo,279,Jalisco,1420602,Chapala,252,99.6,0,0.0,1,0.4,253
+2026,Mayo,280,Jalisco,1420907,Cihuatlán,86,100.0,0,0.0,0,0.0,86
+2026,Mayo,281,Jalisco,1420504,Cocula,63,100.0,0,0.0,0,0.0,63
+2026,Mayo,282,Jalisco,1420403,Colotlán,477,99.17,4,0.83,0,0.0,481
+2026,Mayo,283,Jalisco,1420915,Cuautitlán,125,100.0,0,0.0,0,0.0,125
+2026,Mayo,284,Jalisco,1420417,Cuquio,202,98.54,2,0.98,1,0.49,205
+2026,Mayo,285,Jalisco,1420400,Dr. Arturo Glez.. Guadalajara 1,10984,87.77,905,7.23,625,4.99,12514
+2026,Mayo,286,Jalisco,1420414,El Arenal,172,100.0,0,0.0,0,0.0,172
+2026,Mayo,287,Jalisco,1420902,El Grullo,446,89.92,29,5.85,21,4.23,496
+2026,Mayo,288,Jalisco,1420609,El Salto,312,100.0,0,0.0,0,0.0,312
+2026,Mayo,289,Jalisco,1421004,El Tuito,102,77.86,28,21.37,1,0.76,131
+2026,Mayo,290,Jalisco,1420701,Encarnación de Díaz,144,100.0,0,0.0,0,0.0,144
+2026,Mayo,291,Jalisco,1420522,Guachinango,8,100.0,0,0.0,0,0.0,8
+2026,Mayo,292,Jalisco,1421300,Guadalajara,4047,98.54,47,1.14,13,0.32,4107
+2026,Mayo,293,Jalisco,1420500,Guadalajara # 2,6514,91.36,474,6.65,142,1.99,7130
+2026,Mayo,294,Jalisco,1420600,Guadalajara # 3,9397,94.13,541,5.42,45,0.45,9983
+2026,Mayo,295,Jalisco,1420408,Huejúcar,96,100.0,0,0.0,0,0.0,96
+2026,Mayo,296,Jalisco,1420702,Jalostotitlán,416,99.76,1,0.24,0,0.0,417
+2026,Mayo,297,Jalisco,1420618,Jesus María,34,89.47,4,10.53,0,0.0,38
+2026,Mayo,298,Jalisco,1420604,La Barca,883,96.82,22,2.41,7,0.77,912
+2026,Mayo,299,Jalisco,1420903,La Huerta,204,81.93,13,5.22,32,12.85,249
+2026,Mayo,300,Jalisco,1420700,Lagos de Moreno,1962,90.54,58,2.68,147,6.78,2167
+2026,Mayo,301,Jalisco,1420405,Magdalena,188,99.47,1,0.53,0,0.0,189
+2026,Mayo,302,Jalisco,1421006,Mascota,166,94.86,4,2.29,5,2.86,175
+2026,Mayo,303,Jalisco,1420605,Ocotlan,573,90.95,57,9.05,0,0.0,630
+2026,Mayo,304,Jalisco,1420703,Ojuelos de Jalisco,309,100.0,0,0.0,0,0.0,309
+2026,Mayo,305,Jalisco,1420617,Poncitlán,70,89.74,8,10.26,0,0.0,78
+2026,Mayo,306,Jalisco,1421000,Puerto Vallarta,5424,88.14,714,11.6,16,0.26,6154
+2026,Mayo,307,Jalisco,1420704,San Juan de Los Lagos,286,100.0,0,0.0,0,0.0,286
+2026,Mayo,308,Jalisco,1420707,San Julián,77,100.0,0,0.0,0,0.0,77
+2026,Mayo,309,Jalisco,1420611,San Martín de Las Flores,118,98.33,2,1.67,0,0.0,120
+2026,Mayo,310,Jalisco,1420705,San Miguel el Alto,137,97.16,3,2.13,1,0.71,141
+2026,Mayo,311,Jalisco,1420913,San Patricio Melaque,153,100.0,0,0.0,0,0.0,153
+2026,Mayo,312,Jalisco,1420808,Sayula,893,99.89,1,0.11,0,0.0,894
+2026,Mayo,313,Jalisco,1420406,Tala,123,99.19,1,0.81,0,0.0,124
+2026,Mayo,314,Jalisco,1420502,Tecolotlán,304,87.61,11,3.17,32,9.22,347
+2026,Mayo,315,Jalisco,1420706,Teocaltiche,205,93.61,12,5.48,2,0.91,219
+2026,Mayo,316,Jalisco,1420608,Tepatitlán de Morelos,702,91.41,64,8.33,2,0.26,768
+2026,Mayo,317,Jalisco,1420409,Tequila,54,100.0,0,0.0,0,0.0,54
+2026,Mayo,318,Jalisco,1420612,Tizapán el Alto,281,100.0,0,0.0,0,0.0,281
+2026,Mayo,319,Jalisco,1421001,Tomatlán,872,93.36,57,6.1,5,0.54,934
+2026,Mayo,320,Jalisco,1420801,Tuxpan,1001,100.0,0,0.0,0,0.0,1001
+2026,Mayo,321,Jalisco,1420510,U.h. Fovissste Miravalle,2681,99.04,17,0.63,9,0.33,2707
+2026,Mayo,322,Jalisco,1420509,U.h.f. Estatuto Jurídico Tuzania,1943,95.29,65,3.19,31,1.52,2039
+2026,Mayo,323,Jalisco,1420627,U.h.f. Unidad Modelo,454,90.98,21,4.21,24,4.81,499
+2026,Mayo,324,Jalisco,1420904,Unión de Tula,484,96.41,13,2.59,5,0.01,502
+2026,Mayo,325,Jalisco,1420912,Villa Purificación,105,100.0,0,0.0,0,0.0,105
+2026,Mayo,326,Jalisco,1420619,Yahualica de González Gallo,495,73.44,26,3.86,153,22.7,674
+2026,Mayo,327,Jalisco,1420519,Zacoalco de Torres,36,100.0,0,0.0,0,0.0,36
+2026,Mayo,328,Jalisco,1421900,Zapopan,17737,99.94,7,0.04,4,0.02,17748
+2026,Mayo,329,Jalisco,1420606,Zapotlanejo,125,85.62,19,13.01,2,1.37,146
+2026,Mayo,330,México,1521001,Amecameca de Juárez,1274,99.14,11,0.86,0,0.0,1285
+2026,Mayo,331,México,1521302,Atlacomulco de Fabela,2168,92.37,80,3.41,99,4.22,2347
+2026,Mayo,332,México,1521319,Capulhúac de Mirafuentes,464,98.51,5,1.06,2,0.42,471
+2026,Mayo,333,México,1521002,Chalco de Díaz Covarrubias,7609,96.02,235,2.97,80,1.01,7924
+2026,Mayo,334,México,1521600,Cuautitlán Izcalli,8581,99.54,38,0.44,2,0.02,8621
+2026,Mayo,335,México,1520500,Ecatepec de Morelos,10298,85.22,713,5.9,1073,8.88,12084
+2026,Mayo,336,México,1521900,Héroes de Tecámac,2354,73.61,161,5.03,683,21.36,3198
+2026,Mayo,337,México,1521303,Ixtapan de la Sal,568,97.09,16,2.74,1,0.17,585
+2026,Mayo,338,México,1521304,Ixtlahuaca de Rayón,1709,96.23,53,2.98,14,0.79,1776
+2026,Mayo,339,México,1521305,Jilotepec de Abasolo,930,94.61,27,2.75,26,2.64,983
+2026,Mayo,340,México,1522000,Juana Belén Gutiérrez Chávez,2499,94.27,100,3.77,52,1.96,2651
+2026,Mayo,341,México,1521316,Lerma de Villada (villa Carmela),1472,95.96,60,3.91,2,0.13,1534
+2026,Mayo,342,México,1521300,Nueva Oxtotitlán,14049,92.67,937,6.18,175,1.15,15161
+2026,Mayo,343,México,1521400,Pantitlan,16627,97.58,388,2.28,25,0.15,17040
+2026,Mayo,344,México,1521308,Polotitlán de Ilustración,98,95.15,4,3.88,1,0.97,103
+2026,Mayo,345,México,1521309,San Felipe del Progreso,381,98.45,2,0.52,4,1.03,387
+2026,Mayo,346,México,1521318,San Jerónimo Acazulco,222,100.0,0,0.0,0,0.0,222
+2026,Mayo,347,México,1520501,San Juan Teotihuacán,451,94.95,19,0.04,5,1.05,475
+2026,Mayo,348,México,1521311,San Pedro Limón,215,100.0,0,0.0,0,0.0,215
+2026,Mayo,349,México,1521310,Santiago Tianguistengo,1166,80.97,23,1.6,251,17.43,1440
+2026,Mayo,350,México,1520700,Satélite Naucalpan,6454,99.41,38,0.59,0,0.0,6492
+2026,Mayo,351,México,1521312,Tejupilco de Hidalgo,1777,95.85,71,3.83,6,0.32,1854
+2026,Mayo,352,México,1521306,Tenancingo de Degollado,1229,80.38,51,3.34,249,16.29,1529
+2026,Mayo,353,México,1520503,Tepexpan,1432,98.9,3,0.21,13,0.9,1448
+2026,Mayo,354,México,1521313,Texcaltitlán,850,96.81,28,3.19,0,0.0,878
+2026,Mayo,355,México,1521000,Texcoco de Mora,12346,96.44,447,3.49,9,0.07,12802
+2026,Mayo,356,México,1520800,Tlalnepantla,9149,93.78,586,6.01,21,0.22,9756
+2026,Mayo,357,México,1520400,Toluca,10494,99.98,1,0.01,1,0.01,10496
+2026,Mayo,358,México,1520600,Valle de Aragón,13858,91.73,403,2.67,847,5.61,15108
+2026,Mayo,359,México,1521314,Valle de Bravo,327,100.0,0,0.0,0,0.0,327
+2026,Mayo,360,México,1521317,Villa Cuauhtémoc,2017,100.0,0,0.0,0,0.0,2017
+2026,Mayo,361,México,1521100,Xalostoc,11637,97.47,298,2.5,4,0.03,11939
+2026,Mayo,362,México,1521320,Zinacantepec S.a.g.a.r.p.a.,79,100.0,0,0.0,0,0.0,79
+2026,Mayo,363,México,1520502,Zumpango de Ocampo,1067,96.82,22,0.02,13,1.18,1102
+2026,Mayo,364,Michoacán,1620600,Apatzingán de la Constitución,7606,100.0,0,0.0,0,0.0,7606
+2026,Mayo,365,Michoacán,1621007,Ario de Rosales,619,92.39,7,1.04,44,6.57,670
+2026,Mayo,366,Michoacán,1621201,Arteaga,583,65.88,88,9.94,214,24.18,885
+2026,Mayo,367,Michoacán,1620809,Cd. Hidalgo,2941,85.47,439,12.76,61,1.77,3441
+2026,Mayo,368,Michoacán,1621204,El Ranchito,343,98.85,4,1.15,0,0.0,347
+2026,Mayo,369,Michoacán,1620810,Huetamo de Nuñez,2454,94.6,74,2.85,66,2.54,2594
+2026,Mayo,370,Michoacán,1621101,Jiquilpan de Juárez,1258,88.59,86,6.06,76,5.35,1420
+2026,Mayo,371,Michoacán,1620607,La Huacana,393,99.75,1,0.25,0,0.0,394
+2026,Mayo,372,Michoacán,1620700,La Piedad de Cabadas,5320,95.55,241,4.33,7,0.13,5568
+2026,Mayo,373,Michoacán,1620904,Los Reyes de Salgado,857,97.06,20,2.27,6,0.68,883
+2026,Mayo,374,Michoacán,1621402,Maravatío de Ocampo,1728,96.81,53,2.97,4,0.22,1785
+2026,Mayo,375,Michoacán,1621400,Morelia,25970,97.14,743,2.78,22,0.08,26735
+2026,Mayo,376,Michoacán,1620604,Nueva Italia de Ruiz,2193,99.73,6,0.27,0,0.0,2199
+2026,Mayo,377,Michoacán,1620508,Paracho de Verduzco,394,79.12,65,13.05,39,7.83,498
+2026,Mayo,378,Michoacán,1621000,Pátzcuaro,7286,95.07,288,3.76,90,1.17,7664
+2026,Mayo,379,Michoacán,1621403,Puruándiro,459,99.57,2,0.43,0,0.0,461
+2026,Mayo,380,Michoacán,1621200,R. Flores Magón. Lázaro Cárdenas,5649,98.97,38,0.67,21,0.37,5708
+2026,Mayo,381,Michoacán,1621100,Sahuayo,4934,96.33,180,3.51,8,0.16,5122
+2026,Mayo,382,Michoacán,1621006,Tacámbaro de Codallos,1260,90.19,33,2.36,104,7.44,1397
+2026,Mayo,383,Michoacán,1620500,Uruapan del Progreso,9119,72.33,1128,8.95,2360,18.72,12607
+2026,Mayo,384,Michoacán,1621300,Zacapu,3920,86.08,239,5.25,395,8.67,4554
+2026,Mayo,385,Michoacán,1620900,Zamora,9457,98.24,163,1.69,6,0.06,9626
+2026,Mayo,386,Michoacán,1620800,Zitácuaro,8196,96.15,267,3.13,61,0.72,8524
+2026,Mayo,387,Morelos,1720801,Amacuzac,736,97.23,19,2.51,2,0.26,757
+2026,Mayo,388,Morelos,1720511,Atlatlahucán,673,100.0,0,0.0,0,0.0,673
+2026,Mayo,389,Morelos,1720509,Axochiapan,668,99.7,2,0.3,0,0.0,670
+2026,Mayo,390,Morelos,1720504,Cd. Ayala,1757,94.36,81,4.35,24,1.29,1862
+2026,Mayo,391,Morelos,1720900,Dr Carlos Calero Elorduy,19840,98.91,168,0.84,50,0.25,20058
+2026,Mayo,392,Morelos,1720500,Dr. Rafael Barba Ocampo. Cuautla,15349,99.37,89,0.58,8,0.05,15446
+2026,Mayo,393,Morelos,1720602,Emiliano Zapata,1251,96.6,42,3.24,2,0.15,1295
+2026,Mayo,394,Morelos,1720603,Jiutepec,3325,95.99,123,3.55,16,0.46,3464
+2026,Mayo,395,Morelos,1720800,Jojutla de Juárez,5475,94.33,294,5.07,35,0.6,5804
+2026,Mayo,396,Morelos,1720501,Jonacatepec,790,97.89,8,0.99,9,1.12,807
+2026,Mayo,397,Morelos,1720512,Ocuituco,706,100.0,0,0.0,0,0.0,706
+2026,Mayo,398,Morelos,1720606,Puente de Ixtla,659,89.9,38,5.18,36,4.91,733
+2026,Mayo,399,Morelos,1720607,S.e.p.,138,99.28,1,0.72,0,0.0,139
+2026,Mayo,400,Morelos,1720608,Temixco,1301,85.93,76,5.02,137,9.05,1514
+2026,Mayo,401,Morelos,1720502,Tepalcingo,1070,100.0,0,0.0,0,0.0,1070
+2026,Mayo,402,Morelos,1720609,Tepoztlán,1177,98.99,12,1.01,0,0.0,1189
+2026,Mayo,403,Morelos,1720610,Tetecala,668,74.97,54,6.06,169,18.97,891
+2026,Mayo,404,Morelos,1720508,Tetela del Volcán,317,100.0,0,0.0,0,0.0,317
+2026,Mayo,405,Morelos,1720803,Tlaltizapan,822,94.7,42,4.84,4,0.46,868
+2026,Mayo,406,Morelos,1720802,Tlaquiltenango,872,91.89,63,6.64,14,1.48,949
+2026,Mayo,407,Morelos,1720503,Tlayacapan,454,100.0,0,0.0,0,0.0,454
+2026,Mayo,408,Morelos,1720613,Tres Marías,621,89.22,29,4.17,46,6.61,696
+2026,Mayo,409,Morelos,1720614,Xochitepec,1688,86.97,209,10.77,44,2.27,1941
+2026,Mayo,410,Morelos,1720804,Xoxocotla,646,99.54,3,0.46,0,0.0,649
+2026,Mayo,411,Morelos,1720505,Yautepec,2022,88.88,176,7.74,77,3.38,2275
+2026,Mayo,412,Morelos,1720506,Yecapixtla,659,100.0,0,0.0,0,0.0,659
+2026,Mayo,413,Morelos,1720805,Zacatepec,1345,94.72,68,4.79,7,0.49,1420
+2026,Mayo,414,Morelos,1720507,Zacualpan de Amilpas,844,100.0,0,0.0,0,0.0,844
+2026,Mayo,415,Nayarit,1820500,Acaponeta,4675,92.3,379,7.48,11,0.22,5065
+2026,Mayo,416,Nayarit,1820601,Ahuacatlán,528,98.69,1,0.19,6,1.12,535
+2026,Mayo,417,Nayarit,1820602,Amatlán de Cañas,299,100.0,0,0.0,0,0.0,299
+2026,Mayo,418,Nayarit,1820603,Compostela,1256,96.32,32,2.45,16,1.23,1304
+2026,Mayo,419,Nayarit,1820600,Dr. Joaquín Cánovas Puchades.tepic,14945,95.17,702,4.47,56,0.36,15703
+2026,Mayo,420,Nayarit,1820604,Ixtlan del Río,614,88.73,72,10.4,6,0.87,692
+2026,Mayo,421,Nayarit,1820607,Jala,227,100.0,0,0.0,0,0.0,227
+2026,Mayo,422,Nayarit,1820606,Las Varas,227,100.0,0,0.0,0,0.0,227
+2026,Mayo,423,Nayarit,1820609,Peñita de Jaltemba,239,100.0,0,0.0,0,0.0,239
+2026,Mayo,424,Nayarit,1820503,Rosamorada,455,87.67,24,4.62,40,7.71,519
+2026,Mayo,425,Nayarit,1820504,Ruíz,560,100.0,0,0.0,0,0.0,560
+2026,Mayo,426,Nayarit,1820608,San Blas,412,100.0,0,0.0,0,0.0,412
+2026,Mayo,427,Nayarit,1820501,San Felipe Aztatán,840,97.0,25,2.89,1,0.12,866
+2026,Mayo,428,Nayarit,1820610,San Juan de Abajo,268,97.81,5,1.82,1,0.36,274
+2026,Mayo,429,Nayarit,1820616,San Pedro Lagunillas,117,100.0,0,0.0,0,0.0,117
+2026,Mayo,430,Nayarit,1820611,Santa María del Oro,371,100.0,0,0.0,0,0.0,371
+2026,Mayo,431,Nayarit,1820612,Santiago Ixcuintla,403,98.05,4,0.97,4,0.97,411
+2026,Mayo,432,Nayarit,1820505,Tecuala,1105,91.78,35,2.91,64,5.32,1204
+2026,Mayo,433,Nayarit,1820400,Tepic,16888,97.74,380,2.2,11,0.06,17279
+2026,Mayo,434,Nayarit,1820506,Tuxpan,1098,89.71,36,2.94,90,7.35,1224
+2026,Mayo,435,Nayarit,1820613,Villa Hidalgo,451,94.55,13,2.73,13,2.73,477
+2026,Mayo,436,Nuevo León,1920401,Aramberri,520,100.0,0,0.0,0,0.0,520
+2026,Mayo,437,Nuevo León,1920404,Cadereyta de Jiménez,1289,100.0,0,0.0,0,0.0,1289
+2026,Mayo,438,Nuevo León,1920405,Cd. Anáhuac,378,96.18,15,3.82,0,0.0,393
+2026,Mayo,439,Nuevo León,1920400,Constitución,14421,84.32,1110,6.49,1571,9.19,17102
+2026,Mayo,440,Nuevo León,1920407,Dr. Arroyo,969,99.49,5,0.51,0,0.0,974
+2026,Mayo,441,Nuevo León,1920427,El Potosí,249,86.76,8,2.79,30,10.45,287
+2026,Mayo,442,Nuevo León,1920800,Escobedo,8313,95.33,401,4.6,6,0.07,8720
+2026,Mayo,443,Nuevo León,1920408,Galeana,1868,95.55,84,4.3,3,0.15,1955
+2026,Mayo,444,Nuevo León,1920410,Gral. Terán,409,95.34,12,2.8,8,1.86,429
+2026,Mayo,445,Nuevo León,1920600,Guadalupe Col. de Maestros,8729,88.68,519,5.27,595,6.04,9843
+2026,Mayo,446,Nuevo León,1920425,Hualahuises,98,100.0,0,0.0,0,0.0,98
+2026,Mayo,447,Nuevo León,1920412,Iturbide,106,99.07,1,0.93,0,0.0,107
+2026,Mayo,448,Nuevo León,1920414,Lampazos de Naranjo,19,100.0,0,0.0,0,0.0,19
+2026,Mayo,449,Nuevo León,1920500,Linares,2691,97.85,59,2.15,0,0.0,2750
+2026,Mayo,450,Nuevo León,1920416,Montemorelos,1701,92.25,51,2.77,92,4.99,1844
+2026,Mayo,451,Nuevo León,1920419,Sabinas Hidalgo,1653,90.72,157,8.62,12,0.66,1822
+2026,Mayo,452,Nuevo León,1920431,San José de Raíces,188,98.43,3,1.57,0,0.0,191
+2026,Mayo,453,Nuevo León,1920403,U.h.f. Col. Burócratas Federales,1761,98.82,18,1.01,3,0.17,1782
+2026,Mayo,454,Nuevo León,1920423,Villa de Santiago,343,99.71,1,0.29,0,0.0,344
+2026,Mayo,455,Nuevo León,1920429,Villa Dorada,3222,85.49,409,10.85,138,3.66,3769
+2026,Mayo,456,Oaxaca,2020601,Acatlan de Pérez Figueroa,397,97.54,10,2.46,0,0.0,407
+2026,Mayo,457,Oaxaca,2020914,Asuncion Nochixtlán,467,96.29,6,1.24,12,2.47,485
+2026,Mayo,458,Oaxaca,2020901,Ayutla Mixe,190,95.96,7,3.54,1,0.51,198
+2026,Mayo,459,Oaxaca,2020401,Cd. Ixtepec,1629,87.53,53,2.85,179,9.62,1861
+2026,Mayo,460,Oaxaca,2020902,Cuicatlán,29,100.0,0,0.0,0,0.0,29
+2026,Mayo,461,Oaxaca,2020406,El Espinal,712,99.72,2,0.28,0,0.0,714
+2026,Mayo,462,Oaxaca,2020904,Guelatao de Juárez,642,95.82,25,3.73,3,0.45,670
+2026,Mayo,463,Oaxaca,2020700,Huajuapan de León,6937,95.3,137,1.88,205,2.82,7279
+2026,Mayo,464,Oaxaca,2020905,Huautla de Jiménez,447,100.0,0,0.0,0,0.0,447
+2026,Mayo,465,Oaxaca,2020402,Juchitán de Zaragoza,2795,96.71,67,2.32,28,0.97,2890
+2026,Mayo,466,Oaxaca,2020702,Juxtlahuaca,117,99.15,0,0.0,1,0.85,118
+2026,Mayo,467,Oaxaca,2020602,Loma Bonita,649,89.27,2,0.28,76,10.45,727
+2026,Mayo,468,Oaxaca,2020501,Matías Romero,819,88.93,90,9.77,12,1.3,921
+2026,Mayo,469,Oaxaca,2020906,Miahuatlán de Porfirio Díaz,555,98.93,5,0.89,1,0.18,561
+2026,Mayo,470,Oaxaca,2020900,Oaxaca,13060,91.19,922,6.44,340,2.37,14322
+2026,Mayo,471,Oaxaca,2020907,Ocotlán de Morelos,55,100.0,0,0.0,0,0.0,55
+2026,Mayo,472,Oaxaca,2021000,Pinotepa Nacional,2433,94.38,105,4.07,40,1.55,2578
+2026,Mayo,473,Oaxaca,2020802,Pochutla,489,94.95,14,2.72,12,2.33,515
+2026,Mayo,474,Oaxaca,2020800,Puerto Escondido,2296,93.6,61,2.49,96,3.91,2453
+2026,Mayo,475,Oaxaca,2020708,Putla Villa de Guerrero,632,89.01,20,2.82,58,8.17,710
+2026,Mayo,476,Oaxaca,2020803,Río Grande,407,92.08,31,7.01,4,0.9,442
+2026,Mayo,477,Oaxaca,2020400,Salina Cruz,2985,92.9,62,1.93,166,5.17,3213
+2026,Mayo,478,Oaxaca,2020504,San Francisco del Mar,170,98.84,2,1.16,0,0.0,172
+2026,Mayo,479,Oaxaca,2020503,San Francisco Ixhuatán,383,99.22,3,0.78,0,0.0,386
+2026,Mayo,480,Oaxaca,2020604,San Lucas Ojitlán,301,98.05,4,1.3,2,0.65,307
+2026,Mayo,481,Oaxaca,2020908,San Pablo Huixtepec,526,96.16,9,1.65,12,2.19,547
+2026,Mayo,482,Oaxaca,2020507,San Pedro Comitancillo,171,97.71,4,2.29,0,0.0,175
+2026,Mayo,483,Oaxaca,2020502,San Pedro Tapanatepec,429,99.08,4,0.92,0,0.0,433
+2026,Mayo,484,Oaxaca,2020804,Santa Rosa de Lima,197,97.04,3,1.48,3,1.48,203
+2026,Mayo,485,Oaxaca,2020404,Santiago Laollaga,252,100.0,0,0.0,0,0.0,252
+2026,Mayo,486,Oaxaca,2020506,Santo Domingo Zanatepec,457,96.62,15,3.17,1,0.21,473
+2026,Mayo,487,Oaxaca,2020705,Silacayoapam,120,96.77,3,2.42,1,0.81,124
+2026,Mayo,488,Oaxaca,2020706,Tamazulapam,867,97.2,11,1.23,14,1.57,892
+2026,Mayo,489,Oaxaca,2020500,Tehuantepec,5283,97.35,109,2.01,35,0.64,5427
+2026,Mayo,490,Oaxaca,2020911,Telixtlahuaca,672,98.82,2,0.29,6,0.88,680
+2026,Mayo,491,Oaxaca,2020605,Temascal,909,99.89,0,0.0,1,0.11,910
+2026,Mayo,492,Oaxaca,2020910,Teotitlán de Flores Magón,604,97.58,3,0.48,12,1.94,619
+2026,Mayo,493,Oaxaca,2020912,Tlacolula de Matamoros,390,99.49,2,0.51,0,0.0,392
+2026,Mayo,494,Oaxaca,2021100,Tlaxiaco,1477,93.48,39,2.47,64,4.05,1580
+2026,Mayo,495,Oaxaca,2020600,Tuxtepec,4922,97.81,83,1.65,27,0.54,5032
+2026,Mayo,496,Oaxaca,2020403,Unión Hidalgo,1101,97.43,29,2.57,0,0.0,1130
+2026,Mayo,497,Oaxaca,2020606,Valle Nacional,333,83.67,59,14.82,6,1.51,398
+2026,Mayo,498,Puebla,2120500,Acatlán de Osorio,2174,95.31,65,2.85,42,1.84,2281
+2026,Mayo,499,Puebla,2121411,Acatzingo de Hidalgo,437,100.0,0,0.0,0,0.0,437
+2026,Mayo,500,Puebla,2120600,Atlixco,1598,99.01,12,0.74,4,0.25,1614
+2026,Mayo,501,Puebla,2120801,Cd. Serdán,562,99.12,2,0.35,3,0.53,567
+2026,Mayo,502,Puebla,2120602,Chiautla de Tapia,433,97.52,7,1.58,4,0.9,444
+2026,Mayo,503,Puebla,2120703,Chignahuapán,633,84.85,20,2.68,93,12.47,746
+2026,Mayo,504,Puebla,2121412,Cholula,1184,100.0,0,0.0,0,0.0,1184
+2026,Mayo,505,Puebla,2121413,Col. Magisterial Federal México 68,277,99.64,1,0.36,0,0.0,278
+2026,Mayo,506,Puebla,2121416,Col. Reforma Sur,420,100.0,0,0.0,0,0.0,420
+2026,Mayo,507,Puebla,2121001,Cuetzalán del Progreso,527,100.0,0,0.0,0,0.0,527
+2026,Mayo,508,Puebla,2120802,Esperanza,361,100.0,0,0.0,0,0.0,361
+2026,Mayo,509,Puebla,2120601,Estación Atencingo,197,100.0,0,0.0,0,0.0,197
+2026,Mayo,510,Puebla,2120805,Guadalupe Victoria,70,97.22,2,2.78,0,0.0,72
+2026,Mayo,511,Puebla,2120700,Huauchinango,4243,89.84,292,6.18,188,3.98,4723
+2026,Mayo,512,Puebla,2121011,Huehuetla,15,88.24,2,11.76,0,0.0,17
+2026,Mayo,513,Puebla,2120901,Huejotzingo,686,99.28,5,0.72,0,0.0,691
+2026,Mayo,514,Puebla,2120603,Izúcar de Matamoros,1221,97.14,34,2.7,2,0.16,1257
+2026,Mayo,515,Puebla,2121405,Libres,332,99.7,1,0.3,0,0.0,333
+2026,Mayo,516,Puebla,2120701,Pahuatlán del Valle,176,100.0,0,0.0,0,0.0,176
+2026,Mayo,517,Puebla,2121400,Puebla. Pue.,19929,99.63,71,0.35,3,0.01,20003
+2026,Mayo,518,Puebla,2121406,San Juan Ixcaquixtla,419,97.9,5,1.17,4,0.93,428
+2026,Mayo,519,Puebla,2120900,San Martín Texmelucan,2462,94.4,71,2.72,75,2.88,2608
+2026,Mayo,520,Puebla,2121407,Tecamachalco,704,89.0,19,2.4,68,8.6,791
+2026,Mayo,521,Puebla,2120800,Tehuacán,6141,85.42,449,6.25,599,8.33,7189
+2026,Mayo,522,Puebla,2121408,Tepeaca,760,99.87,1,0.13,0,0.0,761
+2026,Mayo,523,Puebla,2120704,Tetela de Ocampo,205,100.0,0,0.0,0,0.0,205
+2026,Mayo,524,Puebla,2121000,Teziutlán,6210,92.98,408,6.11,61,0.91,6679
+2026,Mayo,525,Puebla,2121004,Tlatlauquitepec,1399,97.42,30,2.09,7,0.49,1436
+2026,Mayo,526,Puebla,2121414,U.h. Fovissste San Roque,676,99.27,3,0.44,2,0.29,681
+2026,Mayo,527,Puebla,2121417,U.h. Fovissste Villa Verde,440,100.0,0,0.0,0,0.0,440
+2026,Mayo,528,Puebla,2121404,Villa Rafael Lara Grajales,145,96.03,2,1.32,4,2.65,151
+2026,Mayo,529,Puebla,2120702,Xicotepec de Juárez,993,82.48,58,4.82,153,12.71,1204
+2026,Mayo,530,Puebla,2121006,Zacapoaxtla,901,93.08,62,6.4,5,0.52,968
+2026,Mayo,531,Puebla,2120705,Zacatlán,854,98.39,14,1.61,0,0.0,868
+2026,Mayo,532,Puebla,2121007,Zaragoza,822,78.44,94,8.97,132,12.6,1048
+2026,Mayo,533,Queretaro,2220503,Amealco,781,99.87,1,0.13,0,0.0,782
+2026,Mayo,534,Queretaro,2220519,Azteca Iii,2983,94.88,123,3.91,38,1.21,3144
+2026,Mayo,535,Queretaro,2220505,Cadereyta de Montes,792,99.12,7,0.88,0,0.0,799
+2026,Mayo,536,Queretaro,2220518,Col. Satélite,2701,88.5,139,4.55,212,6.95,3052
+2026,Mayo,537,Queretaro,2220507,Ezequiel Montes,482,99.79,0,0.0,1,0.21,483
+2026,Mayo,538,Queretaro,2220508,Jalpan de Serra,1359,87.51,95,6.12,99,6.37,1553
+2026,Mayo,539,Queretaro,2220516,Pedro Escobedo,771,100.0,0,0.0,0,0.0,771
+2026,Mayo,540,Queretaro,2220500,Querétaro,14938,92.74,1136,7.05,33,0.2,16107
+2026,Mayo,541,Queretaro,2220600,Querétaro,13409,97.6,168,1.22,162,1.18,13739
+2026,Mayo,542,Queretaro,2220515,San Juan del Río,5769,93.79,269,4.37,113,1.84,6151
+2026,Mayo,543,Queretaro,2220513,Tequisquiapan,919,88.11,78,7.48,46,4.41,1043
+2026,Mayo,544,Queretaro,2220514,Tolimán,232,99.57,1,0.43,0,0.0,233
+2026,Mayo,545,Queretaro,2220506,Villa Colón,501,100.0,0,0.0,0,0.0,501
+2026,Mayo,546,Quintana Roo,2320403,Bakalar,666,93.54,34,4.78,12,1.69,712
+2026,Mayo,547,Quintana Roo,2320500,Cd. Cancún,8317,91.95,554,6.12,174,1.92,9045
+2026,Mayo,548,Quintana Roo,2320400,Chetumal,2815,96.17,110,3.76,2,0.07,2927
+2026,Mayo,549,Quintana Roo,2320700,Clidda,10807,95.01,376,3.31,191,1.68,11374
+2026,Mayo,550,Quintana Roo,2320600,Cozumel,2386,83.54,204,7.14,266,9.31,2856
+2026,Mayo,551,Quintana Roo,2320401,Felipe Carrillo Puerto,940,99.26,3,0.32,4,0.42,947
+2026,Mayo,552,Quintana Roo,2320502,Isla Mujeres,314,96.32,7,2.15,5,1.53,326
+2026,Mayo,553,Quintana Roo,2320402,José Ma. Morelos,489,97.41,13,2.59,0,0.0,502
+2026,Mayo,554,Quintana Roo,2320501,Kantunilkin,286,100.0,0,0.0,0,0.0,286
+2026,Mayo,555,Quintana Roo,2320505,Playa del Carmen,961,81.58,119,10.1,98,8.32,1178
+2026,Mayo,556,San Luis Potosi,2420801,Axtla de Terrazas,579,72.83,75,9.43,141,17.74,795
+2026,Mayo,557,San Luis Potosi,2420901,Cárdenas,735,97.61,11,1.46,7,0.93,753
+2026,Mayo,558,San Luis Potosi,2420604,Cd. Charcas,582,98.15,8,1.35,3,0.51,593
+2026,Mayo,559,San Luis Potosi,2420902,Cd. del Maíz,709,98.88,6,0.84,2,0.28,717
+2026,Mayo,560,San Luis Potosi,2420500,Cd. Valles,9451,96.52,322,3.29,19,0.19,9792
+2026,Mayo,561,San Luis Potosi,2420603,Cerritos,629,99.21,5,0.79,0,0.0,634
+2026,Mayo,562,San Luis Potosi,2420601,Col. Burócratas,5850,99.63,20,0.34,2,0.03,5872
+2026,Mayo,563,San Luis Potosi,2420600,Dr. Pedro Bárcena Hiriart. S.l.p.,23520,92.11,760,2.98,1255,4.91,25535
+2026,Mayo,564,San Luis Potosi,2420502,Ébano,1041,94.12,10,0.9,55,4.97,1106
+2026,Mayo,565,San Luis Potosi,2420700,Matehuala,7453,98.23,131,1.73,3,0.04,7587
+2026,Mayo,566,San Luis Potosi,2420900,Ríoverde,7964,96.56,232,2.81,52,0.63,8248
+2026,Mayo,567,San Luis Potosi,2420605,Salinas de Hidalgo,672,98.39,9,1.32,2,0.29,683
+2026,Mayo,568,San Luis Potosi,2420400,San Luis Potosí. S.l.p.,8917,99.36,57,0.64,0,0.0,8974
+2026,Mayo,569,San Luis Potosi,2420609,Soledad de Graciano Sánchez,2936,93.06,67,2.12,152,4.82,3155
+2026,Mayo,570,San Luis Potosi,2420800,Tamazunchale,3837,92.37,159,3.83,158,3.8,4154
+2026,Mayo,571,San Luis Potosi,2420510,Tancanhuitz de Santos,709,99.86,1,0.14,0,0.0,710
+2026,Mayo,572,San Luis Potosi,2420504,Tanquian de Escobedo,768,99.35,5,0.65,0,0.0,773
+2026,Mayo,573,San Luis Potosi,2420607,Villa Hidalgo,120,100.0,0,0.0,0,0.0,120
+2026,Mayo,574,San Luis Potosi,2420505,Xilitla,414,97.41,5,1.18,6,1.41,425
+2026,Mayo,575,Sinaloa,2520501,Ahome,1125,100.0,0,0.0,0,0.0,1125
+2026,Mayo,576,Sinaloa,2520601,Angostura,974,94.75,46,4.47,8,0.78,1028
+2026,Mayo,577,Sinaloa,2520602,Badiraguato,138,99.28,1,0.72,0,0.0,139
+2026,Mayo,578,Sinaloa,2520504,Choix,553,99.64,1,0.18,1,0.18,555
+2026,Mayo,579,Sinaloa,2520615,Col. S.t.a.s.e.,3092,97.32,84,2.64,1,0.03,3177
+2026,Mayo,580,Sinaloa,2520401,Concordia,1162,96.75,19,1.58,20,1.67,1201
+2026,Mayo,581,Sinaloa,2520603,Cosalá,626,97.97,3,0.47,10,1.56,639
+2026,Mayo,582,Sinaloa,2520614,Costa Rica,1055,99.06,6,0.56,4,0.38,1065
+2026,Mayo,583,Sinaloa,2520600,Culiacán,15954,94.31,709,4.19,254,1.5,16917
+2026,Mayo,584,Sinaloa,2520505,El Carrizo,1508,100.0,0,0.0,0,0.0,1508
+2026,Mayo,585,Sinaloa,2520604,El Dorado,842,99.88,0,0.0,1,0.12,843
+2026,Mayo,586,Sinaloa,2520506,El Fuerte,2692,96.49,77,2.76,21,0.75,2790
+2026,Mayo,587,Sinaloa,2520403,El Rosario,3506,83.0,116,2.75,602,14.25,4224
+2026,Mayo,588,Sinaloa,2520404,Escuinapa,3850,96.01,135,3.37,25,0.62,4010
+2026,Mayo,589,Sinaloa,2520503,Estación Bamoa,528,95.65,21,3.8,3,0.54,552
+2026,Mayo,590,Sinaloa,2520606,Estación la Cruz,2510,93.73,72,2.69,96,3.58,2678
+2026,Mayo,591,Sinaloa,2520507,Estación Naranjo,1094,96.3,34,2.99,8,0.7,1136
+2026,Mayo,592,Sinaloa,2520613,Gato de Lara,358,99.72,0,0.0,1,0.28,359
+2026,Mayo,593,Sinaloa,2520510,Gral. Juan José Rios,1519,82.15,63,3.41,267,14.44,1849
+2026,Mayo,594,Sinaloa,2520605,Guamúchil,3426,92.72,99,2.68,170,4.6,3695
+2026,Mayo,595,Sinaloa,2520508,Guasave,5822,94.45,273,4.43,69,1.12,6164
+2026,Mayo,596,Sinaloa,2520509,Higuera de Zaragoza,1323,100.0,0,0.0,0,0.0,1323
+2026,Mayo,597,Sinaloa,2520407,La Esperanza,3228,83.39,135,3.49,508,13.12,3871
+2026,Mayo,598,Sinaloa,2520500,Los Mochis,14656,87.55,461,2.75,1623,9.7,16740
+2026,Mayo,599,Sinaloa,2520400,Mazatlán,14892,86.36,901,5.23,1451,8.41,17244
+2026,Mayo,600,Sinaloa,2520607,Mocorito,1101,97.43,23,2.04,6,0.53,1130
+2026,Mayo,601,Sinaloa,2520608,Navolato,1608,96.98,38,2.29,12,0.72,1658
+2026,Mayo,602,Sinaloa,2520514,Ocoroni,545,98.2,5,0.9,5,0.9,555
+2026,Mayo,603,Sinaloa,2520609,Pericos,644,99.84,0,0.0,1,0.16,645
+2026,Mayo,604,Sinaloa,2520610,Quila,618,92.1,12,1.79,41,6.11,671
+2026,Mayo,605,Sinaloa,2520512,San Blas,623,100.0,0,0.0,0,0.0,623
+2026,Mayo,606,Sinaloa,2520405,San Ignacio,917,97.76,9,0.96,12,1.28,938
+2026,Mayo,607,Sinaloa,2520513,Sinaloa de Leyva,1763,91.68,136,7.07,24,1.25,1923
+2026,Mayo,608,Sinaloa,2520612,U.h. Fovissste Catra (casa del Trabajador),6599,86.18,731,9.55,327,4.27,7657
+2026,Mayo,609,Sonora,2621201,Aconchi (baviacora),232,100.0,0,0.0,0,0.0,232
+2026,Mayo,610,Sonora,2621506,Agua Prieta,1776,95.9,70,3.78,6,0.32,1852
+2026,Mayo,611,Sonora,2620601,Alamos,259,100.0,0,0.0,0,0.0,259
+2026,Mayo,612,Sonora,2620602,Bacobampo,914,92.98,33,3.36,36,3.66,983
+2026,Mayo,613,Sonora,2621501,Caborca,1260,83.06,71,4.68,186,12.26,1517
+2026,Mayo,614,Sonora,2621509,Cananea,1036,98.11,18,1.7,2,0.19,1056
+2026,Mayo,615,Sonora,2621202,Carbo,137,100.0,0,0.0,0,0.0,137
+2026,Mayo,616,Sonora,2621502,Cd. Magdalena de Kino,334,100.0,0,0.0,0,0.0,334
+2026,Mayo,617,Sonora,2620500,Cd. Obregón,10691,93.53,701,6.13,39,0.34,11431
+2026,Mayo,618,Sonora,2621203,Cumpas,35,100.0,0,0.0,0,0.0,35
+2026,Mayo,619,Sonora,2620400,Dr. Fernando Ocaranza. Hermosillo,7537,96.54,254,3.25,16,0.2,7807
+2026,Mayo,620,Sonora,2620801,Empalme,1972,85.74,203,8.83,125,5.43,2300
+2026,Mayo,621,Sonora,2620501,Estación Esperanza,690,98.15,9,1.28,4,0.57,703
+2026,Mayo,622,Sonora,2620502,Estación Vicam,444,85.71,39,7.53,35,6.76,518
+2026,Mayo,623,Sonora,2620604,Etchojoa,652,98.79,8,1.21,0,0.0,660
+2026,Mayo,624,Sonora,2620800,Guaymas,5826,91.78,522,8.22,0,0.0,6348
+2026,Mayo,625,Sonora,2621200,Hermosillo,14299,97.4,344,2.34,37,0.25,14680
+2026,Mayo,626,Sonora,2620603,Huatabampo,1209,98.37,19,1.55,1,0.08,1229
+2026,Mayo,627,Sonora,2621211,Huépac,37,100.0,0,0.0,0,0.0,37
+2026,Mayo,628,Sonora,2621504,Imuris,449,96.35,15,3.22,2,0.43,466
+2026,Mayo,629,Sonora,2621210,Mazatán,218,100.0,0,0.0,0,0.0,218
+2026,Mayo,630,Sonora,2621204,Moctezuma,423,99.53,2,0.47,0,0.0,425
+2026,Mayo,631,Sonora,2620600,Navojoa,10149,93.76,670,6.19,6,0.06,10825
+2026,Mayo,632,Sonora,2621500,Nogales,4773,93.61,261,5.12,65,1.27,5099
+2026,Mayo,633,Sonora,2621207,Poblado Miguel Alemán,99,100.0,0,0.0,0,0.0,99
+2026,Mayo,634,Sonora,2621101,Puerto Peñasco,1335,97.45,27,1.97,8,0.58,1370
+2026,Mayo,635,Sonora,2621206,Sahuaripa,311,97.19,3,0.94,6,1.88,320
+2026,Mayo,636,Sonora,2621100,San Luís Río Colorado,5584,98.9,59,1.04,3,0.05,5646
+2026,Mayo,637,Sonora,2621503,Santa Ana,416,100.0,0,0.0,0,0.0,416
+2026,Mayo,638,Sonora,2621102,Sonoyta,336,96.83,7,2.02,4,1.15,347
+2026,Mayo,639,Sonora,2621208,U.h. Fovissste 1 Hermosillo,1512,95.45,64,4.04,8,0.51,1584
+2026,Mayo,640,Sonora,2621205,Ures,577,96.17,0,0.0,23,3.83,600
+2026,Mayo,641,Sonora,2620503,Villa Juárez,452,94.76,21,4.4,4,0.84,477
+2026,Mayo,642,Tabasco,2720601,Balancán de Domínguez,941,93.17,38,3.76,31,3.07,1010
+2026,Mayo,643,Tabasco,2720500,Cárdenas,4122,84.62,402,8.25,347,7.12,4871
+2026,Mayo,644,Tabasco,2720600,Casablanca. Villahermosa,16094,92.36,466,2.67,865,4.96,17425
+2026,Mayo,645,Tabasco,2720602,Comalcalco,1764,89.05,87,4.39,130,6.56,1981
+2026,Mayo,646,Tabasco,2720603,Cunduacán,1075,99.81,2,0.19,0,0.0,1077
+2026,Mayo,647,Tabasco,2720618,El Triunfo,286,100.0,0,0.0,0,0.0,286
+2026,Mayo,648,Tabasco,2720604,Emiliano Zapata,839,100.0,0,0.0,0,0.0,839
+2026,Mayo,649,Tabasco,2720605,Frontera Centla,1711,91.69,61,3.27,94,5.04,1866
+2026,Mayo,650,Tabasco,2720606,Huimanguillo,1298,95.72,58,4.28,0,0.0,1356
+2026,Mayo,651,Tabasco,2720607,Jalpa de Méndez,2448,91.65,217,8.12,6,0.22,2671
+2026,Mayo,652,Tabasco,2720608,Macuspana,1631,94.61,60,3.48,33,1.91,1724
+2026,Mayo,653,Tabasco,2720613,Nacajuca,1482,100.0,0,0.0,0,0.0,1482
+2026,Mayo,654,Tabasco,2720609,Paraíso,1285,98.17,20,1.53,4,0.31,1309
+2026,Mayo,655,Tabasco,2720615,Tacotalpa,828,100.0,0,0.0,0,0.0,828
+2026,Mayo,656,Tabasco,2720610,Teapa,1009,93.77,42,3.9,25,2.32,1076
+2026,Mayo,657,Tabasco,2720611,Tenosique de Pino Suárez,540,98.0,11,0.02,0,0.0,551
+2026,Mayo,658,Tabasco,2720612,Villa Benito Juárez (cárdenas),459,100.0,0,0.0,0,0.0,459
+2026,Mayo,659,Tabasco,2720400,Villahermosa,9070,91.9,523,5.3,276,2.8,9869
+2026,Mayo,660,Tamaulipas,2820401,Abasolo,396,99.75,0,0.0,1,0.25,397
+2026,Mayo,661,Tamaulipas,2820800,Agosto 12. Nuevo Laredo,7209,94.93,353,4.65,32,0.42,7594
+2026,Mayo,662,Tamaulipas,2821103,Altamira,1200,95.39,34,2.7,24,1.91,1258
+2026,Mayo,663,Tamaulipas,2820601,Cd. Camargo,316,97.83,4,1.24,3,0.93,323
+2026,Mayo,664,Tamaulipas,2820602,Cd. Gustavo Díaz Ordaz,537,98.71,4,0.74,3,0.55,544
+2026,Mayo,665,Tamaulipas,2821000,Cd. Mante,3604,86.49,208,4.99,355,8.52,4167
+2026,Mayo,666,Tamaulipas,2820605,Cd. Mier,88,100.0,0,0.0,0,0.0,88
+2026,Mayo,667,Tamaulipas,2820604,Cd. Miguel Alemán,494,100.0,0,0.0,0,0.0,494
+2026,Mayo,668,Tamaulipas,2820400,Cd. Victoria,6090,99.98,0,0.0,1,0.02,6091
+2026,Mayo,669,Tamaulipas,2821400,Cd. Victoria,12300,87.86,801,5.72,899,6.42,14000
+2026,Mayo,670,Tamaulipas,2820701,Control,534,95.87,4,0.72,19,3.41,557
+2026,Mayo,671,Tamaulipas,2820600,Dr. Baudelio Villanueva. Reynosa,11301,88.63,1063,8.34,387,3.04,12751
+2026,Mayo,672,Tamaulipas,2820700,Dr. Manuel F. Rodriguez. Matamoros,7191,97.35,180,2.44,16,0.22,7387
+2026,Mayo,673,Tamaulipas,2820405,Hidalgo,250,100.0,0,0.0,0,0.0,250
+2026,Mayo,674,Tamaulipas,2820403,Jaumave,417,100.0,0,0.0,0,0.0,417
+2026,Mayo,675,Tamaulipas,2820406,Llera de Canales,378,100.0,0,0.0,0,0.0,378
+2026,Mayo,676,Tamaulipas,2821001,Los Aztecas,240,100.0,0,0.0,0,0.0,240
+2026,Mayo,677,Tamaulipas,2820801,Nueva Cd. Guerrero,164,94.25,8,4.6,2,1.15,174
+2026,Mayo,678,Tamaulipas,2821002,Ocampo,284,97.59,5,1.72,2,0.69,291
+2026,Mayo,679,Tamaulipas,2820408,Padilla,745,80.19,158,17.01,26,2.8,929
+2026,Mayo,680,Tamaulipas,2820900,Río Bravo,3985,88.48,248,5.51,271,6.02,4504
+2026,Mayo,681,Tamaulipas,2820703,San Fernando,838,86.13,30,3.08,105,10.79,973
+2026,Mayo,682,Tamaulipas,2820404,Santander Jiménez,237,100.0,0,0.0,0,0.0,237
+2026,Mayo,683,Tamaulipas,2820412,Soto la Marina,367,97.35,9,2.39,1,0.27,377
+2026,Mayo,684,Tamaulipas,2820500,Tampico,11441,92.6,847,6.86,67,0.54,12355
+2026,Mayo,685,Tamaulipas,2821100,Tampico,9527,95.08,464,4.63,29,0.29,10020
+2026,Mayo,686,Tamaulipas,2820409,Tula,425,99.77,1,0.23,0,0.0,426
+2026,Mayo,687,Tamaulipas,2821102,U.h.f. Las Arboledas,381,100.0,0,0.0,0,0.0,381
+2026,Mayo,688,Tamaulipas,2820702,Valle Hermoso,1014,92.43,20,1.82,63,5.74,1097
+2026,Mayo,689,Tamaulipas,2821101,Villa Aldama,1388,99.93,1,0.07,0,0.0,1389
+2026,Mayo,690,Tamaulipas,2821003,Villa González,698,96.41,4,0.55,22,3.04,724
+2026,Mayo,691,Tamaulipas,2821004,Villa Xicoténcatl,1140,96.86,17,1.44,20,1.7,1177
+2026,Mayo,692,Tamaulipas,2820410,Villagrán,142,99.3,1,0.7,0,0.0,143
+2026,Mayo,693,Tlaxcala,2920401,Apizaco,3997,84.5,201,4.25,532,11.25,4730
+2026,Mayo,694,Tlaxcala,2920402,Calpulalpan,1330,88.37,80,5.32,95,6.31,1505
+2026,Mayo,695,Tlaxcala,2920403,Huamantla,2139,96.74,59,2.67,13,0.59,2211
+2026,Mayo,696,Tlaxcala,2920500,Tlaxcala,12338,96.89,354,2.78,42,0.33,12734
+2026,Mayo,697,Tlaxcala,2920400,Tlaxcala. Tlax.,12112,95.98,423,3.35,84,0.67,12619
+2026,Mayo,698,Tlaxcala,2920404,Zacatelco,3650,96.61,125,3.31,3,0.08,3778
+2026,Mayo,699,Veracruz,3022000,Acayucán,2750,84.9,88,2.72,401,12.38,3239
+2026,Mayo,700,Veracruz,3022301,Alvarado,907,89.89,26,2.58,76,7.53,1009
+2026,Mayo,701,Veracruz,3020912,Cd. Miguel Alemán,890,98.78,11,1.22,0,0.0,901
+2026,Mayo,702,Veracruz,3022306,Cd. José Cardel,557,97.89,10,1.76,2,0.35,569
+2026,Mayo,703,Veracruz,3020808,Cerro Azul,1401,93.09,99,6.58,5,0.33,1505
+2026,Mayo,704,Veracruz,3020805,Chicontepec de Tejeda,351,98.32,1,0.28,5,1.4,357
+2026,Mayo,705,Veracruz,3020401,Coatepec,484,100.0,0,0.0,0,0.0,484
+2026,Mayo,706,Veracruz,3021000,Coatzacoalcos,5596,97.14,156,2.71,9,0.16,5761
+2026,Mayo,707,Veracruz,3020600,Córdoba,5273,90.63,227,3.9,318,5.47,5818
+2026,Mayo,708,Veracruz,3020911,Cosamaloapan de Carpio,1307,89.58,51,3.5,101,6.92,1459
+2026,Mayo,709,Veracruz,3020905,Gutiérrez Zamora,784,96.67,27,3.33,0,0.0,811
+2026,Mayo,710,Veracruz,3022300,Heroica de Veracruz (cóyol),10831,90.21,593,4.94,583,4.86,12007
+2026,Mayo,711,Veracruz,3020601,Huatusco de Chicuéllar,768,99.35,1,0.13,4,0.52,773
+2026,Mayo,712,Veracruz,3020906,Huayacocotla,145,100.0,0,0.0,0,0.0,145
+2026,Mayo,713,Veracruz,3021003,Las Choapas,1139,99.91,1,0.09,0,0.0,1140
+2026,Mayo,714,Veracruz,3021304,Lerdo de Tejada,523,99.62,0,0.0,2,0.38,525
+2026,Mayo,715,Veracruz,3021600,Martínez de la Torre,2906,96.83,81,2.7,14,0.47,3001
+2026,Mayo,716,Veracruz,3021400,Minatitlán,5724,95.37,190,3.17,88,1.47,6002
+2026,Mayo,717,Veracruz,3021603,Misantla,270,99.63,1,0.37,0,0.0,271
+2026,Mayo,718,Veracruz,3020809,Naranjos,3113,98.89,33,1.05,2,0.06,3148
+2026,Mayo,719,Veracruz,3020700,Orizaba,8789,96.52,315,3.46,2,0.02,9106
+2026,Mayo,720,Veracruz,3020811,Pánuco,2396,97.88,45,1.84,7,0.29,2448
+2026,Mayo,721,Veracruz,3020909,Papantla,885,98.44,4,0.44,10,1.11,899
+2026,Mayo,722,Veracruz,3020402,Perote,730,96.56,24,3.17,2,0.26,756
+2026,Mayo,723,Veracruz,3021305,Playa Vicente,299,99.01,0,0.0,3,0.99,302
+2026,Mayo,724,Veracruz,3020900,Poza Rica de Hidalgo,7685,98.73,90,1.16,9,0.12,7784
+2026,Mayo,725,Veracruz,3021300,San Andrés Tuxtla,2553,96.3,90,3.39,8,0.3,2651
+2026,Mayo,726,Veracruz,3021306,Santiago Tuxtla,352,98.6,5,1.4,0,0.0,357
+2026,Mayo,727,Veracruz,3020803,Tantoyuca,2277,96.85,67,2.85,7,0.3,2351
+2026,Mayo,728,Veracruz,3020605,Tierra Blanca,1088,93.55,56,4.82,19,1.63,1163
+2026,Mayo,729,Veracruz,3021605,Tlapacoyán,199,91.71,2,0.92,16,7.37,217
+2026,Mayo,730,Veracruz,3020800,Tuxpan,7902,93.89,255,3.03,259,3.08,8416
+2026,Mayo,731,Veracruz,3020400,Xalapa,23007,95.59,1040,4.32,21,0.09,24068
+2026,Mayo,732,Veracruz,3020702,Zongolica,547,93.5,26,4.44,12,2.05,585
+2026,Mayo,733,Yucatán,3120103,Dzidzantún,1744,97.27,46,2.57,3,0.17,1793
+2026,Mayo,734,Yucatán,3120105,Izamal,1116,87.26,18,1.41,145,11.34,1279
+2026,Mayo,735,Yucatán,3120106,Maxcanú,943,88.54,17,1.6,105,9.86,1065
+2026,Mayo,736,Yucatán,3120400,Mérida,3018,99.24,19,0.62,4,0.13,3041
+2026,Mayo,737,Yucatán,3120100,Mérida (col. Lindavista),29960,96.6,693,2.23,363,1.17,31016
+2026,Mayo,738,Yucatán,3120107,Motul de Felipe Carrillo Puerto,1590,99.62,6,0.38,0,0.0,1596
+2026,Mayo,739,Yucatán,3120108,Muna de Leopoldo Arana Cabrera,565,98.78,6,1.05,1,0.17,572
+2026,Mayo,740,Yucatán,3120109,Oxkutzcab,973,97.11,23,2.3,6,0.6,1002
+2026,Mayo,741,Yucatán,3120110,Peto,1055,84.94,23,1.85,164,13.2,1242
+2026,Mayo,742,Yucatán,3120102,Progreso,1789,90.9,37,1.88,142,7.22,1968
+2026,Mayo,743,Yucatán,3120111,Tekax de Álvaro Obregón,2858,100.0,0,0.0,0,0.0,2858
+2026,Mayo,744,Yucatán,3120112,Ticul,2877,99.97,0,0.0,1,0.03,2878
+2026,Mayo,745,Yucatán,3120114,Tixkokob,1169,97.17,31,2.58,3,0.25,1203
+2026,Mayo,746,Yucatán,3120113,Tizimín,2141,98.98,13,0.6,9,0.42,2163
+2026,Mayo,747,Yucatán,3120101,U.h.f. San Carlos,982,98.4,16,1.6,0,0.0,998
+2026,Mayo,748,Yucatán,3120115,Valladolid,3232,98.09,59,1.79,4,0.12,3295
+2026,Mayo,749,Zacatecas,3220433,Cd. Cuauhtémoc,758,94.63,33,4.12,10,1.25,801
+2026,Mayo,750,Zacatecas,3220404,Concepción del Oro,209,100.0,0,0.0,0,0.0,209
+2026,Mayo,751,Zacatecas,3220408,Estancia de Animas,32,100.0,0,0.0,0,0.0,32
+2026,Mayo,752,Zacatecas,3220500,Fresnillo,8608,94.84,279,3.07,189,2.08,9076
+2026,Mayo,753,Zacatecas,3220600,Guadalupe,9288,87.19,380,3.57,984,9.24,10652
+2026,Mayo,754,Zacatecas,3220425,Hacienda Troncoso,528,92.79,16,2.81,25,4.39,569
+2026,Mayo,755,Zacatecas,3220409,Jalpa,747,100.0,0,0.0,0,0.0,747
+2026,Mayo,756,Zacatecas,3220410,Jérez,2772,85.71,99,3.06,363,11.22,3234
+2026,Mayo,757,Zacatecas,3220511,Juan Aldama,775,97.36,1,0.13,20,2.51,796
+2026,Mayo,758,Zacatecas,3220412,Juchipila,783,98.86,2,0.25,7,0.88,792
+2026,Mayo,759,Zacatecas,3220413,Loreto,1962,94.74,80,3.86,29,1.4,2071
+2026,Mayo,760,Zacatecas,3220414,Luis Moya,396,100.0,0,0.0,0,0.0,396
+2026,Mayo,761,Zacatecas,3220415,Monte Escobedo,92,100.0,0,0.0,0,0.0,92
+2026,Mayo,762,Zacatecas,3220516,Nieves,793,100.0,0,0.0,0,0.0,793
+2026,Mayo,763,Zacatecas,3220434,Nochistlán,808,99.88,0,0.0,1,0.12,809
+2026,Mayo,764,Zacatecas,3220417,Ojocaliente,1293,98.63,1,0.08,17,1.3,1311
+2026,Mayo,765,Zacatecas,3220418,Pinos,729,99.73,1,0.14,1,0.14,731
+2026,Mayo,766,Zacatecas,3220519,Río Grande,2552,95.47,118,4.41,3,0.11,2673
+2026,Mayo,767,Zacatecas,3220520,Saín Alto,843,96.9,23,2.64,4,0.46,870
+2026,Mayo,768,Zacatecas,3220521,Sombrerete,1062,87.19,89,7.31,67,5.5,1218
+2026,Mayo,769,Zacatecas,3220422,Tabasco,643,100.0,0,0.0,0,0.0,643
+2026,Mayo,770,Zacatecas,3220423,Teúl de González Ortega,15,100.0,0,0.0,0,0.0,15
+2026,Mayo,771,Zacatecas,3220424,Tlaltenango de Sánchez Román,464,98.1,8,1.69,1,0.21,473
+2026,Mayo,772,Zacatecas,3220526,Valparaiso,1158,84.65,22,1.61,188,13.74,1368
+2026,Mayo,773,Zacatecas,3220402,Víctor Calera Rosales,1109,99.37,2,0.18,5,0.45,1116
+2026,Mayo,774,Zacatecas,3220440,Villa García,349,100.0,0,0.0,0,0.0,349
+2026,Mayo,775,Zacatecas,3220429,Villanueva,667,99.55,3,0.45,0,0.0,670
+2026,Mayo,776,Zacatecas,3220700,Zacatecas,10720,96.5,338,3.04,51,0.46,11109
+2026,Mayo,777,Zacatecas,3220400,Zacatecas. Zac.,11071,99.98,1,0.01,1,0.01,11073
+2026,Mayo,778,Zona Norte,9120600,Aragón,10215,91.24,459,4.1,522,4.66,11196
+2026,Mayo,779,Zona Norte,9121100,Cinco de Febrero,2537,96.83,10,0.38,73,2.79,2620
+2026,Mayo,780,Zona Norte,9120800,Cto. de Cirugia Amb. 1º de Octubre,1068,99.16,6,0.56,3,0.28,1077
+2026,Mayo,781,Zona Norte,9122000,Dr. Honorato Villa Esp. Dentales,141,100.0,0,0.0,0,0.0,141
+2026,Mayo,782,Zona Norte,9121400,Dr. Javier Domínguez Estrada. Chapultepec,3532,99.75,9,0.25,0,0.0,3541
+2026,Mayo,783,Zona Norte,9120700,Guadalupe,5076,83.1,402,6.58,630,10.31,6108
+2026,Mayo,784,Zona Norte,9121700,Guerrero,4805,96.45,137,2.75,40,0.8,4982
+2026,Mayo,785,Zona Norte,9120500,Gustavo A. Madero,7774,86.5,314,3.49,899,0.1,8987
+2026,Mayo,786,Zona Norte,9121000,Indianilla,5423,98.62,70,1.27,6,0.11,5499
+2026,Mayo,787,Zona Norte,9121200,Juárez,4896,94.08,305,5.86,3,0.06,5204
+2026,Mayo,788,Zona Norte,9122100,Neuropsiquiatría,5919,100.0,0,0.0,0,0.0,5919
+2026,Mayo,789,Zona Norte,9121600,Peralvillo,3901,95.8,165,4.05,6,0.15,4072
+2026,Mayo,790,Zona Norte,9121900,Perú,2771,97.92,57,2.01,2,0.07,2830
+2026,Mayo,791,Zona Norte,9121300,San Antonio Abad,4928,94.17,300,5.73,5,0.1,5233
+2026,Mayo,792,Zona Norte,9121800,Santa María,5850,86.89,424,6.3,459,6.82,6733
+2026,Mayo,793,Zona Oriente,9220400,Balbuena,13254,97.56,291,2.14,40,0.29,13585
+2026,Mayo,794,Zona Oriente,9221200,Ermita Zaragoza,11090,98.63,152,1.35,2,0.02,11244
+2026,Mayo,795,Zona Oriente,9221000,Gral. José Maria Morelos y Pavón,9542,99.44,48,0.5,6,0.06,9596
+2026,Mayo,796,Zona Oriente,9220900,Iztapalapa I,12322,97.59,304,2.41,0,0.0,12626
+2026,Mayo,797,Zona Oriente,9221100,Iztapalapa Ii,12209,97.66,278,2.22,14,0.11,12501
+2026,Mayo,798,Zona Oriente,9221400,Leonardo y Nicolás Bravo,3675,97.71,82,2.18,4,0.11,3761
+2026,Mayo,799,Zona Oriente,9220700,Moctezuma,10698,96.49,388,3.5,1,0.01,11087
+2026,Mayo,800,Zona Oriente,9220500,Morelos,6895,95.1,354,4.88,1,0.01,7250
+2026,Mayo,801,Zona Oriente,9220600,Oriente,16309,96.03,643,3.79,31,0.18,16983
+2026,Mayo,802,Zona Poniente,9420700,Azcapotzalco,8861,95.36,430,4.63,1,0.01,9292
+2026,Mayo,803,Zona Poniente,9421205,Cuajimalpa,3545,95.45,168,4.52,1,0.03,3714
+2026,Mayo,804,Zona Poniente,9420400,Cuitláhuac,13940,95.4,644,4.41,28,0.19,14612
+2026,Mayo,805,Zona Poniente,9421100,Dr. Alberto Pisanty Ovadia,5538,99.6,17,0.31,5,0.09,5560
+2026,Mayo,806,Zona Poniente,9420500,Dr. Fernando Quiroz Gutiérrez,21805,98.94,222,1.01,11,0.05,22038
+2026,Mayo,807,Zona Poniente,9420800,Legaria,6430,89.57,406,5.66,343,4.78,7179
+2026,Mayo,808,Zona Poniente,9420600,Marina Nacional,5470,93.28,373,6.36,21,0.36,5864
+2026,Mayo,809,Zona Poniente,9421200,Observatorio,5828,95.35,278,4.55,6,0.1,6112
+2026,Mayo,810,Zona Poniente,9421400,Revolución,9733,95.58,202,1.98,248,2.44,10183
+2026,Mayo,811,Zona Poniente,9420900,Tacuba,11120,97.56,202,1.77,76,0.67,11398
+2026,Mayo,812,Zona Sur,9320700,Churubusco,8513,97.73,194,2.23,4,0.05,8711
+2026,Mayo,813,Zona Sur,9321200,Coyoacán,9174,88.71,610,5.9,558,5.4,10342
+2026,Mayo,814,Zona Sur,9320600,Del Valle,6655,95.56,309,4.44,0,0.0,6964
+2026,Mayo,815,Zona Sur,9321000,División del Norte,10358,94.71,454,4.15,125,1.14,10937
+2026,Mayo,816,Zona Sur,9321500,Dr. Darío Fernández Fierro,12900,99.69,33,0.26,7,0.05,12940
+2026,Mayo,817,Zona Sur,9320800,Dr. Ignacio Chávez,11582,90.81,653,5.12,519,4.07,12754
+2026,Mayo,818,Zona Sur,9322000,Dra. Matilde Petra Montoya Lafragua (app),12756,84.89,1704,11.34,566,3.77,15026
+2026,Mayo,819,Zona Sur,9321100,Ermita,13656,92.03,530,3.57,652,4.39,14838
+2026,Mayo,820,Zona Sur,9321700,Fuentes Brotantes,4355,97.76,95,2.13,5,0.11,4455
+2026,Mayo,821,Zona Sur,9320400,Medicina Física y Rehabilitación,165,100.0,0,0.0,0,0.0,165
+2026,Mayo,822,Zona Sur,9321400,Milpa Alta,8369,89.41,461,4.93,530,5.66,9360
+2026,Mayo,823,Zona Sur,9320500,Narvarte,7374,96.34,257,3.36,23,0.3,7654
+2026,Mayo,824,Zona Sur,9320900,Tlalpan,11255,92.99,806,6.66,43,0.36,12104
+2026,Mayo,825,Zona Sur,9321900,Villa Álvaro Obregón,15284,94.03,798,4.91,172,1.06,16254
+2026,Mayo,826,Zona Sur,9321300,Xochimilco,14128,78.78,1602,8.93,2204,12.29,17934

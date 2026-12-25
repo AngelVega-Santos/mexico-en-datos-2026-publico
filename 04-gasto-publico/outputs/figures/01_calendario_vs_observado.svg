@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="518.4pt" viewBox="0 0 864 518.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-22T20:03:15.175085</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 518.4 
+L 864 518.4 
+L 864 0 
+L 0 0 
+z
+" style="fill: #f8fafb"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 207.36 430.272 
+L 786.24 430.272 
+L 786.24 119.232 
+L 207.36 119.232 
+z
+" style="fill: #f8fafb"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 207.36 430.272 
+L 207.36 119.232 
+" clip-path="url(#p80febf7b0e)" style="fill: none; stroke: #dde5ea; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2"/>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #18384a" x="207.36" y="441.370437" transform="rotate(-0 207.36 441.370437)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 320.007092 430.272 
+L 320.007092 119.232 
+" clip-path="url(#p80febf7b0e)" style="fill: none; stroke: #dde5ea; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4"/>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #18384a" x="320.007092" y="441.370437" transform="rotate(-0 320.007092 441.370437)">2,000</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 432.654183 430.272 
+L 432.654183 119.232 
+" clip-path="url(#p80febf7b0e)" style="fill: none; stroke: #dde5ea; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6"/>
+     <g id="text_3">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #18384a" x="432.654183" y="441.370437" transform="rotate(-0 432.654183 441.370437)">4,000</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 545.301275 430.272 
+L 545.301275 119.232 
+" clip-path="url(#p80febf7b0e)" style="fill: none; stroke: #dde5ea; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_4">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #18384a" x="545.301275" y="441.370437" transform="rotate(-0 545.301275 441.370437)">6,000</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 657.948366 430.272 
+L 657.948366 119.232 
+" clip-path="url(#p80febf7b0e)" style="fill: none; stroke: #dde5ea; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10"/>
+     <g id="text_5">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #18384a" x="657.948366" y="441.370437" transform="rotate(-0 657.948366 441.370437)">8,000</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 770.595458 430.272 
+L 770.595458 119.232 
+" clip-path="url(#p80febf7b0e)" style="fill: none; stroke: #dde5ea; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12"/>
+     <g id="text_6">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #18384a" x="770.595458" y="441.370437" transform="rotate(-0 770.595458 441.370437)">10,000</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_13"/>
+     <g id="text_7">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #18384a" x="203.86" y="174.593999" transform="rotate(-0 203.86 174.593999)">Gasto total</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_14"/>
+     <g id="text_8">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #18384a" x="203.86" y="278.551219" transform="rotate(-0 203.86 278.551219)">Programable</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_15"/>
+     <g id="text_9">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #18384a" transform="translate(122.992812 377.669376)">No programable</text>
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #18384a" transform="translate(77.4975 388.867188)">(incluye costo financiero)</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 207.36 133.370182 
+L 685.773223 133.370182 
+L 685.773223 168.715636 
+L 207.36 168.715636 
+z
+" clip-path="url(#p80febf7b0e)" style="fill: #a7b9c2"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 207.36 237.327401 
+L 543.21772 237.327401 
+L 543.21772 272.672856 
+L 207.36 272.672856 
+z
+" clip-path="url(#p80febf7b0e)" style="fill: #a7b9c2"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 207.36 341.28462 
+L 349.915503 341.28462 
+L 349.915503 376.630075 
+L 207.36 376.630075 
+z
+" clip-path="url(#p80febf7b0e)" style="fill: #a7b9c2"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 207.36 172.873925 
+L 654.348312 172.873925 
+L 654.348312 208.21938 
+L 207.36 208.21938 
+z
+" clip-path="url(#p80febf7b0e)" style="fill: #187c80"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 207.36 276.831144 
+L 525.444488 276.831144 
+L 525.444488 312.176599 
+L 207.36 312.176599 
+z
+" clip-path="url(#p80febf7b0e)" style="fill: #187c80"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 207.36 380.788364 
+L 336.263824 380.788364 
+L 336.263824 416.133818 
+L 207.36 416.133818 
+z
+" clip-path="url(#p80febf7b0e)" style="fill: #187c80"/>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18384a" x="691.405578" y="153.802284" transform="rotate(-0 691.405578 153.802284)">8,494.0</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18384a" x="659.980666" y="193.306027" transform="rotate(-0 659.980666 193.306027)">7,936.1</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18384a" x="548.850075" y="257.759503" transform="rotate(-0 548.850075 257.759503)">5,963.0</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18384a" x="531.076842" y="297.263247" transform="rotate(-0 531.076842 297.263247)">5,647.5</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18384a" x="355.547857" y="361.716723" transform="rotate(-0 355.547857 361.716723)">2,531.0</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18384a" x="341.896179" y="401.220466" transform="rotate(-0 341.896179 401.220466)">2,288.6</text>
+   </g>
+   <g id="legend_1">
+    <g id="patch_9">
+     <path d="M 586.249375 89.174438 
+L 606.249375 89.174438 
+L 606.249375 82.174438 
+L 586.249375 82.174438 
+z
+" style="fill: #a7b9c2"/>
+    </g>
+    <g id="text_16">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="614.249375" y="89.174438" transform="rotate(-0 614.249375 89.174438)">Programado</text>
+    </g>
+    <g id="patch_10">
+     <path d="M 695.032187 89.174438 
+L 715.032187 89.174438 
+L 715.032187 82.174438 
+L 695.032187 82.174438 
+z
+" style="fill: #187c80"/>
+    </g>
+    <g id="text_17">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="723.032187" y="89.174438" transform="rotate(-0 723.032187 89.174438)">Observado</text>
+    </g>
+   </g>
+  </g>
+  <g id="text_18">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #187c80" x="47.52" y="20.736" transform="rotate(-0 47.52 20.736)">MÉXICO EN DATOS 2026  |  04 GASTO PÚBLICO</text>
+  </g>
+  <g id="text_19">
+   <text style="font-weight: 700; font-size: 23px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18384a" x="47.52" y="51.84" transform="rotate(-0 47.52 51.84)">Gasto observado frente al calendario</text>
+  </g>
+  <g id="text_20">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18384a" x="47.52" y="80.352" transform="rotate(-0 47.52 80.352)">Enero–octubre de 2026 | Miles de millones de pesos</text>
+  </g>
+  <g id="text_21">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18384a" x="47.52" y="489.888" transform="rotate(-0 47.52 489.888)">SHCP · Finanzas públicas a octubre de 2026 · Cifras preliminares</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p80febf7b0e">
+   <rect x="207.36" y="119.232" width="578.88" height="311.04"/>
+  </clipPath>
+ </defs>
+</svg>
