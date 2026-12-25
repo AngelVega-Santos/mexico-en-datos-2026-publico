@@ -3,6 +3,7 @@ message: "Si utilizas este código o sus análisis, cita el portafolio y la fuen
 title: "México en datos 2026"
 type: software
 version: 1.0.0
+date-released: 2026-12-24
 authors:
   - given-names: "Angel"
     family-names: "Vega-Santos"
